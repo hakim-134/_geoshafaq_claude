@@ -320,3 +320,19 @@ lip, the map as tiles, the place's name above the map with its place-in-parent p
 picked it looking at the night side; the game keeps following the phone's light or dark, with
 both sides of the palette built.
 
+## 12. After playing O‘rganish (2026-12-01)
+
+> I see there are two maps being used: /learn and /. This is inconsistency, we need to fix it. I
+> like the one in /learn: simple, everything as is, nothing extraordinary.
+>
+> I know you did that circle thing in Tashkent city to make it easy to click on it, but I want it
+> to be as is, simple, and it will stick with people's minds, so I want to use the parent as is.
+> [Don't] go to Tashkent city with one click: click on Toshkent region and click on Tashkent city,
+> simple, I want it this way. Also in Tashkent city the back button will go to Toshkent region,
+> not to Uzbekistan.
+>
+> [In a quiz] make "Tasdiqlash" possible with a double click.
+>
+> "Adashgan ko‘chalarim", "Ko‘chalarim": I think these are extra things in /learn; can we move
+> these to /me.
+

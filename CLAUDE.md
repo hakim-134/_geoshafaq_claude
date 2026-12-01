@@ -105,6 +105,8 @@ serve these. **In November 2026 nothing new is added:** the finish line is fixed
   no to is the slow way (2026-11-13).
 - **One map, one behaviour.** A map never leads to another page with another map: a tap zooms
   in, in place, and what is round the map stays where it is.
+  **One map for the whole game** (2026-12-01): the same plain map on every tab, places drawn as
+  they are (no rings, no hatching, no stars); Tashkent city is reached through Toshkent viloyati.
 
 Look and feel: [design.md](design.md). The owner chose the look in a look lab, Turquoise tile
 with M PLUS Rounded ([decision 0024](decisions/0024-look-chosen-in-a-lab.md)); since 2026-11-20

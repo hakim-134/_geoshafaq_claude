@@ -69,19 +69,41 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   with the number of people in it. Hidden
   during a game and in a room once it starts. Nothing fixed at the bottom ever covers a tap:
   pages end above the bars. The top bar keeps the brand, the language and light or dark.
-- **O‘rganish** until Stage 3: two milk rows, "Adashgan ko‘chalarim" and "Ko‘chalarim".
-  **Profil**: the profile, with history, records, the wallet, the shop and settings under it.
+- **O‘rganish** (P1111 3.1, 3.2, [decision 0029](decisions/0029-quiz-engine.md)): the map of
+  Uzbekistan's 14 parts, what the player knows in gold; a tap on a part goes in, in place (its
+  districts and towns, a name only where it fits inside its shape; a tap shows a name), the square
+  at the top left goes back up. It is the game's one map (the O‘yin and Do‘stlar tabs use it
+  too): places drawn as they are, no rings; Tashkent city is a tile inside Toshkent viloyati (a
+  tap on it on the country goes into the region), and its square goes back to the region. Under it one card, the quiz of what is on screen: on the country a
+  switch "Viloyatlar" | "Barcha tumanlar" (gold on the map follows it), in a part "Buxoro viloyati
+  tumanlari"; "{n} / {m} bilasiz"; one line "2-bosqich · 10 ta" with ‹ ›; "Xaritada top" |
+  "Nomini top"; the green "O‘rganish" and a quieter "Sinov". Nothing under the card: the street
+  lists ("Adashgan ko‘chalarim", "Ko‘chalarim") are on Profil. In a quiz a double tap answers.
+- **A quiz** (`/learn/<quiz>`, the tabs hidden): StudyGe's screen. The map is the whole screen;
+  the question is one line in a pill at the top (the name; "Bu qayer?" for name it; a second
+  line for the two steps); × top left, "4 / 10" bottom left, "✓ 7" top right in Sinov. A tap
+  selects (a dark outline), "Tasdiqlash" answers. Right: gold, by itself on to the next. Wrong:
+  red, "Bu — Chilonzor tumani" in one line beside it, the right one blinking green, "Davom etish",
+  and the map back to the whole area. Where shapes are too small for a thumb, the first tap zooms
+  in. In a quiz gold means only "right in this session" (the map fills as you go); in Sinov
+  nothing turns gold. Name it: the place gold with a deep-teal outline, the names as big keys
+  (2, then 4, then 6). Sinov: a thin clock line in the pill, red under 5 s with the edges glowing.
+  The end: the area's map with what you know; learning a whole set holds the gold map with a
+  shimmer and a chime first.
+- **Profil**: the profile, with history, records, the wallet, the shop and settings under it.
 - **O‘yin, the home** (P1111 1.1, 1.3, 1.4): "Xayrli kun, Ukki 42", the map of Uzbekistan as milk tiles
   and, under it, the picked places (each its face with its short name and an ×; on a laptop rows
   at the left; a "+" for the ready-made maps). O‘yin and Do‘stlar are laid out alike on a phone
   (the same top band, the map and the places' row in the same pixels), so switching tabs never
   moves the map.
   The map is the picker ([decision 0027](decisions/0027-several-places-one-mixed-map.md)): it
-  opens on Uzbekistan with no way up; a tap goes in, in place (a region, Tashkent, then a
-  district or town); the square at the top left wears the face of what is on screen and goes
-  up one level; inside a place one quiet outline key, "Tanlash", adds it to the list ("✓
-  Tanlangan" in its colour takes it out). Picked places wear their colours at every level: a picked region is filled whole, with the
-  "Tez orada" hatching over its districts that have no streets yet. The
+  opens on Uzbekistan with no way up; a tap goes in, in place (a region; Tashkent city through
+  Toshkent viloyati); a tap on a district or town selects it (outlined, named); the square at the
+  top left wears the face of what is on screen and goes up one level; one quiet outline key,
+  "Tanlash", adds the place on screen to the list ("✓ Tanlangan" in its colour takes it out;
+  "Tez orada", disabled, where there are no streets yet). Picked places are filled in their own
+  colour; on the country a region holding a picked district wears it as an outline. It is the same
+  plain map as O‘rganish's: no hatching, stars or rings. The
   settings as one quiet line of facts that opens a sheet; the big green "O‘YNASH", its second
   line naming what it plays (the place on screen if it isn't picked, else the list). Friends and
   "Kodim bor" live on the Do‘stlar tab.

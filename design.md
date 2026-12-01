@@ -79,6 +79,17 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   tumanlari"; "{n} / {m} bilasiz"; one line "2-bosqich · 10 ta" with ‹ ›; "Xaritada top" |
   "Nomini top"; the green "O‘rganish" and a quieter "Sinov". Nothing under the card: the street
   lists ("Adashgan ko‘chalarim", "Ko‘chalarim") are on Profil. In a quiz a double tap answers.
+  **One level deeper** (P1111 3.3, [decision 0030](decisions/0030-mahallas-learn-only.md),
+  `KADASTR`): inside Tashkent city a tap on a district opens its mahallas, in place, over the faint
+  parts of the city (ground with no mahalla stays plain); the card is "Yunusobod mahallalari".
+  Qibray, in Toshkent viloyati, opens the same way, its card a switch "Qibray" | "Salar". A
+  mahalla card's map rests on its own mahallas (Qibray on its 60, not its empty mountains); on
+  "Salar" it glides to the nine, which alone are tiles, the rest of Qibray faint ground, on the
+  tab and in the quiz. Yangi Toshkent's tap bubble says "mahallalari tez orada". Wherever
+  mahallas are drawn the set is credited in small faint plain text, "Mahalla chegaralari: SOATO
+  ochiq to‘plami (CC BY 4.0)", linked: at the map's bottom right on the tab, just under the
+  question pill in a quiz (never near a button), under the small map on the end screen. On O‘yin
+  and Do‘stlar a tap on a district still picks it.
 - **A quiz** (`/learn/<quiz>`, the tabs hidden): StudyGe's screen. The map is the whole screen;
   the question is one line in a pill at the top (the name; "Bu qayer?" for name it; a second
   line for the two steps); × top left, "4 / 10" bottom left, "✓ 7" top right in Sinov. A tap

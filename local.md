@@ -114,7 +114,10 @@ so a reload shows the new version.
   (`deploy/caddy/Caddyfile`, [decision 0018](decisions/0018-challenge-links.md)).
 - A fresh database: drop `shafaq_lcl`, then `make up` and `make setup` (OpenStreetMap and v0's
   pools; then, when `KADASTR_MAHALLAS` in the parent folder's `.envrc` names the mahallas file,
-  the Mirzo Ulug‘bek / Yashnobod line redrawn from them, [decision 0029](decisions/0029-quiz-engine.md)). The old `shafaq-geo-db-1` (6 072 panoramas, the test games) was copied in on
+  the Mirzo Ulug‘bek / Yashnobod line redrawn from them, [decision 0029](decisions/0029-quiz-engine.md),
+  and the 645 mahallas loaded for O‘rganish, [decision 0030](decisions/0030-mahallas-learn-only.md);
+  alone: `direnv exec .. go run ./cmd/tools mahallas` in `api-geo-shafaq`, then
+  `docker restart shafaq-api`). The old `shafaq-geo-db-1` (6 072 panoramas, the test games) was copied in on
   2026-10-24; its full dump waits in `~/131/github.com/hakim-134/tmp/` until the owner deletes
   it.
 

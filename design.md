@@ -90,6 +90,15 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   ochiq to‘plami (CC BY 4.0)", linked: at the map's bottom right on the tab, just under the
   question pill in a quiz (never near a button), under the small map on the end screen. On O‘yin
   and Do‘stlar a tap on a district still picks it.
+  **Mavzes, the bridge** ([decision 0031](decisions/0031-mavze-a-bridge.md), `KADASTR`): a
+  district with mavzes switches "Mahallalar" | "Mavzelar" ("Chilonzor mavzelari": a mavze is its
+  1–3 mahallas joined into one clean outline, drawn plain like any tile). Both cards show the
+  same whole district at the same size: on "Mavzelar" the mahallas in no mavze are plain ground,
+  never an answer. A tap bubble with a bridge is two lines, the name bold over the small bridge
+  ("Qatortol mahallasi" / "Chilonzor-9"; "Chilonzor-9" / "Qatortol va Cho‘ponota mahallalari"),
+  up to 340 px wide so a long one wraps once, and stays 4 s instead of 2. A mahalla whose name
+  already holds its mavze ("Katta Chilonzor-1") gets no bridge. In a quiz on O‘rganish the pill's small second line
+  is the asked place's mavze (or a mavze's mahallas); Sinov never shows it.
 - **A quiz** (`/learn/<quiz>`, the tabs hidden): StudyGe's screen. The map is the whole screen;
   the question is one line in a pill at the top (the name; "Bu qayer?" for name it; a second
   line for the two steps); × top left, "4 / 10" bottom left, "✓ 7" top right in Sinov. A tap

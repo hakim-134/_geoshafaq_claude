@@ -44,6 +44,7 @@ made mahallas a fourth level of the game's places, playable like a district.
 
 - To take it all out (decision 0023): delete `mahallas` where `source = 'soato'`, `learned` where
   `item LIKE 'mahalla-%'`, `learn_bests` where `quiz LIKE 'mahallas-%'`, the file, and every line
-  `grep -rn KADASTR` finds; restart the API. O‘rganish then stops at districts again.
+  `grep -rn KADASTR` finds; restart the API. Since 2026-12-02 the mavzes go too (decision 0031): `mavze_mahallas`,
+  `mavzes`, `learned` `mavze-%`, `learn_bests` `mavzes-%`. O‘rganish then stops at districts again.
 - Playing in a mahalla, and "every mahalla of Tashkent in two steps", wait (P1111 §11) until the
   owner asks.

@@ -98,6 +98,28 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   up to 340 px wide so a long one wraps once, and stays 4 s instead of 2. A mahalla whose name
   already holds its mavze ("Katta Chilonzor-1") gets no bridge. In a quiz on O‘rganish the pill's small second line
   is the asked place's mavze (or a mavze's mahallas); Sinov never shows it.
+  **The world** (P1111 3.4, [decision 0032](decisions/0032-the-world-up-from-uzbekistan.md)): up,
+  not in. Uzbekistan's root on O‘rganish gets the corner square too: Uzbekistan in Asia, "Osiyo"
+  under it; it goes up to Asia's 48 countries, whose square ("Dunyo") goes up to the six
+  continents (the world's top: no square; the continents named where the name fits). A world
+  square is named after where it leads, and the map sits beside or under it, never below it. A
+  tap on a continent goes in; in a continent a tap names a country (on "Bayroqlar" with its flag,
+  on "Poytaxtlar" with "Poytaxti — Tokio" under it); on Asia's map Uzbekistan is outlined in the
+  deep teal and always named, and a tap on it goes home. Between Uzbekistan and the world the map
+  jumps and fades in (other projections); between the world and a continent it glides. Land asked
+  in no quiz (Greenland, Western Sahara, the neighbours) is plain ground, fading to nothing inside
+  the continent's frame; a country the frame cuts (Russia on Europe's map) fades out just past it,
+  never a straight edge. A continent's face (the end card, the missed list) is cropped to its
+  frame and draws no neighbours, as Uzbekistan's faces do. A
+  country under 10 px is also a 10 px dot in its own colour, hit directly; the continent map can
+  be pinched on the tab too. The card:
+  "Davlatlar" | "Bayroqlar" | "Poytaxtlar", "Osiyo davlatlari" ("Dunyo bayroqlari" …). In a quiz:
+  find it shows the name, the flag (44 px, "qaysi davlat bayrog‘i?") or the capital ("qaysi davlat
+  poytaxti?"); on the world the two steps' lines instead. Name it lights the country; the keys are
+  names, capitals ("Poytaxti qaysi?") or flags alone ("Bayrog‘i qaysi?", two per row). A wrong tap:
+  "Bu — Fransiya", with its small flag in a flags quiz, "Poytaxti — Parij" under it in a capitals
+  quiz. On a continent a finger on a big country picks it at once; where dots crowd the first tap
+  zooms in.
 - **A quiz** (`/learn/<quiz>`, the tabs hidden): StudyGe's screen. The map is the whole screen;
   the question is one line in a pill at the top (the name; "Bu qayer?" for name it; a second
   line for the two steps); × top left, "4 / 10" bottom left, "✓ 7" top right in Sinov. A tap

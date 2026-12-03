@@ -67,7 +67,9 @@ Because `AGENTS.md` carries the project, a brief carries only the task:
 4. **Done**: the command that must pass (`npm run check`, `npm test`, `go test ./...`) and what
    Claude will try on the phone.
 
-Long briefs go in a file in the scratchpad: `--prompt-file <path>`.
+Long briefs go in a file in the scratchpad: `--prompt-file <path>`. So does any brief with a
+backtick in it: inside a quoted command line the shell runs `` `ground` `` as a command and
+Codex gets a garbled task (2026-12-03).
 
 ## How
 

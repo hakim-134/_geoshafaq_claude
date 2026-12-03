@@ -1,7 +1,7 @@
 # 0032 — The world: up from Uzbekistan on the same map; the whole world in two steps; flags and capitals asked on the country's shape; tiny countries as dots
 
 - **Date:** 2026-12-03
-- **Status:** accepted
+- **Status:** accepted; point 1's "always named" home changed by [0033](0033-every-map-zooms-names-by-room.md)
 - **Deciders:** the owner (P1111 3.4: "basic things", by continent and then the whole world,
   flags, capitals, small countries easy to tap on a phone, Uzbek first); Claude for how
 

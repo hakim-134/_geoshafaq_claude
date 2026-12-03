@@ -251,8 +251,12 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   "✓ Ko‘cha o‘rganildi" with a rising note.
 - **A face on the gold coin must show**: no mostly-yellow emoji among the faces (🌙 ⭐ 🍋 🌽 🌻
   went, 2026-11-23).
-- **A map's names stand on it:** zoomed into a place, every part has its name, inside its shape
-  where it fits, else a milk pill with a short line.
+- **Every map zooms, and its names show where they fit** ([decision 0033](decisions/0033-every-map-zooms-names-by-room.md)):
+  pinch and drag on a phone, the wheel on a laptop, the "−" key back to the whole place; zoom only
+  looks closer, a tap goes in. A name stands whole inside its own shape, from the zoom it fits at,
+  the bigger place first, the same size at every zoom, fading in when the fingers stop; no pills,
+  no lines, never in a quiz. A page with a map never scrolls: the map takes the height left
+  (Profil's list scrolls in its own panel under the fixed map).
 - **Barg is the owner's leaf coin** (`Coin.svelte`), never an emoji; shown when earned and beside
   the name, nowhere at 0, not on the home. **Frames** are a ring on the face's own edge.
 - **Guests' names are words** (P1028 2.4): "Ukki 42", the same in every language. **A guest

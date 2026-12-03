@@ -82,16 +82,15 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   **One level deeper** (P1111 3.3, [decision 0030](decisions/0030-mahallas-learn-only.md),
   `KADASTR`): inside Tashkent city a tap on a district opens its mahallas, in place, over the faint
   parts of the city (ground with no mahalla stays plain); the card is "Yunusobod mahallalari".
-  Qibray, in Toshkent viloyati, opens the same way, its card a switch "Qibray" | "Salar". A
-  mahalla card's map rests on its own mahallas (Qibray on its 60, not its empty mountains); on
-  "Salar" it glides to the nine, which alone are tiles, the rest of Qibray faint ground, on the
-  tab and in the quiz. Yangi Toshkent's tap bubble says "mahallalari tez orada". Wherever
+  Qibray, in Toshkent viloyati, opens the same way. A mahalla card's map rests on its own
+  mahallas (Qibray on its 60, not its empty mountains). Yangi Toshkent's tap bubble says "mahallalari tez orada". Wherever
   mahallas are drawn the set is credited in small faint plain text, "Mahalla chegaralari: SOATO
   ochiq to‘plami (CC BY 4.0)", linked: at the map's bottom right on the tab, just under the
   question pill in a quiz (never near a button), under the small map on the end screen. On O‘yin
   and Do‘stlar a tap on a district still picks it.
   **Mavzes, the bridge** ([decision 0031](decisions/0031-mavze-a-bridge.md), `KADASTR`): a
-  district with mavzes switches "Mahallalar" | "Mavzelar" ("Chilonzor mavzelari": a mavze is its
+  district switches "Mahallalar" | "Mavzelar", Qibray too (its "Qibray | Salar" went on 2026-12-03:
+  Salar is one of Qibray's mavzes) ("Chilonzor mavzelari": a mavze is its
   1–3 mahallas joined into one clean outline, drawn plain like any tile). Both cards show the
   same whole district at the same size: on "Mavzelar" the mahallas in no mavze are plain ground,
   never an answer. A tap bubble with a bridge is two lines, the name bold over the small bridge

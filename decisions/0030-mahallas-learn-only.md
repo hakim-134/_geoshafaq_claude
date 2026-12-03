@@ -30,7 +30,8 @@ made mahallas a fourth level of the game's places, playable like a district.
    drawing (`at`), so the faint neighbours, the district's own ground with no mahalla (the airport,
    Qibray's mountains) and the mahallas line up. A mahalla's face is the same drawing with it
    filled (`/v1/places/mahalla-<ref>/face`).
-4. **A quiz per district, biggest first, and Salar's nine as its own quiz.** Biggest first would
+4. **A quiz per district, biggest first, and Salar's nine as its own quiz** (Salar's own quiz
+   was replaced on 2026-12-03 by Qibray's mavzes, decision 0031: Salar is one of them). Biggest first would
    put Salar's mahallas (0.7–4 km²) in Qibray's last levels, and the owner's done line is
    learning *"the mahallas round Salar"*. So Qibray's card has a switch, "Qibray" (60) |
    "Salar" (9); Salar's quiz plays on Qibray's map, framed on its nine. Every mahalla quiz rests

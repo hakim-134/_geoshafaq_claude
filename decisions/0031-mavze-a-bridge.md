@@ -45,8 +45,8 @@ mahalla quiz, "where is this mavze?") and approved it.
 **Option 2.** The mavze is a known name that leads to an unknown one; it never sits between
 district and mahalla.
 
-- **Data:** `shafaq-tools mavzes` reads the mavze names from OpenStreetMap's house addresses in
-  the local OSM file and links each mahalla to the mavze most of its addressed houses name
+- **Data (first build, replaced the same day, below):** `shafaq-tools mavzes` read the mavze names from OpenStreetMap's house addresses in
+  the local OSM file and linked each mahalla to the mavze most of its addressed houses name
   (≥ 6 houses, ≥ 60 %): 96 mavzes and 154 mahallas on 2026-12-02, ten districts with a quiz
   (Chilonzor's kvartals 11–31 lie in Uchtepa, so Uchtepa's quiz is "Chilonzor-…"). Names as people say them: "Sergeli-7" (addresses say "Sirg‘ali"); the
   centre's kvartals as addresses write them, "Minor (C-6)". The names fall under the game's
@@ -62,6 +62,27 @@ district and mahalla.
   prototype.
 - **KADASTR:** a mavze's shape is its mahallas, so everything mavze comes out with the mahallas
   (decision 0023): `mavzes` and its links, `learned` `mavze-%`, `learn_bests` `mavzes-%`.
+
+## Widened the same day: "mavze" means every name between tuman and mahalla
+
+The first build took only what addresses call a mavze or kvartal (96, numbered). The owner, after
+playing it (his words: [P1111-owner-words §13](../P1111-owner-words.md#13-between-tuman-and-mahalla-the-mavze-2026-12-02)):
+*"we are giving it one simple name, mavze, even though it's not always the mavze … we need to
+have them all."* So in the game a **mavze is any name people use between tuman and mahalla**:
+the numbered kvartals and mavzes, massivs (Qoraqamish, TTZ, Kadisheva), dahas (Xumoyun), the old
+city's parts (Beshyog‘och, Chorsu, Ko‘kcha), and in Qibray its shaharchas and villages (Salar,
+Do‘rmon). The goal is **every mahalla of Tashkent and Qibray** in the mavze people would name,
+where one exists. Qibray's "Qibray | Salar" goes: its switch reads "Mahallalar | Mavzelar" like
+the city's, and Salar is one of its mavzes. The list is curated by hand from the sources, kept
+in a file the owner can read and correct.
+
+**Built 2026-12-03:** the list is `api-geo-shafaq/data/mavzes/mavzes.tsv` (in git, names only),
+researched district by district ([research/P1111-mavzes.md](../research/P1111-mavzes.md)): 233
+mavzes covering 397 of the 645 mahallas; every district, Qibray included, has a mavze quiz.
+`shafaq-tools mavzes` loads the file (the automatic reading of OSM addresses is gone; it was a
+research step). A mavze is one per (district, name): a name in two districts is two mavzes, so a
+mavze never leaves its district's drawing. Salar's own quiz (`mahallas-salar`, decision 0030
+point 4) and the quiz card's `name` are gone.
 
 ## Consequences
 

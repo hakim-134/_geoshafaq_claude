@@ -336,3 +336,35 @@ both sides of the palette built.
 > "Adashgan ko‘chalarim", "Ko‘chalarim": I think these are extra things in /learn; can we move
 > these to /me.
 
+
+## 13. Between tuman and mahalla: the "mavze" (2026-12-02)
+
+The owner noticed that in Tashkent there is something between tuman and mahalla, and asked for
+research: *"In life more likely ppl use mavze then mahalla name, so I was thinking should we have
+it or not … To help people of Uzbekistan learn more easily and usefully, what options are best?"*
+After playing the prototype: *"LGTM, I think we should have it."*
+
+Then, after the first build (only the numbered kvartals found in house addresses), on Qibray's
+"Qibray | Salar" switch: *"Salar is not some kind of general name, it is just the name of a
+place … 'Mavzelar' is what I want instead of just 'Salar'."* And, in his own words, what a
+mavze is in this game:
+
+> The thing we are calling mavze is not just about mavze. It's kind of a general name, and it is
+> for things that are between tuman and mahalla. … So please don't just do what is called mavze.
+> Do all of them, because people use those names. … It's about people, how people call it. There
+> are two mahallas, and that's called with a certain mavze name … It doesn't generally have one
+> name. Sometimes it's called shaharcha and so on. And to generalize them we are giving it one
+> simple name, mavze, even though it's not always the mavze. … We are trying to make it so our
+> players can learn from it and use it in actual life. … Typically, if people want to go deeper
+> than the tuman name, they use this name, which we are calling mavze. People don't always use
+> mahalla names, because there are a lot of mahallas, truly a lot. … My guess is you just made the
+> places that are called mavze; the other things you skipped. But we need to have them all, so
+> users can learn and use it in life. It has to be something truly valuable, useful and helpful.
+> … It's not just about Qibray right now. It's about all of Tashkent.
+
+What it means ([decision 0031](decisions/0031-mavze-a-bridge.md)): a **mavze** in GeoShafaq is
+any name people use for a place bigger than a mahalla and smaller than a tuman: a mavze or
+kvartal (Chilonzor-9), a massiv (Qoraqamish, TTZ), a daha (Xumoyun), an old part of the city
+(Beshyog‘och, Chorsu, Ko‘kcha), a shaharcha or a village (Salar, Do‘rmon). All of Tashkent and
+Qibray, not only what documents call "mavze". Qibray's switch reads "Mahallalar | Mavzelar" like
+the city's.

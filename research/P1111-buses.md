@@ -1,6 +1,7 @@
 # P1111 0.3: Tashkent's buses
 
-_Checked 2026-11-11._
+_Checked 2026-11-11. Built in session 10 (2026-12-04): all 23 in the game, each line checked against
+Yandex's map; how each was made is in `api-geo-shafaq/data/buses/README.md`._
 
 ## Verdict
 

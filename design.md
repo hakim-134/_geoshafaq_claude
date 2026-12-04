@@ -120,6 +120,21 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   "Bu — Fransiya", with its small flag in a flags quiz, "Poytaxti — Parij" under it in a capitals
   quiz. On a continent a finger on a big country picks it at once; where dots crowd the first tap
   zooms in.
+  **Tashkent's buses** (P1111 3.5, [decision 0034](decisions/0034-buses-on-tashkents-map.md)): on
+  Tashkent city's card a switch "Tumanlar" | "Avtobuslar" (the card keeps its height: the
+  "Xaritada top" row stays as empty room, so nothing jumps). With "Avtobuslar" the map draws all
+  23 routes, the known ones gold on a deep-teal edge, the rest thin and quiet; lines take no taps.
+  The card is "Toshkent avtobuslari", no "Xaritada top | Nomini top" (a bus is asked one way). In
+  the quiz the city is plain ground with its district names quiet where they fit, off the line;
+  the asked route is one bold gold line with a deep-teal edge and a light halo, round joins, a dot
+  at each end; the camera holds the city and the whole route (24 and 115 leave the city). The pill
+  "Bu qaysi avtobus?"; the keys are the numbers alone, big and leaning (2, then 4, then 6; 2 or 3
+  a row). After the answer, right or wrong: the keys green or red as always, the district names
+  fade, the camera glides to the route, its main stops appear as white dots with their names (the
+  two ends always and bolder; a middle stop whose name fits nowhere loses its dot too, never a dot
+  without a name), the pill says only "131-avtobus", and "Davom etish" waits. Stop names are 15 px
+  on a laptop (16 px for the ends). A bus's face is the city's districts, plain, with its one gold
+  line; the end card's picture is the city with the known routes gold.
 - **A quiz** (`/learn/<quiz>`, the tabs hidden): StudyGe's screen. The map is the whole screen;
   the question is one line in a pill at the top (the name; "Bu qayer?" for name it; a second
   line for the two steps); × top left, "4 / 10" bottom left, "✓ 7" top right in Sinov. A tap

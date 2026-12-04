@@ -1,7 +1,7 @@
 # 0033 — Every map zooms; names appear where they fit; a page with a map never scrolls
 
 - **Date:** 2026-12-03
-- **Status:** accepted
+- **Status:** accepted; point 3's "never in a quiz" narrowed by [0034](0034-buses-on-tashkents-map.md) to "never where a name is the answer"
 - **Deciders:** the owner ("every map being zoomable … names of places appear when there is
   enough place … I don't want any page-with-map being scrollable"; "not exactly like Google
   Maps … if a user zooms in, no need to go into it"; Profil: the map on top, the list scrolls

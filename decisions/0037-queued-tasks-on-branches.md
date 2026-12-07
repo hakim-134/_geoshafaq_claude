@@ -21,7 +21,8 @@ reviews when he can. Decision 0002 kept one branch, `main`.
 2. **A finished task is committed on its branch and the branch is pushed** to GitHub, never
    `main`. Its report moves to "Waiting" in [schtodo.md](../schtodo.md) with the branch's name, and
    the queue goes on (`State: ready`): the next run starts from that branch.
-3. **The owner reviews when he can.** His "push" about a waiting task merges its branch into
+3. **The owner reviews when he can.** (Since [0039](0039-push-saves-merge-is-the-owners.md): his
+   "push" only saves a branch; his "merge to main" does what follows.) His word about a waiting task merges its branch into
    `main` (a fast-forward: the chain sits on `main`) and pushes `main`; the tasks before it in the
    chain come with it. Merged branches go, locally and on GitHub. Feedback on a waiting task is
    fixed on the newest branch of the chain, so the chain stays one line.

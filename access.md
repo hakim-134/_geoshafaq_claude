@@ -20,20 +20,22 @@ access, no permission questions. This page is the detail behind
   `alw…` working branches here. **Queued (schtodo) tasks run on their own branches**,
   `cldYYYYMMDD_<word>` in all three repos, each made from the one before; a finished task is
   committed there and its branch pushed, never `main` ([decision 0037](decisions/0037-queued-tasks-on-branches.md)).
-  The owner's "push" about a waiting task merges its branch into `main` (fast-forward), pushes
-  `main` and deletes the merged branches, locally and on GitHub. `cld20261028`, the redesign's branch, went into `main` on 2026-11-03 and is
+  **Every task, in a live session too, works on such a branch** (made from the newest one in
+  Waiting, or from `main` when none waits), and **`main` changes only on the owner's "merge to
+  main"** after he has reviewed it ([decision 0039](decisions/0039-push-saves-merge-is-the-owners.md)). `cld20261028`, the redesign's branch, went into `main` on 2026-11-03 and is
   gone. One other branch stays: `cld20261103_maps`, the parked players' maps.
-- Nothing is committed until the owner says **"push"** (or `p2r`, "git push", "commit and
-  push"). Then, in each repo here that has changes:
+- **"push"** (or `p2r`, "git push", "commit and push") **saves progress on the task's branch**,
+  never `main`; "LGTM" is not "merge". In each repo here that has changes:
   1. `git status`. Build output, dumps and keys must not go in; if one shows up, add it to
      `.gitignore` instead.
   2. Commit all of it, other sessions' changes included: the owner tested the whole working
      tree. Short English messages that say what changed for the player; a few commits when
      the work splits easily, otherwise one.
-  3. `git push origin main`. Rejected because the branch moved? `git pull --rebase`, then push again. Resolve conflicts you understand; otherwise stop and name the files.
-  4. The checked-out branch is a queued task's `cld…` branch? Commit there, merge it into `main`
-     (fast-forward), push `main`, delete the merged branches. Then in [schtodo.md](schtodo.md)
-     move the approved tasks from Waiting (or Now, on `State: review`) into Log as done.
+  3. `git push -u origin <the cld… branch>`. Rejected because it moved? `git pull --rebase`,
+     then push again. Resolve conflicts you understand; otherwise stop and name the files.
+- **"merge to main"** (the owner's own words, after his review): merge the reviewed `cld…`
+  branches into `main` (fast-forward), push `main`, delete the merged branches locally and on
+  GitHub, and in [schtodo.md](schtodo.md) move those tasks from Waiting into Log as done.
 - Never force-push, rewrite pushed history or delete tags.
 - A push deploys nothing: no server pulls `main` by itself ([deploy.md](deploy.md)).
 - `~/131/git.sriss.uz/abdullayevsh/_claude` (the owner's general rules) changes only when a

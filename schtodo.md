@@ -48,7 +48,7 @@ Try this
 Not done / known issues
 - `photo-off` doesn't reach a room that is already open; the photo stays there until the room ends.
 - From the taste review, declined: keeping a spare photo when you switch to an emoji (one face at a time); merging "Hamyon" into "Do‘kon" (your "as they are"); the guest's sign-in sheet is 79 words (the Telegram sheet's own text).
-- Assumed: Opus led in Fable's place. Decision 0036. The owner's "merge to main" merges this branch into `main` (decision 0039).
+- Assumed: Opus led in Fable's place. Decision 0036. The owner's "push" merges this branch into `main`.
 
 ### P1111 session 13 (5.1): the duel · branch `cld20261207_duel`
 
@@ -69,7 +69,7 @@ Not done / known issues
 - The lobby with two players is 38 words (35 asked): most are the map's region names; left.
 - Declined from the code review: a guest renames only in the lobby, not during a duel; the rounds list scrolls with the page under the map, not in its own panel.
 - On a short phone (iPhone SE), the winner's face and title share one line to leave room for the map; not played at that size.
-- Assumed: Opus led in Fable's place. Decision 0038. Your "merge to main" merges this branch (`cld20261207_photo` comes with it) into `main`; "push" only saves it (decision 0039).
+- Assumed: Opus led in Fable's place. Decision 0038. Your "push" merges this branch (`cld20261207_photo` comes with it) into `main`.
 
 ## Next
 

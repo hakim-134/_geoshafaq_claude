@@ -33,14 +33,13 @@ More: [owner.md](owner.md).
 
 The owner, 2026-10-24: *"You have all access to Git, like databases, Docker, containers,
 code, secrets, API keys, everything."* *"Privacy is no matters here … What matters is making
-the product."* (On 2026-12-08 "push" became *saving progress on the task's branch*; `main` waits
-for the owner's "merge to main", [decision 0039](decisions/0039-push-saves-merge-is-the-owners.md).) There are no
+the product."* *"When I say git push, you need to push to main branch, simple."* There are no
 real secrets here: no players' data yet, only development keys.
 
 | Area | Without asking, Claude may | Details |
 |---|---|---|
 | Code | read and change everything under `~/131/github.com/hakim-134/` | [access.md §1](access.md#1-code) |
-| Git | read-only git any time; every task on its own `cld…` branch; on **"push"**, commit and push that branch; `main` only on the owner's **"merge to main"** ([decisions 0037](decisions/0037-queued-tasks-on-branches.md), [0039](decisions/0039-push-saves-merge-is-the-owners.md)) | [access.md §2](access.md#2-git) |
+| Git | read-only git any time; on **"push"**, commit and push `main`; queued tasks on their own branches, pushed ([decision 0037](decisions/0037-queued-tasks-on-branches.md)) | [access.md §2](access.md#2-git) |
 | Keys | read and use every key and password of this project, and show them in chat. They only stay out of git | [access.md §3](access.md#3-secrets-and-keys) |
 | Docker | build, run, recreate and remove Shafaq's own containers and images | [local.md](local.md) |
 | Databases | in the shared `postgres`: create, migrate, fill, reset and drop the `shafaq_*` databases; in the shared `redis`: database 1 | [local.md §2](local.md#2-the-shared-postgres-and-redis) |
@@ -53,8 +52,7 @@ the owner's other projects on this laptop ([access.md §6](access.md#6-still-the
 
 | The owner says | Claude does |
 |---|---|
-| **"push"** (also `p2r`, "git push") | save progress: commit the work on the task's own `cld…` branch and push that branch, **never `main`**; "LGTM" is not a merge ([decision 0039](decisions/0039-push-saves-merge-is-the-owners.md)) |
-| **"merge to main"** (only the owner's own words, after he has reviewed at the laptop) | merge the reviewed branches into `main`, push `main`, delete them, Waiting → Log ([access.md §2](access.md#2-git)) |
+| **"push"** (also `p2r`, "git push") | commit the uncommitted work in the repos here and push `main`; on a queued task's branch, merge it into `main` ([access.md §2](access.md#2-git)) |
 | **"docker up"** (also "update docker") | rebuild and restart the two local containers from the current code, play it once, give the links ([local.md §3](local.md#3-docker-up)) |
 | **"steve jobs"** | the taste review of what runs now, in a fresh agent ([skills/steve-jobs](skills/steve-jobs/SKILL.md)) |
 | **`+w/b&as`** (added to a task; only then) | with before & after screenshots: photograph the game before the first edit; the task ends with one page of what was asked and every change, before next to after ([skills/before-after](skills/before-after/SKILL.md)) |
@@ -175,10 +173,9 @@ change would make a later rename harder.
   ([decision 0023](decisions/0023-kadastr-borders.md)). Everything that exists because of them
   carries a `KADASTR:` comment, every row its source, and the file stays out of git, so it
   can all come out in one go.
-- One long-lived branch, `main` ([decision 0002](decisions/0002-deploy-branches.md)); every task
-  runs on its own branch, made from the task before's, pushed on "push", and merged only on the
-  owner's "merge to main" (decisions [0037](decisions/0037-queued-tasks-on-branches.md),
-  [0039](decisions/0039-push-saves-merge-is-the-owners.md)).
+- One long-lived branch, `main` ([decision 0002](decisions/0002-deploy-branches.md)); a queued task
+  runs on its own branch, made from the task before's, and is merged on the owner's "push"
+  ([decision 0037](decisions/0037-queued-tasks-on-branches.md)).
 - No database or cache containers of our own: the shared `postgres` and `redis` only
   ([decision 0010](decisions/0010-local-docker.md)).
 - How the code works is in each code repo's `README.md`, not here.

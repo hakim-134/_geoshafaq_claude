@@ -299,6 +299,12 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   "✓ Ko‘cha o‘rganildi" with a rising note.
 - **A face on the gold coin must show**: no mostly-yellow emoji among the faces (🌙 ⭐ 🍋 🌽 🌻
   went, 2026-11-23).
+- **The duel** (P1111 5.1, [decision 0038](decisions/0038-the-duel.md)): GeoGuessr's feel in our
+  kit. Two slanted health bars at the top (yours at the left), each with the face, the name, the
+  health in the heavy digits and "×1.5" on the face's corner; gold under 3 000, red under 1 000.
+  The "15" pill once the first guess is in. The result's band is the only place with numbers:
+  scores count up, crash, the hit flies into the loser's bar, and the one hit gets a red pulse
+  at the edges. The end is kind: "G‘ALABA!" or "Bu safar {name}", never a red "you lost".
 - **A face is the player's own photo, or their emoji** (P1111 4.2, [decision 0036](decisions/0036-own-photo.md)):
   one `Face` everywhere (Profil's coin, the tab bar, lobbies, tables, result pins, podiums,
   boards), round, inside the bought frame; no photo, or it fails to load: the emoji. A signed-in

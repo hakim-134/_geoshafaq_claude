@@ -15,11 +15,20 @@ Runs rewrite State, Now and Log; the owner edits Next.
 
 ## State
 
-State: ready
+State: working
 
 ## Now
 
-Nothing.
+P1111 session 13: [P1111-prompts.md §13](P1111-prompts.md#13-the-duel), the duel (5.1), on branch `cld20261207_duel` (all three repos, made from `cld20261207_photo`). Built and played; **almost done**. Stopped 23:15 in the owner's live session (a0bc5aa8) at Claude 91% of the 5-hour window; the work so far is committed on the branch and pushed.
+
+Done: the duel on the server (`internal/room/duel.go`, `make test` green) and in the game (`src/lib/game/duel/`, npm check/test green); a `duel` playtest journey (`npm run playtest -- --only duel --views phone-light`, passes); the steve-jobs review ("Not yet", 10 points) and one fix round: 8 of 10 pass the re-check (shots `~/.claude/jobs/a0bc5aa8/tmp/pt-duel2/`). Written down: P1111 5.1 ticked, roadmap, design.md, decision 0038, both AGENTS.md.
+
+**Left for the next run (in this order):**
+1. `git -C <each repo> checkout cld20261207_duel` (it should already be checked out).
+2. Fix the duel's end screen on a phone (`src/lib/game/duel/DuelEnd.svelte` and what it uses): the rounds map between the table and "YANA DUEL" is a thin ~150 px strip cut by a fade, showing no pins or lines, and a tap on a round row only tints it. Wanted: full width, ~300 px tall, every round's flag and both pins with lines, framed on Uzbekistan; a row tap zooms that map to that round, in place. (The `duel` journey sends the friend's guess to lat −30, lon 20 on purpose; frame on the real places and guesses, not on far junk.) Also make the red edge pulse on the hit player's phone clearly visible (today a faint pink): the same strength as the 15-s clock's glow. Lobby with two players is 38 words; trim to under 35 if easy.
+3. Codex review of both repos' diffs against `cld20261207_photo` (`git diff cld20261207_photo`), effort high; fix what a player or the data would hit.
+4. `npm run lcl`, `make lcl`; `npm run playtest -- --only duel --views phone-light,phone-dark`; one Sonnet re-check of the end map, the red pulse, and 1–10 from the review (list in Log 23:15 below).
+5. Commit on `cld20261207_duel`, push; move this report into Waiting (replace "almost done" with the finished report in owner.md's format; to try: Do‘stlar → "Duel" → send the link → BOSHLASH, on two phones); State: ready; Log line.
 
 ## Waiting
 
@@ -48,12 +57,13 @@ Not done / known issues
 
 ## Next
 
-1. P1111 session 13: [P1111-prompts.md §13](P1111-prompts.md#13-the-duel), the duel (5.1). Start: in all three repos `git checkout cld20261207_photo && git checkout -b cld<today>_duel`.
-2. P1111 session 14: [P1111-prompts.md §14](P1111-prompts.md#14-strangers-and-the-rating), strangers and the rating (5.2–5.4)
-3. P1111 session 15: [P1111-prompts.md §15](P1111-prompts.md#15-finished), finished (6.1)
+1. P1111 session 14: [P1111-prompts.md §14](P1111-prompts.md#14-strangers-and-the-rating), strangers and the rating (5.2–5.4)
+2. P1111 session 15: [P1111-prompts.md §15](P1111-prompts.md#15-finished), finished (6.1)
 
 ## Log
 
+- 2026-12-07 23:15: session 13 committed so far on `cld20261207_duel` and pushed; left: the phone end map, the red pulse, a Codex review (see Now). Review points 23:15: (1) one score in the band only (2) hit felt: red edges + red bar piece (3) end map on phone (4) lobby: empty seat is the invite, no plate/QR when full (5) no DO‘STNI CHAQIRISH on the end (6) end: two bars, no ♥ rows (7) ×badge on the face's corner (8) one-line waiting bar (9) "O‘rta · ♥ 6 000" (10) no "Yana bir bor?".
+- 2026-12-07 22:35: session 13 (the duel) started in the live session on the owner's order, branch `cld20261207_duel`.
 - 2026-12-07 23:40: session 12 committed on `cld20261207_photo` and pushed (all three repos); the queue goes on (decision 0037, the owner's choice); State: ready.
 - 2026-12-07 23:10: run a0bc5aa8 finished P1111 session 12 (your own photo); State: review.
 - 2026-12-07 20:00: run a0bc5aa8 started P1111 session 12 (Profil; your own photo).

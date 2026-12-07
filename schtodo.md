@@ -15,20 +15,11 @@ Runs rewrite State, Now and Log; the owner edits Next.
 
 ## State
 
-State: working
+State: ready
 
 ## Now
 
-P1111 session 13: [P1111-prompts.md §13](P1111-prompts.md#13-the-duel), the duel (5.1), on branch `cld20261207_duel` (all three repos, made from `cld20261207_photo`). Built and played; **almost done**. Stopped 23:15 in the owner's live session (a0bc5aa8) at Claude 91% of the 5-hour window; the work so far is committed on the branch and pushed.
-
-Done: the duel on the server (`internal/room/duel.go`, `make test` green) and in the game (`src/lib/game/duel/`, npm check/test green); a `duel` playtest journey (`npm run playtest -- --only duel --views phone-light`, passes); the steve-jobs review ("Not yet", 10 points) and one fix round: 8 of 10 pass the re-check (shots `~/.claude/jobs/a0bc5aa8/tmp/pt-duel2/`). Written down: P1111 5.1 ticked, roadmap, design.md, decision 0038, both AGENTS.md.
-
-**Left for the next run (in this order):**
-1. `git -C <each repo> checkout cld20261207_duel` (it should already be checked out).
-2. Fix the duel's end screen on a phone (`src/lib/game/duel/DuelEnd.svelte` and what it uses): the rounds map between the table and "YANA DUEL" is a thin ~150 px strip cut by a fade, showing no pins or lines, and a tap on a round row only tints it. Wanted: full width, ~300 px tall, every round's flag and both pins with lines, framed on Uzbekistan; a row tap zooms that map to that round, in place. (The `duel` journey sends the friend's guess to lat −30, lon 20 on purpose; frame on the real places and guesses, not on far junk.) Also make the red edge pulse on the hit player's phone clearly visible (today a faint pink): the same strength as the 15-s clock's glow. Lobby with two players is 38 words; trim to under 35 if easy.
-3. Codex review of both repos' diffs against `cld20261207_photo` (`git diff cld20261207_photo`), effort high; fix what a player or the data would hit.
-4. `npm run lcl`, `make lcl`; `npm run playtest -- --only duel --views phone-light,phone-dark`; one Sonnet re-check of the end map, the red pulse, and 1–10 from the review (list in Log 23:15 below).
-5. Commit on `cld20261207_duel`, push; move this report into Waiting (replace "almost done" with the finished report in owner.md's format; to try: Do‘stlar → "Duel" → send the link → BOSHLASH, on two phones); State: ready; Log line.
+(empty: the next run starts P1111 session 14 from `cld20261207_duel`)
 
 ## Waiting
 
@@ -55,6 +46,27 @@ Not done / known issues
 - From the taste review, declined: keeping a spare photo when you switch to an emoji (one face at a time); merging "Hamyon" into "Do‘kon" (your "as they are"); the guest's sign-in sheet is 79 words (the Telegram sheet's own text).
 - Assumed: Opus led in Fable's place. Decision 0036. The owner's "push" merges this branch into `main`.
 
+### P1111 session 13 (5.1): the duel · branch `cld20261207_duel`
+
+Finished and pushed 2026-12-08. Begun in your live session (a0bc5aa8) on 12-07, finished by the run `schtodo geo` of 12-08 01:34 (8ee856c7), on Opus.
+
+Ready to try: http://localhost:8130 (phone on the laptop's Wi-Fi: http://10.42.0.1:8130)
+
+What changed
+- Do‘stlar → switch on "Duel": two seats with VS, the empty seat is the invite. 6 000 health each; after every round the lower score loses the difference × the winner's multiplier (+0.5 per round won); once one has guessed, the other has 15 s.
+- Health bars at the top. After each round the scores count up, crash, and the hit flies into the loser's bar; on the hit player's phone the edges beat red, as strong as the clock's last seconds.
+- The end: "G‘ALABA!" / "Bu safar {name}" / "Durang", the two bars, and on a phone the rounds' map right under them (every flag and both pins over Tashkent), staying at the top while the rounds scroll; tap a round and the map zooms to it. "Yana duel".
+- From the code review: a phone that drops for a moment keeps its 15 s; a player who leaves or is kicked keeps their face on the end screen; no street swap after the first guess; a duel's share says who won, not "2nd of 2".
+
+Try this
+- On two phones: Do‘stlar → "Duel" → send the link → BOSHLASH; play to the end, then tap a round on the end screen.
+
+Not done / known issues
+- The lobby with two players is 38 words (35 asked): most are the map's region names; left.
+- Declined from the code review: a guest renames only in the lobby, not during a duel; the rounds list scrolls with the page under the map, not in its own panel.
+- On a short phone (iPhone SE), the winner's face and title share one line to leave room for the map; not played at that size.
+- Assumed: Opus led in Fable's place. Decision 0038. Your "push" merges this branch (`cld20261207_photo` comes with it) into `main`.
+
 ## Next
 
 1. P1111 session 14: [P1111-prompts.md §14](P1111-prompts.md#14-strangers-and-the-rating), strangers and the rating (5.2–5.4)
@@ -62,6 +74,8 @@ Not done / known issues
 
 ## Log
 
+- 2026-12-08 02:04: session 13 (the duel) finished, committed on `cld20261207_duel` and pushed (all three repos); report in Waiting; State: ready.
+- 2026-12-08 01:34: schtodo run (Opus) continues session 13 from Now step 2 (end map, red pulse).
 - 2026-12-07 23:15: session 13 committed so far on `cld20261207_duel` and pushed; left: the phone end map, the red pulse, a Codex review (see Now). Review points 23:15: (1) one score in the band only (2) hit felt: red edges + red bar piece (3) end map on phone (4) lobby: empty seat is the invite, no plate/QR when full (5) no DO‘STNI CHAQIRISH on the end (6) end: two bars, no ♥ rows (7) ×badge on the face's corner (8) one-line waiting bar (9) "O‘rta · ♥ 6 000" (10) no "Yana bir bor?".
 - 2026-12-07 22:35: session 13 (the duel) started in the live session on the owner's order, branch `cld20261207_duel`.
 - 2026-12-07 23:40: session 12 committed on `cld20261207_photo` and pushed (all three repos); the queue goes on (decision 0037, the owner's choice); State: ready.

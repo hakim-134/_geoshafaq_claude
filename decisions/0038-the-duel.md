@@ -26,7 +26,8 @@ play something else without the street paths branching on it.
    clock until the first guess, then 15 s for the other; at the deadline a placed pin counts, no
    pin scores 0. The rules' round count doesn't apply.
 3. **How it ends:** a health at 0; a player who leaves loses (a kick ends it by health, so a host
-   can't kick their way to a win); after round 30 the higher health wins, equal is a draw. The
+   can't kick their way to a win; one who leaves or is kicked stays on the end screen, face and
+   name, until the next game); after round 30 the higher health wins, equal is a draw. The
    deciding round's result shows like any other; then the end.
 4. **Its own screens, the street screens untouched** (`src/lib/game/duel/`, `internal/room/duel.go`):
    two slanted health bars at the top with the faces, the health and a "×1.5" badge; the "15"

@@ -304,7 +304,11 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   health in the heavy digits and "×1.5" on the face's corner; gold under 3 000, red under 1 000.
   The "15" pill once the first guess is in. The result's band is the only place with numbers:
   scores count up, crash, the hit flies into the loser's bar, and the one hit gets a red pulse
-  at the edges. The end is kind: "G‘ALABA!" or "Bu safar {name}", never a red "you lost".
+  at the edges, as strong as the last seconds' glow (two beats, held, gone in 1.5 s). The end is
+  kind: "G‘ALABA!" or "Bu safar {name}", never a red "you lost". On a phone the rounds' map
+  (300 px, every flag and both pins, framed on Uzbekistan, far guesses drawn but not framed)
+  sits under the bars and stays at the top while the rounds scroll under it, so a tap on a
+  round zooms it in place; a laptop keeps it as the right-hand column.
 - **A face is the player's own photo, or their emoji** (P1111 4.2, [decision 0036](decisions/0036-own-photo.md)):
   one `Face` everywhere (Profil's coin, the tab bar, lobbies, tables, result pins, podiums,
   boards), round, inside the bought frame; no photo, or it fails to load: the emoji. A signed-in

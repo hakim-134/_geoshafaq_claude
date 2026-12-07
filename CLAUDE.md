@@ -57,6 +57,7 @@ the owner's other projects on this laptop ([access.md §6](access.md#6-still-the
 | **"steve jobs"** | the taste review of what runs now, in a fresh agent ([skills/steve-jobs](skills/steve-jobs/SKILL.md)) |
 | **`+w/b&as`** (added to a task; only then) | with before & after screenshots: photograph the game before the first edit; the task ends with one page of what was asked and every change, before next to after ([skills/before-after](skills/before-after/SKILL.md)) |
 | **"do P1111 3.2"** (or "do P1028 2.1", "do 3.2") | that task from [P1111.md](P1111.md) (or [P1028.md](P1028.md), or `PLAN.md`); tick it there and update [roadmap.md](roadmap.md). A P1111 task is done the way [P1111 §4](P1111.md#4-how-each-session-works) says |
+| **`schtodo 01:00`** (also `now`, `weekend`, `off`, `status`, `log`; or "add X to schtodo") | the scheduled to-do: queued tasks run while the owner is away, one per run, each waiting for the owner's "push" before the next. The queue and its settings: [schtodo.md](schtodo.md); the rules: `_claude/skills/schtodo/SKILL.md` |
 
 ## Who plays
 
@@ -189,6 +190,7 @@ change would make a later rename harder.
 | Look and feel | [design.md](design.md) |
 | What's next | [roadmap.md](roadmap.md) |
 | **The order now (2026-11-11): the finished game, in 15 sessions** | [P1111.md](P1111.md); one prompt per session: [P1111-prompts.md](P1111-prompts.md) |
+| Tasks queued to run while the owner is away (`schtodo`): the queue, what's in progress | [schtodo.md](schtodo.md) |
 | What the owner wants, in their own words (2026-11-10/11) | [P1111-owner-words.md](P1111-owner-words.md) |
 | What was checked before building: the three model games, the data for mahallas, buses and the world | [research/](research/) |
 | The order before it (2026-10-28); its open stages wait for P1111 | [P1028.md](P1028.md) |

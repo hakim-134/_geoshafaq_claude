@@ -3,7 +3,9 @@
 The owner sends these in order, one per new Claude Code session opened in
 `~/131/github.com/hakim-134`, **with Fable as the session's model**, each after the last one is
 played and pushed. A prompt that says "Send only when" waits for that. They match the "Next up"
-table in [P1111.md](P1111.md#next-up).
+table in [P1111.md](P1111.md#next-up). Since 2026-12-07 the rest are also queued in
+[schtodo.md](schtodo.md), so they can run while the owner is away, on Opus (Fable needs paid
+credits on this account), each one still waiting for the owner's "push".
 
 Every prompt ends with "Follow P1111 §4": Fable leads, decides and checks; Opus agents build;
 Sonnet agents do the plain work; the game is brought up and played before anything is reported

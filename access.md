@@ -27,6 +27,8 @@ access, no permission questions. This page is the detail behind
      tree. Short English messages that say what changed for the player; a few commits when
      the work splits easily, otherwise one.
   3. `git push origin main`. Rejected because the branch moved? `git pull --rebase`, then push again. Resolve conflicts you understand; otherwise stop and name the files.
+  4. [schtodo.md](schtodo.md) says `State: review`? The push approves that task: move Now into
+     Log as done, empty Now, set `State: ready`, and commit that file with the rest.
 - Never force-push, rewrite pushed history or delete tags.
 - A push deploys nothing: no server pulls `main` by itself ([deploy.md](deploy.md)).
 - `~/131/git.sriss.uz/abdullayevsh/_claude` (the owner's general rules) changes only when a

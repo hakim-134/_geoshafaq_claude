@@ -15,16 +15,11 @@ Runs rewrite State, Now and Log; the owner edits Next.
 
 ## State
 
-State: working
+State: ready
 
 ## Now
 
-P1111 session 15: [P1111-prompts.md §15](P1111-prompts.md#15-finished), finished (6.1), on branch `cld20261208_finish` (all three repos, made from `cld20261208_rating`). Started 2026-12-08 in the owner's live session (8ee856c7) on the owner's "continue to the next task", on Opus. Codex is out of credits until ~06:38: Claude agents do its share.
-
-Plan: (1) the full playtest, phone-light + laptop (the Yandex key: stop on 403); (2) steve-jobs of every tab (fresh Opus agent) → fix musts → one re-check; (3) leftovers hunt (Go deadcode/staticcheck, unused routes, i18n keys, API fields) by agents → remove; (4) uz/ru/en check by script; (5) KB true again (CLAUDE.md, design.md, roadmap.md, READMEs); (6) play §0's picture; (7) the owner's one-page report (artifact); write down, commit, push the branch.
-
-Done: branch made; (4) uz/ru/en checked by script (`~/.claude/jobs/8ee856c7/tmp/i18n.mjs`): 464 keys in each, no wrong `o‘`/`g‘`, nothing empty or untranslated; server texts clean. (1) full playtest phone-light + laptop done (`tmp/full/`, 304 shots): 24/26; solo's page error was a real old bug (DistrictSheet read the place after closing; it broke the page, the next came up blank) — fixed (`src/lib/maps/DistrictSheet.svelte` keeps the last card); shop failed on test races (tab bar under the target; the wallet's Do‘kon tapped while leaving) — playtest fixed, shop passes both views (`tmp/re5/`). Migration 00028 applied in lcl. (3) leftovers agent done: removed `maps.IsMiss`, query `GetPanorama`, API fields `Stats.avgRound`, `ProfileStats.avgRound/rounds/km`, 5 dead game bits, 9 i18n keys ×3, 5 CSS classes/tokens, 2 coin images; checks green. The SVG `outline` fields then removed by an agent (contract, import steps, queries, migration 00028 drops `places.outline_svg`; checks green). Kept: real-data fields nobody reads (kept); `/places` redirect (old links); `coin-*.png` masters; `barg.ReasonRefund`.
- (5) KB agent done (CLAUDE.md, design, roadmap, local, owner, deploy, both READMEs fixed; uncommitted). Its leftovers, fixed by the lead: env.example `STRANGERS`, Makefile `setup` comment, P1111 §12 item 1 struck; open: `deploy/env.example` lacks `STRANGERS`; Makefile `setup` comment; playtest header (30 guests/h → 120, six journeys missing); P1111 §12 item 1 not struck; `shafaq-lab` container still runs (local.md says remove after the look: ask-free, but keep for now); README row for `/places` if the leftovers agent removes it.
+(empty: P1111 is done; nothing queued)
 
 ## Waiting
 
@@ -95,12 +90,32 @@ Not done / known issues
 - The queue lives in the server's memory: fine for one server, needs Redis if there are ever two.
 - Assumed: Opus led in Fable's place; Claude did Codex's share after its credits ran out (no Codex review of this task). Decision 0040. Your "push" merges this branch (the photo and the duel come with it) into `main`.
 
+### P1111 session 15 (6.1): finished · branch `cld20261208_finish`
+
+Finished and pushed 2026-12-08, in your live session (8ee856c7), on Opus. Codex was out of credits; Claude agents did its share.
+
+The one page for you (finished, what waits, what to buy): https://claude.ai/artifact/TmCHReH9eH8AqsiUtWfwD5
+
+What changed
+- Every journey played on a phone and a laptop: all pass. Two phone bugs found and fixed: a tap on a district of Profil's map now opens its sheet (it opened and shut at once), and that sheet no longer breaks the page.
+- Leftovers removed: dead server code, four API fields nothing read, the places' old SVG outlines (a migration drops them), nine unused texts, unused styles and two images.
+- Every text checked in Uzbek, Russian and English; the knowledge base and both READMEs true again.
+- Small: no "· 0 ta duel" on Profil, no "0 ball · Yenga olasizmi?" on a challenge from a 0 score.
+
+Try this
+- Profil on the phone: tap a district of "Sizning Toshkentingiz".
+
+Not done / your call
+- The last taste review said "Not yet". Its two big points are your own earlier choices and wait for your word: the green key playing the place on screen (decision 0027), and the O‘rganish card's "Xaritada top | Nomini top" switch and level stepper. Four smaller ones too (on the page).
+- Your "push" merges this branch (photo, duel and strangers come with it) into `main`.
+
 ## Next
 
 (empty: P1111 ends with session 15)
 
 ## Log
 
+- 2026-12-08 04:39: session 15 (finished) done, committed on `cld20261208_finish` and pushed (all three repos); report in Waiting; P1111 complete; State: ready.
 - 2026-12-08 03:35: session 15 (finished) started in the owner's live session (8ee856c7), branch `cld20261208_finish`.
 - 2026-12-08 02:57: session 14 (strangers, the rating) finished, committed on `cld20261208_rating` and pushed (all three repos); report in Waiting; State: ready.
 - 2026-12-08 02:21: session 14 (strangers, the rating) started in the owner's live session (8ee856c7), branch `cld20261208_rating`.

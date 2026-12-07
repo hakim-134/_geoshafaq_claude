@@ -309,6 +309,14 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   (300 px, every flag and both pins, framed on Uzbekistan, far guesses drawn but not framed)
   sits under the bars and stays at the top while the rounds scroll under it, so a tap on a
   round zooms it in place; a laptop keeps it as the right-hand column.
+- **Strangers and the rating** (P1111 5.2–5.4, [decision 0040](decisions/0040-strangers-and-the-rating.md)):
+  O‘yin keeps one green key; "Notanish bilan duel" is a chip under it. Its sheet has two cards
+  with a place's face each (Butun O‘zbekiston for rating, the picked place for fun). The search is
+  one calm screen: the place's face faint behind, a gold pulse, "Raqib qidirilmoqda…", the line of
+  what is sought, the clock, real others only; alone after 15 s it says so in four words and
+  gives three choices. The found beat (1.6 s) shows the rival's face, name and rating. At a rated
+  end, "Reyting 1 016 +16" under each bar: the gain gold, a loss quiet (never red). The table
+  "Eng yaxshilar" is a milk list with faces; your row gold-edged.
 - **A face is the player's own photo, or their emoji** (P1111 4.2, [decision 0036](decisions/0036-own-photo.md)):
   one `Face` everywhere (Profil's coin, the tab bar, lobbies, tables, result pins, podiums,
   boards), round, inside the bought frame; no photo, or it fails to load: the emoji. A signed-in

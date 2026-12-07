@@ -15,19 +15,11 @@ Runs rewrite State, Now and Log; the owner edits Next.
 
 ## State
 
-State: working
+State: ready
 
 ## Now
 
-P1111 session 14: [P1111-prompts.md §14](P1111-prompts.md#14-strangers-and-the-rating), strangers, the rating, fair play (5.2–5.4), on branch `cld20261208_rating` (all three repos, made from `cld20261207_duel`). Started 2026-12-08 in the owner's live session (8ee856c7) on the owner's "let's do the next task", on Opus.
-
-Done: branch made; read the prompt, P1111 5.2–5.4, research (Elo, one table); the contract written in `api-geo-shafaq/api/openapi.yaml` (`/v1/match`, `/v1/ratings`, `RoomState.stranger`, `RoomDuel.ratings`, `AppConfig.strangers`, `User/PublicUser.rating`; `make gen` + `npm run gen` done). Design (lead): a quiet "Notanish bilan duel" key under Play → sheet "Reyting uchun" (all Uzbekistan, accounts) / "Shunchaki" (the picked place) + "Halol o‘yin"; a `/duel` search page polling every 2 s, "nobody there" after 15 s with Kutaman / Do‘st bilan / Yolg‘iz; stranger rooms with no host, "Yangi raqib" at the end, rating change under the bars; Profil row → `/rating` table; Elo K 32 from 1 000; `fair_flags` (≤0.1 km in ≤8 s) + `shafaq-tools suspects`; `STRANGERS` env, on in lcl; `cmd/matchsim`. Building: Codex xhigh on both repos at once (briefs `~/.claude/jobs/8ee856c7/tmp/brief-s14-api.md`, `brief-s14-web.md`).
-
-Built by Codex (both repos, uncommitted) until **Codex ran out of credits** (5-hour window, ~02:30); Claude carries on. Server: `internal/match` (queue), `internal/rating` (Elo), `internal/room/stranger.go`, `internal/httpapi/match.go`, migration 00027 (`users.rating`, `rated_duels`, `fair_flags`), `cmd/matchsim`, `shafaq-tools suspects`; lead fixed stranger rooms to use `rules.Default` (the map row's rules failed validation); `make test` green. Web: `StrangerSheet.svelte`, `/duel`, `/rating`, Profil row, the room's stranger mode, playtest journey `strangers`; check/test green.
-
-docker up done; `matchsim` passes (two rated duels 1000 → 1016 / 984, fun unchanged, lone sees 0); playtest `strangers` phone-light passes (shots `~/.claude/jobs/8ee856c7/tmp/s14a/`). Written: decision 0040, local.md (matchsim), before-launch.md (STRANGERS off until the license). Steve-jobs review running (Opus agent, shots in `tmp/sj14/`).
-
-Left (after the review): fix its musts, one re-check, P1111 5.2–5.4 ticks, roadmap, design.md, Claude's final review, commit + push `cld20261208_rating`, the report into Waiting.
+(empty: the next run starts P1111 session 15 from `cld20261208_rating`)
 
 ## Waiting
 
@@ -75,12 +67,36 @@ Not done / known issues
 - On a short phone (iPhone SE), the winner's face and title share one line to leave room for the map; not played at that size.
 - Assumed: Opus led in Fable's place. Decision 0038. Your "push" merges this branch (`cld20261207_photo` comes with it) into `main`.
 
+### P1111 session 14 (5.2–5.4): strangers and the rating · branch `cld20261208_rating`
+
+Finished and pushed 2026-12-08, in your live session (8ee856c7), on Opus. Codex built most of it until its credits ran out (~02:30); Claude finished, fixed and reviewed it.
+
+Ready to try: http://localhost:8130 (phone on the laptop's Wi-Fi: http://10.42.0.1:8130)
+
+What changed
+- O‘yin: under the green key, "Notanish bilan duel". Two cards: "Reyting uchun" (all of Uzbekistan, accounts only, your rating) and "Shunchaki" (the place you picked, no rating), plus "Halol o‘yin" (four honest lines: not cheat-proof).
+- The search says what it looks for over that place's face and counts only real players. Alone after 15 s: "Hozir boshqa hech kim qidirmayapti" with Kutaman / Do‘st bilan / Yolg‘iz o‘ynash. No bots.
+- Found: the rival's face, name and rating, then the duel. Nobody hosts it; at the end "Reyting 1 016 +16" under each bar and "Yangi raqib".
+- Elo from 1 000 (K 32). Profil → "Reyting" → "Eng yaxshilar", the top 50 with your row.
+- Fair play: too-good-too-fast guesses are written down (`shafaq-tools suspects`); nothing automatic.
+- All of it behind one server switch, `STRANGERS`: on here, off on the live server until the Yandex license.
+
+Try this
+- Sign in on two phones (or a phone and the laptop): O‘yin → "Notanish bilan duel" → "Reyting uchun" on both; play to the end, then Profil → Reyting.
+- Alone: "Shunchaki" and wait 15 s.
+
+Not done / known issues
+- From the taste review, declined: the rating as Profil's big number (it is a row for now).
+- The queue lives in the server's memory: fine for one server, needs Redis if there are ever two.
+- Assumed: Opus led in Fable's place; Claude did Codex's share after its credits ran out (no Codex review of this task). Decision 0040. Your "push" merges this branch (the photo and the duel come with it) into `main`.
+
 ## Next
 
 1. P1111 session 15: [P1111-prompts.md §15](P1111-prompts.md#15-finished), finished (6.1)
 
 ## Log
 
+- 2026-12-08 02:57: session 14 (strangers, the rating) finished, committed on `cld20261208_rating` and pushed (all three repos); report in Waiting; State: ready.
 - 2026-12-08 02:21: session 14 (strangers, the rating) started in the owner's live session (8ee856c7), branch `cld20261208_rating`.
 - 2026-12-08 02:04: session 13 (the duel) finished, committed on `cld20261207_duel` and pushed (all three repos); report in Waiting; State: ready.
 - 2026-12-08 01:34: schtodo run (Opus) continues session 13 from Now step 2 (end map, red pulse).

@@ -28,8 +28,8 @@ in `geo-shafaq/src/app.css`, whose header lists every class.
 - **Soft corners** (24 px), soft shadows, motion with a purpose (a podium rising, a key going
   down), still for reduced motion.
 - **The top bar** (`GameBar`) is on every page: the gold eight-point star and "Geo**Shafaq**"
-  ("Geo" white, "Shafaq" gold, leaning), the language, light or dark, and the player's face as
-  a gold coin. The same star on a turquoise tile is the app's icon.
+  ("Geo" white, "Shafaq" gold, leaning), the language, and light or dark (the player's face is
+  Profil's tab). The same star on a turquoise tile is the app's icon.
 - **A sub page** (`SubPage`) has a round glass back key and its title big, white and leaning;
   its content stands on milk panels and lists (`.panel`, `.panel-list`), big numbers on a milk
   strip (`.stats`).
@@ -51,10 +51,11 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   page's head. A place too small to see (Tashkent on the country, Kogon) gets a gold ring.
 - **What frames it:** a Tashkent district in Tashkent's districts; a district or town elsewhere
   in its region; a region in Uzbekistan; Tashkent city in Toshkent viloyati, its shape filling
-  the region's hole; Uzbekistan all gold. Mahallas will sit in their district.
+  the region's hole; Uzbekistan all gold; a mahalla or a mavze in its district (`KADASTR`); a
+  country in its continent.
 - **It stands wherever a place is named:** a round's result (on the plaque), the end of a game
   and each of its streets (the district's face), history, records, a room's place, a challenge,
-  the places page and its list, the wallet's learned districts, the Telegram card.
+  the picked places under the map, the wallet's learned districts, the Telegram card.
 - **A street is its name** in the leaning letters, its district under it in small text, the
   district's face beside it. No street plates, no road signs, no banners.
 - **The one real-world object kept: a room's code is an Uzbek number plate** (white, a black
@@ -150,7 +151,8 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   (2, then 4, then 6). Sinov: a thin clock line in the pill, red under 5 s with the edges glowing.
   The end: the area's map with what you know; learning a whole set holds the gold map with a
   shimmer and a chime first.
-- **Profil**: the profile, with history, records, the wallet, the shop and settings under it.
+- **Profil**: the profile, with the rating, races, history, records, the wallet, the shop and
+  settings under it.
 - **O‘yin, the home** (P1111 1.1, 1.3, 1.4): "Xayrli kun, Ukki 42", the map of Uzbekistan as milk tiles
   and, under it, the picked places (each its face with its short name and an ×; on a laptop rows
   at the left; a "+" for the ready-made maps). O‘yin and Do‘stlar are laid out alike on a phone

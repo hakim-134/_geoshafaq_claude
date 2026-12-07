@@ -10,9 +10,9 @@ _Last checked: 2026-12-08 (P1111 session 14: strangers, the rating, fair play, d
 
 - **P1111 is the order** (2026-11-11, [decision 0022](decisions/0022-four-tabs.md)): the game
   finished in November as four tabs round the map of Uzbekistan (O‘yin, Do‘stlar, O‘rganish,
-  Profil), in 15 sessions, one prompt each ([P1111-prompts.md](P1111-prompts.md)). The rest of
-  this list is what exists today; on the way the home with one Play button, the places'
-  banners and the road-sign look are replaced.
+  Profil), in 15 sessions, one prompt each ([P1111-prompts.md](P1111-prompts.md)). Sessions
+  1–14 are built (12–14 wait on their branches for the owner's review); 15, the finish (6.1),
+  is the last. The rest of this list is what was built, P1111 first.
 - **P1111 session 1 is done** (2026-11-12, tasks 0.1–0.4; nothing players see changed). All
   three model games were really played: Squiz, then StudyGe and GeoGuessr in the owner's
   Chrome once he had signed in (a full StudyGe round; GeoGuessr's daily challenge and a whole
@@ -26,19 +26,16 @@ _Last checked: 2026-12-08 (P1111 session 14: strangers, the rating, fair play, d
     OpenStreetMap is half done. **Settled 2026-11-20:** an open set that republishes the
     cadastre's data (pdlpad/SOATO, CC BY 4.0), cleaned to the city's 585, all twelve old
     districts whole, and Qibray's 60 (the owner's Salar); marked `KADASTR` so it can be taken
-    out ([decision 0023](decisions/0023-kadastr-borders.md)). Ready for session 8.
+    out ([decision 0023](decisions/0023-kadastr-borders.md)). Built in session 8.
   - **Buses** ([finding](research/P1111-buses.md)): OpenStreetMap has routes 1–60 well, almost
     nothing above. 23 proposed; 131, 116, 67 and 115 must be built by us. **Approved by the
     owner as it is, 2026-11-12.**
   - **The world** ([finding](research/P1111-world.md)): nothing blocks it. 195 countries on the
     UN's list and map, flags, capitals, three languages; 31 Uzbek names for the owner's eye.
   - Found on the way: **the game's border between Mirzo Ulug‘bek and Yashnobod is an old one**
-    (P1111 3.2 fixes it before the districts quiz).
-- **P1111 session 2 is built and waits for the owner's yes** (2026-11-12, the first half of
-  1.1): the new look, "Lojuvard" (lapis), on the home, a round and a round's result, phone and
-  laptop, light and dark; every other screen is still in the old look on purpose. What it is:
-  [P1111 1.1, "Shown"](P1111.md#-11-the-new-look). Before and after pictures:
-  `~/131/github.com/hakim-134/tmp/ba/261112-1106-new-look/before-after.html`.
+    (redrawn in session 7).
+- **P1111 session 2** (2026-11-12, the first half of 1.1): the first new look, "Lojuvard"
+  (lapis), on the home, a round and a round's result ([P1111 1.1, "Shown"](P1111.md#-11-the-new-look)).
 - **The owner's answer to that look (2026-11-13): potential, but not yet.** A rounder font,
   softer colours with the old milk warmth, the home's map zooming in place with a "choose this
   place" button, and the name is **GeoShafaq**
@@ -47,7 +44,7 @@ _Last checked: 2026-12-08 (P1111 session 14: strangers, the rating, fair play, d
   Turquoise tile, M PLUS Rounded leaning 8°, on the home, a round and a round's result; the
   home's map zooms in place with "Shu joyni tanlash"; the name is GeoShafaq everywhere players
   read it. Before and after: `~/131/github.com/hakim-134/tmp/ba/261112-1106-new-look/before-after.html`.
-  The lab stays at `http://localhost:8133` (`shafaq-lab`) until the owner says the look is done.
+  The lab still runs at `http://localhost:8133` (`shafaq-lab`, [local.md §1](local.md#1-what-runs)).
 - **The look is on every screen; every place wears its face** (2026-11-20, P1111 session 3,
   1.1 and 1.2, [decision 0025](decisions/0025-place-faces.md)): the owner's yes to the look was
   sending session 3. No screen is left in the old style, phone and laptop, light and dark; the
@@ -63,8 +60,8 @@ _Last checked: 2026-12-08 (P1111 session 14: strangers, the rating, fair play, d
   "O‘YNASH" plays the place on screen if it isn't picked, else the list, and says which on a
   second line. Several places are one mixed map (`POST /v1/maps/mix`): each place in its turn,
   each round scored by its own place's size; rooms and challenges play it as any map.
-  `/places` is gone; its old links open the home's map there. Left: a room's and history's look for a mix (a joined name and
-  Uzbekistan's face for now); more than eight picks.
+  `/places` is gone; its old links open the home's map there. Left: history's look for a mix
+  (a joined name for now; a room shows each place's face); more than eight picks.
 - **The four tabs** (2026-11-23, P1111 session 5, tasks 1.4 and 2.1): O‘yin, Do‘stlar,
   O‘rganish, Profil at the bottom of a phone, at the left of a laptop, hidden in a game. The
   Do‘stlar tab is your room's lobby round the same map: the host picks the places, the friends
@@ -93,15 +90,14 @@ _Last checked: 2026-12-08 (P1111 session 14: strangers, the rating, fair play, d
   continents, on the same map; a tap on a continent goes in, on Uzbekistan goes home. Countries, flags and capitals
   for each continent and the whole world (in two steps: the continent, then the country), 21
   quizzes on the same engine; tiny countries as dots. **Waits for the owner:** the 31 names to
-  check by eye ([research/P1111-world.md](research/P1111-world.md#uzbek-names)). Next: P1111
-  session 10, Tashkent's buses.
+  check by eye ([research/P1111-world.md](research/P1111-world.md#uzbek-names)).
 - **Tashkent's buses** (2026-12-04, P1111 session 10, task 3.5,
   [decision 0034](decisions/0034-buses-on-tashkents-map.md)): O‘rganish → Toshkent viloyati →
   Toshkent → "Avtobuslar": the owner's 23 routes on the city's map, the known ones gold. A route is
   drawn, "Bu qaysi avtobus?", pick its number; after every answer the map goes to the route and
   names its main stops, "Davom etish". 131, 116, 67 and 115 built by us on OpenStreetMap's roads;
   every line laid over Yandex's map on 2026-12-04, all 23 the same. **To try on a phone:** the
-  buses in O‘rganish, then a Sinov. Next: P1111 session 11, any quiz with friends.
+  buses in O‘rganish, then a Sinov.
 - **Any quiz, with friends** (2026-12-07, P1111 session 11, task 3.6,
   [decision 0035](decisions/0035-quiz-races-in-the-room.md)): "Do‘stlar bilan" on every quiz card
   opens the Do‘stlar tab with the quiz in the room (your friends stay if you host it); the host
@@ -158,28 +154,20 @@ _Last checked: 2026-12-08 (P1111 session 14: strangers, the rating, fair play, d
   397 of the 645 mahallas (kvartals, massivs, dahas, old parts of the city, Qibray's shaharchas
   and villages: Salar, Kattasuv, Arg‘in …), in `api-geo-shafaq/data/mavzes/mavzes.tsv`; every
   district has a mavze quiz; Qibray switches "Mahallalar | Mavzelar" (Salar's own quiz gone);
-  seven broken mahalla names cleaned (`”. Hamdo‘st`). **For the owner's eye:** the list's doubts,
-  [research/P1111-mavzes.md](research/P1111-mavzes.md#for-the-owners-eye).
-- **Mavzes: the names people use, as a bridge to the mahallas** (2026-12-02, the owner's
-  question after session 8, [decision 0031](decisions/0031-mavze-a-bridge.md), `KADASTR`): 96
-  mavzes (Chilonzor-9, Yunusobod-4, Qoraqamish-2/1, Sergeli-7 …) found in OpenStreetMap's house
-  addresses, each 1–3 whole mahallas (154 in all), by `shafaq-tools mavzes`. On O‘rganish a
-  district switches "Mahallalar" | "Mavzelar" (ten districts have a mavze quiz); the tap bubble
-  and, while learning (not in Sinov), the quiz pill show the bridge: "Qatortol mahallasi ·
-  Chilonzor-9". Chilonzor's kvartals 11–31 are in Uchtepa. **To feel on a phone:** Chilonzor,
-  a mahalla quiz in O‘rganish, then the same in Sinov.
+  seven broken mahalla names cleaned (`”. Hamdo‘st`). It replaced the first 96, found in
+  OpenStreetMap's house addresses on 2026-12-02. The tap bubble and, while learning (not in
+  Sinov), the quiz pill show the bridge: "Qatortol mahallasi · Chilonzor-9". **For the owner's
+  eye:** the list's doubts, [research/P1111-mavzes.md](research/P1111-mavzes.md#for-the-owners-eye).
 - **O‘rganish one level deeper: Tashkent's mahallas** (2026-12-01, P1111 session 8, task 3.3,
   [decision 0030](decisions/0030-mahallas-learn-only.md), `KADASTR`): on O‘rganish a tap on one of
   Tashkent's twelve old districts, or on Qibray, opens its mahallas (585 and 60, the city's and the
-  council's counts); a quiz each, the same engine, and Salar's nine as their own ("Qibray" |
-  "Salar"). Yangi Toshkent: "mahallalari tez orada". The SOATO credit on the map. **For the
-  owner's eye:** Qibray's 60 names (no official Latin list; `research/P1111-mahallas.md`). Next:
-  P1111 session 9, the world.
+  council's counts); a quiz each, the same engine (Salar's own quiz went on 2026-12-03: Salar
+  is one of Qibray's mavzes). Yangi Toshkent: "mahallalari tez orada". The SOATO credit on the map. **For the
+  owner's eye:** Qibray's 60 names (no official Latin list; `research/P1111-mahallas.md`).
 - **One map for the whole game** (2026-12-01, the owner after playing O‘rganish): the O‘rganish map
   is now the map of O‘yin and Do‘stlar too (the old home map, its hatching, stars and rings are
   gone); Tashkent city is reached through Toshkent viloyati and goes back up to it; a double tap
   answers in a quiz; the street lists moved to Profil; the wallet's coin shows again.
-- **Next: the owner plays it**; then P1111 session 10 (Tashkent's buses).
 - **The rebuild (v1)** is on `main` in both repos (pushed 2026-10-22): Phase 0 (free items), Phase 1
   (code side) and Phase 2 of the plan (done 2026-10-26, with 2.7: the server is ready for Google
   and keeps every provider inside a daily budget). A solo game plays end to end on a phone and a
@@ -194,43 +182,32 @@ _Last checked: 2026-12-08 (P1111 session 14: strangers, the rating, fair play, d
   no CI ([decision 0011](decisions/0011-server-stack.md)). It goes live when the server exists.
 - **Phase 3 is built** (2026-10-26): sign in with Telegram (the bot's link or its QR code,
   and by itself inside Telegram), many ways in per player, merging, guests keep everything,
-  profiles with the streets learned, reports and bans (`shafaq-tools`). The game's pages were
-  redesigned with it: the home is a lobby with the maps as Uzbek road signs
-  ([design.md](design.md)), plus the profile, a player's page and "All games".
-  [Decision 0013](decisions/0013-accounts.md).
-- **Phase 4 is built** (2026-10-26): pick any region, city or district (`/places`) and play
+  profiles with the streets learned, reports and bans (`shafaq-tools`), a player's page and "All
+  games". [Decision 0013](decisions/0013-accounts.md).
+- **Phase 4 is built** (2026-10-26): pick any region, city or district (now the map picker) and play
   just there, with progress per place; rounds and time as sliders (endless, no limit); hints as
   a rule (how many, per round or game, region → district → circle, cost); Move / Stay / Still;
   three compasses. Most of the country has no panoramas yet (only v0's pools): the location
   pipeline (PLAN §4) is what fills it.
-- **Phase 5 is built** (2026-10-26): live rooms with friends on the new engine. "Do‘stlar
-  bilan o‘ynash" on the home opens a room; the code (shown as a number plate), a link, Telegram
+- **Phase 5 is built** (2026-10-26): live rooms with friends on the new engine (opened from the
+  Do‘stlar tab since P1111 session 5); the code (shown as a number plate), a link, Telegram
   or a QR code brings friends in; the host starts, goes on, changes the rules, hands the room on
   or removes a player. Every player keeps the game in their history. A deploy in the middle of a
   round goes unnoticed (checked with 12 simulated phones).
-- **The redesign** (2026-10-27, branch `redesign` in both code repos, on the owner's word;
-  not on `main` yet): the game's screens rebuilt for players, the game UI skills applied. One
-  tap from a sign to a game, a calmer round screen, the first game's tips, the reveal with
-  stars and the street's own plate, the streets collected at the end, sounds
-  ([design.md → Game feel](design.md#game-feel-the-redesign-2026-10-27)); then the short
+- **The redesign** (2026-10-27, on `main`): the game's screens rebuilt for players, the game UI skills applied: a
+  calmer round screen, the first game's tips, the reveal with stars, the streets collected at
+  the end, sounds
+  ([design.md → Feel](design.md#feel)); then the short
   profile with its own pages, "my streets" (the server's one addition: `GET /v1/me/streets`),
-  friends mode's three steps, and sharing as a link. Waits for the owner to play it; it goes into `main` on their word.
+  friends mode's three steps, and sharing as a link.
 - **The taste review** (2026-10-28, P1028 1.1 and 1.2): the `steve-jobs` skill plays the game
   like a stranger and hands exact fixes; `npm run playtest` in `geo-shafaq` plays every journey
   on demo panoramas and saves the screenshots. It now gates every change players see
   ([decision 0014](decisions/0014-taste-review.md)). The first review said "Not yet": its ten
   points are P1028's new §1, the leftovers in 2.4.
-- **One Play button** (2026-10-28, P1028 2.1, branch `cld20261028`): the home is one sign
-  (where you'll play; a tap opens the place picker, which now starts with the ready-made maps),
-  one quiet settings line, one green "O‘ynash" (one tap to a street), then one quiet row of
-  links, "Do‘stlar bilan o‘ynash" (a room at once) and "Kodim bor". "Toshkent" left the home
-  (unlisted on the server; old games and rooms keep it). On a laptop the right half is
-  "Sizning Toshkentingiz": the 13 tumanlar with their names, gold where the player has been,
-  the chosen place marked. The review's leftovers (the picker, the end page) are in 2.4.
-- **The place map** (2026-10-29, P1028 4.1–4.2): the sign opens the map of Uzbekistan; a tap
-  flies into a region, Tashkent's badge into its 13 tumanlar, a tap on a district picks it, and
-  one green "O‘ynash" plays where the player stopped. On the country's map the ready maps are
-  the choice, as road signs. Guests are "Ukki 42" (P1028 2.4's names item).
+- **One Play button; the place map** (2026-10-28/29, P1028 2.1, 4.1–4.2): the home's one sign
+  and green "O‘ynash", and the map of Uzbekistan behind the sign; both replaced by the map picker
+  and the four tabs (P1111 sessions 4–5). Guests are "Ukki 42" (P1028 2.4's names item).
 - **Rooms that explain themselves** (2026-10-28, P1028 2.2 a and b): the lobby is one big
   "Do‘stlarni chaqirish" (the phone's share sheet opens by itself after the tap where it can; a
   laptop copies the link and shows the QR), the plate and a QR icon, friends popping in as
@@ -248,21 +225,20 @@ _Last checked: 2026-12-08 (P1111 session 14: strangers, the rating, fair play, d
   Yandex's map); the settings sheet is three rows of big tiles and a closed "Ko‘proq"; the end of a game scrolls as one page with five readable flags; no street
   twice in one game; "Birinchi o‘yin!". Yandex's map stays light in dark mode (the owner).
 - **The real place's badge** (2026-10-30, P1028 3.1–3.2): a round green 🏁 badge with a white
-  ring, numbered on the end map like its guess; tap it (or "Panoramada ko‘rish ↗" under the
-  street plate, or a street in "my streets") and Yandex Maps opens that street's panorama,
+  ring, numbered on the end map like its guess; tap it (or a street in "my streets") and Yandex
+  Maps opens that street's panorama,
   facing the way the round began.
 - **The crowd circle** (2026-11-02, P1028 3.3): on every round's result a soft gold ring at the
   average distance, two pulses out from the badge, "O‘rtacha 2.3 km" on its edge, and "O‘rtachadan
   1.2 km yaqinroq" (or "uzoqroq") for each player. Rooms: that round's guesses, two or more. Alone:
   other players on the same panorama, three or more.
 - **The place map, checked** (2026-11-02, session 8): regions drawn whole, neighbours on one shared
-  border, no place cut off (few panoramas: an italic name and a short game), Tashkent's one sign.
-  The map goes close (pinch, wheel, + and −), every place named up close. Qiyinlik is only how hard
+  border, no place cut off (few panoramas: an italic name and a short game).
+  The map goes close (pinch, wheel), every place named up close. Qiyinlik is only how hard
   the place is to guess.
-- **My map** (2026-11-02, P1028 4.3): the profile's big picture and the laptop home's right half:
-  Tashkent's 13 tumanlar in the stars' gold as far as the player knows them; a tap shows a district's
-  streets and "Shu yerda o‘ynash". Every count now counts learned streets. **The owner's next: the
-  second friend test (P1028 1.3).**
+- **My map** (2026-11-02, P1028 4.3): Profil's big picture: Tashkent's 13 tumanlar in the stars'
+  gold as far as the player knows them; a tap shows a district's streets and "Shu yerda o‘ynash".
+  Every count now counts learned streets.
 - **Challenge links** (2026-11-02, PLAN 8.3, 3.5): "Do‘stni chaqirish" on a game's end and a room's
   end; whoever opens the link, guests too, plays the same streets once and lands on one leaderboard;
   a card for Telegram. Built before the server: a real Telegram group waits for the soft launch.
@@ -277,10 +253,9 @@ _Last checked: 2026-12-08 (P1111 session 14: strangers, the rating, fair play, d
   every player, and that spends the key's daily limit ([local.md §1](local.md#1-what-runs)).
 - **Waits until P1111 is done** ([P1111 §11](P1111.md#11-what-waits)): P1028's session 10, the soft launch (5.1), when the server, DNS and the bot exist: it also opens the
   real Telegram group test of Phase 8. **Session 12, the daily challenge (8.4), wasn't sent: sessions
-  13–15, 20 and 21 were done without it, so it earns no Barg yet.** Leftovers: P1028 4.2's note, with a host choosing a place from the lobby
-  first.
-- After P1111: what is still open in [P1028.md](P1028.md) (the soft launch, the daily challenge,
-  the map maker, launch), then PLAN's Phases 6 and 9.
+  13–15, 20 and 21 were done without it, so it earns no Barg yet.**
+- After P1111: what is still open in [P1028.md](P1028.md) (the friend test, the soft launch, the
+  daily challenge, the map maker, launch), then PLAN's Phases 6 and 9.
 - **The local game** runs in Docker for the owner to try, at <http://localhost:8130>, rebuilt
   by every `docker up` ([local.md](local.md)).
 
@@ -289,8 +264,10 @@ _Last checked: 2026-12-08 (P1111 session 14: strangers, the rating, fair play, d
 For P1111 ([§12](P1111.md#12-for-the-owner)):
 
 - **31 Uzbek names** of countries and capitals to look over
-  ([research/P1111-world.md](research/P1111-world.md#uzbek-names)). Needed before session 9.
-- **After session 2:** look at the three screens of the new look.
+  ([research/P1111-world.md](research/P1111-world.md#uzbek-names)); the world is built with the
+  draft.
+- **After session 15:** the last word: play the picture in [P1111 §0](P1111.md#0-why-now-and-what-finished-means)
+  and say whether it is the thing.
 
 Older, still open:
 
@@ -302,13 +279,13 @@ Older, still open:
   (type Web; authorised JavaScript origins `http://localhost:8130` and later
   `https://geo.shafaq.uz`), free. Its client id goes in `GOOGLE_CLIENT_ID`; the Google button
   appears by itself.
-- **Look at the guest emojis** (70, `api-geo-shafaq/internal/players/players.go`) and the
-  new road-sign home; say what to change.
+- **Look at the guest emojis** (61, `api-geo-shafaq/internal/players/players.go`); say what to
+  change.
 - **Try a room** (Phase 5): open one on the laptop, join from the phone with the QR code.
   The words to check: "Do‘stlar bilan o‘ynash", "xona egasi", "Xonadan chiqarish", and the
   code as a number plate.
-- **Try Phase 4**: the place picker, the settings, the three compasses (tap the compass in a
-  game). The words to check: "Joyida" (no move), "Surat" (NMPZ), "Rasmli" (the picture
+- **Try Phase 4**: the settings, the three compasses (Profil → Sozlamalar, or a round's
+  menu). The words to check: "Joyida" (no move), "Surat" (NMPZ), "Rasmli" (the picture
   compass), and the compass letters Sh / Shq / J / G‘. West on the picture compass: 🌵 now or
   🤠 (one line: `MNEMONIC` in `geo-shafaq/src/lib/compass.svelte.ts`).
 

@@ -7,9 +7,10 @@ guess on the map where you are. Alone, or live with friends. Mostly played on ph
 folders, the repos and these files still say "Shafaq Geo"; in the game itself the name is
 GeoShafaq.
 
-In November 2026 it is being finished as **four tabs round the map of Uzbekistan**: O‘yin
-(play), Do‘stlar (rooms with friends), O‘rganish (learn the regions, districts, mahallas, the
-world, Tashkent's buses) and Profil. What "finished" is, and the order: [P1111.md](P1111.md).
+P1111 (November–December 2026) finishes it as **four tabs round the map of Uzbekistan**: O‘yin
+(play, alone or a duel with a stranger), Do‘stlar (rooms and duels with friends), O‘rganish
+(learn the regions, districts, mahallas, the world, Tashkent's buses) and Profil. What
+"finished" is, and the order: [P1111.md](P1111.md).
 
 > The owner's general rules are in `~/131/git.sriss.uz/abdullayevsh/_claude/`. Where they
 > differ from this brief (git, keys, Docker), **this brief wins in this project**.
@@ -85,7 +86,7 @@ But life is more than that. You should be curious about your country."*
 - **Rivalry between people who know each other.** Friends first, strangers for rating second.
 
 The owner's own words, whole: [P1111-owner-words.md](P1111-owner-words.md). New ideas should
-serve these. **In November 2026 nothing new is added:** the finish line is fixed in
+serve these. **Until P1111 is done, nothing new is added:** the finish line is fixed in
 [P1111.md](P1111.md) ([decision 0022](decisions/0022-four-tabs.md)); a new idea goes to its
 [§11](P1111.md#11-what-waits).
 
@@ -123,7 +124,8 @@ or a banner ([decision 0025](decisions/0025-place-faces.md)). The tokens and the
   don't force it.
 - Keep it simple while it is still "just an idea". No extra machinery.
 - Try every change the way players use it: on a phone, in light and dark.
-- **P1111 sessions have one lead and many hands** (the owner runs them on Fable): the lead
+- **P1111 sessions have one lead and many hands** (the owner asks for Fable; Opus led
+  sessions 12–15, as Fable needs paid credits on this account): the lead
   decides, briefs and checks by playing; Codex builds; Opus agents only for taste or what
   Codex didn't crack; Sonnet agents do the plain work ([P1111 §4](P1111.md#4-how-each-session-works)).
 - **Codex is the default subagent; save Claude tokens, then time** (the owner, 2026-11-23/24;

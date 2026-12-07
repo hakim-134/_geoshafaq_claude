@@ -28,7 +28,8 @@
 3. **Bring it up** with `docker up` ([local.md §3](local.md#3-docker-up)) and play it yourself
    in Chrome: phone size and laptop width, light and dark, on `demo` panoramas (the hidden
    switch in [local.md §1](local.md#1-what-runs); players never see them).
-4. **Report** (below). Nothing is committed yet.
+4. **Report** (below). Nothing is committed yet (a queued task commits and pushes its own
+   branch, never `main`: [decision 0037](decisions/0037-queued-tasks-on-branches.md)).
 5. The owner plays it and answers with changes, or with **"push"** ([access.md §2](access.md#2-git)).
 
 ## The report

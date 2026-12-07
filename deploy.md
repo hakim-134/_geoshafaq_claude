@@ -48,7 +48,9 @@ without it the backups cannot be read.
 | the game | on the laptop, in `geo-shafaq` | `DEPLOY_TARGET=deploy@<server> scripts/deploy.sh` |
 
 The game's build takes `PUBLIC_YANDEX_KEY` and `PUBLIC_GLITCHTIP_DSN` from `.env.local`.
-Add the game's address to the Yandex key's allowed sites (owner's to-do).
+Add the game's address to the Yandex key's allowed sites (owner's to-do). Leave `STRANGERS`
+unset (off) until the Yandex license: the free key can't carry duels with strangers
+([decision 0040](decisions/0040-strangers-and-the-rating.md)).
 
 **GlitchTip, once:** make the owner's account with
 `docker compose exec glitchtip ./manage.py createsuperuser`, sign in at `https://errors.…`,
@@ -79,7 +81,7 @@ browser ──https──▶ nginx :443 ─┬─ geo.shafaq.uz      → /srv/ge
                                └─ api.geo.shafaq.uz  → 127.0.0.1:8131 (Docker, /ws + /api/health)
 ```
 
-The checkouts follow `main` ([decision 0002](decisions/0002-deploy-branches.md)).
+The checkouts are the `v0` tag: `main` holds v1 now ([decision 0002](decisions/0002-deploy-branches.md)).
 
 ### 1. DNS (at the `shafaq.uz` registrar)
 

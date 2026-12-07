@@ -15,11 +15,16 @@ Runs rewrite State, Now and Log; the owner edits Next.
 
 ## State
 
-State: ready
+State: working
 
 ## Now
 
-(empty: the next run starts P1111 session 15 from `cld20261208_rating`)
+P1111 session 15: [P1111-prompts.md §15](P1111-prompts.md#15-finished), finished (6.1), on branch `cld20261208_finish` (all three repos, made from `cld20261208_rating`). Started 2026-12-08 in the owner's live session (8ee856c7) on the owner's "continue to the next task", on Opus. Codex is out of credits until ~06:38: Claude agents do its share.
+
+Plan: (1) the full playtest, phone-light + laptop (the Yandex key: stop on 403); (2) steve-jobs of every tab (fresh Opus agent) → fix musts → one re-check; (3) leftovers hunt (Go deadcode/staticcheck, unused routes, i18n keys, API fields) by agents → remove; (4) uz/ru/en check by script; (5) KB true again (CLAUDE.md, design.md, roadmap.md, READMEs); (6) play §0's picture; (7) the owner's one-page report (artifact); write down, commit, push the branch.
+
+Done: branch made; (4) uz/ru/en checked by script (`~/.claude/jobs/8ee856c7/tmp/i18n.mjs`): 464 keys in each, no wrong `o‘`/`g‘`, nothing empty or untranslated; server texts clean. Running: (1) full playtest phone-light + laptop (out `tmp/full/`), (3) leftovers agent done: removed `maps.IsMiss`, query `GetPanorama`, API fields `Stats.avgRound`, `ProfileStats.avgRound/rounds/km`, 5 dead game bits, 9 i18n keys ×3, 5 CSS classes/tokens, 2 coin images; checks green. Kept for the lead: the SVG `outline` fields (MapSummary/PlaceCard/PlaceShape, unread since faces; removing needs a migration + import steps) → to remove after the review; real-data fields nobody reads (kept); `/places` redirect (old links); `coin-*.png` masters; `barg.ReasonRefund`.
+ (5) KB agent done (CLAUDE.md, design, roadmap, local, owner, deploy, both READMEs fixed; uncommitted). Its leftovers for the lead: `deploy/env.example` lacks `STRANGERS`; Makefile `setup` comment; playtest header (30 guests/h → 120, six journeys missing); P1111 §12 item 1 not struck; `shafaq-lab` container still runs (local.md says remove after the look: ask-free, but keep for now); README row for `/places` if the leftovers agent removes it.
 
 ## Waiting
 
@@ -92,10 +97,11 @@ Not done / known issues
 
 ## Next
 
-1. P1111 session 15: [P1111-prompts.md §15](P1111-prompts.md#15-finished), finished (6.1)
+(empty: P1111 ends with session 15)
 
 ## Log
 
+- 2026-12-08 03:35: session 15 (finished) started in the owner's live session (8ee856c7), branch `cld20261208_finish`.
 - 2026-12-08 02:57: session 14 (strangers, the rating) finished, committed on `cld20261208_rating` and pushed (all three repos); report in Waiting; State: ready.
 - 2026-12-08 02:21: session 14 (strangers, the rating) started in the owner's live session (8ee856c7), branch `cld20261208_rating`.
 - 2026-12-08 02:04: session 13 (the duel) finished, committed on `cld20261207_duel` and pushed (all three repos); report in Waiting; State: ready.

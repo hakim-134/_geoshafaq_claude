@@ -88,6 +88,9 @@ The owner's **"docker up"** (also "update docker"), and the end of every task:
    Rooms: `go run ./cmd/roomsim` in `api-geo-shafaq` plays a 12-player room (demo panoramas);
    a `docker restart shafaq-api` while it runs must not stop it. Each run makes 12 guests, and
    guests are limited to 120 an hour per address: clear `rl:guest:*` in Redis database 1 if needed.
+   Strangers (`STRANGERS` is on locally): `DATABASE_URL="$TEST_DATABASE_URL" go run ./cmd/matchsim`
+   (through `direnv exec ..`) makes four accounts in `shafaq_lcl`, plays rated duels to the end,
+   a fun pair and a lone search, and prints each rating before → after.
 4. **Tidy.** `docker image prune -f` (dangling images only; the disk is over 80% full).
 5. **Report** the two links and what to try ([owner.md](owner.md#the-report)).
 

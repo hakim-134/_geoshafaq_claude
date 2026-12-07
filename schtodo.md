@@ -23,7 +23,11 @@ P1111 session 14: [P1111-prompts.md §14](P1111-prompts.md#14-strangers-and-the-
 
 Done: branch made; read the prompt, P1111 5.2–5.4, research (Elo, one table); the contract written in `api-geo-shafaq/api/openapi.yaml` (`/v1/match`, `/v1/ratings`, `RoomState.stranger`, `RoomDuel.ratings`, `AppConfig.strangers`, `User/PublicUser.rating`; `make gen` + `npm run gen` done). Design (lead): a quiet "Notanish bilan duel" key under Play → sheet "Reyting uchun" (all Uzbekistan, accounts) / "Shunchaki" (the picked place) + "Halol o‘yin"; a `/duel` search page polling every 2 s, "nobody there" after 15 s with Kutaman / Do‘st bilan / Yolg‘iz; stranger rooms with no host, "Yangi raqib" at the end, rating change under the bars; Profil row → `/rating` table; Elo K 32 from 1 000; `fair_flags` (≤0.1 km in ≤8 s) + `shafaq-tools suspects`; `STRANGERS` env, on in lcl; `cmd/matchsim`. Building: Codex xhigh on both repos at once (briefs `~/.claude/jobs/8ee856c7/tmp/brief-s14-api.md`, `brief-s14-web.md`).
 
-Left: check Codex's work, `make test`, docker up, matchsim, playtest `strangers`, Codex review, steve-jobs (fresh agent) + one fix round, write down (P1111 ticks, roadmap, design, decision 0040, AGENTS.md if a rule changed), commit + push the branch.
+Built by Codex (both repos, uncommitted) until **Codex ran out of credits** (5-hour window, ~02:30); Claude carries on. Server: `internal/match` (queue), `internal/rating` (Elo), `internal/room/stranger.go`, `internal/httpapi/match.go`, migration 00027 (`users.rating`, `rated_duels`, `fair_flags`), `cmd/matchsim`, `shafaq-tools suspects`; lead fixed stranger rooms to use `rules.Default` (the map row's rules failed validation); `make test` green. Web: `StrangerSheet.svelte`, `/duel`, `/rating`, Profil row, the room's stranger mode, playtest journey `strangers`; check/test green.
+
+docker up done; `matchsim` passes (two rated duels 1000 → 1016 / 984, fun unchanged, lone sees 0); playtest `strangers` phone-light passes (shots `~/.claude/jobs/8ee856c7/tmp/s14a/`). Written: decision 0040, local.md (matchsim), before-launch.md (STRANGERS off until the license). Steve-jobs review running (Opus agent, shots in `tmp/sj14/`).
+
+Left (after the review): fix its musts, one re-check, P1111 5.2–5.4 ticks, roadmap, design.md, Claude's final review, commit + push `cld20261208_rating`, the report into Waiting.
 
 ## Waiting
 

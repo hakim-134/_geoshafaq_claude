@@ -34,6 +34,10 @@ Until the license, `DAILY_CAPS=yandex=…` can also stop play before the free ke
 (it counts rounds, fewer than Yandex counts, so set it well below 100); the owner's call, off
 for now.
 
+**Strangers wait for the license too** ([decision 0040](decisions/0040-strangers-and-the-rating.md)):
+the live server runs with `STRANGERS` off; turn it on (one env line, restart `shafaq-api`) once
+the license covers the views a queue of strangers would spend.
+
 **Ask Yandex** (through "Apply for a license" / "Contact support" on the tariffs page):
 
 > Hello. We are building Shafaq Geo (geo.shafaq.uz), a geography game about Uzbekistan:

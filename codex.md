@@ -120,6 +120,10 @@ again) before the report.
   with `bwrap: loopback: Failed RTM_NEWADDR`, the sandbox itself didn't start and nothing was
   done: see the AppArmor profile below.
 - It doesn't play the game. Anything judged by playing or looking is Claude's.
+- **Logged out:** every task fails at once with `401 Unauthorized` (or `workspace routing
+  discovery unauthorized`) and `codex login status` says "Not logged in" (2026-12-07). Logging in
+  opens the browser, so it is the owner's: `codex login`. Until then Claude agents build (Opus for
+  slices, Sonnet for the plain work), and the report says so in one line.
 
 ## On this laptop: the sandbox needs one AppArmor profile
 

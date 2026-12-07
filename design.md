@@ -77,8 +77,12 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   tap on it on the country goes into the region), and its square goes back to the region. Under it one card, the quiz of what is on screen: on the country a
   switch "Viloyatlar" | "Barcha tumanlar" (gold on the map follows it), in a part "Buxoro viloyati
   tumanlari"; "{n} / {m} bilasiz"; one line "2-bosqich · 10 ta" with ‹ ›; "Xaritada top" |
-  "Nomini top"; the green "O‘rganish" and a quieter "Sinov". Nothing under the card: the street
+  "Nomini top"; the green "O‘rganish" and a quieter "Sinov"; a small quiet "Do‘stlar bilan" with
+  the Do‘stlar tab's people icon beside the "{n} / {m} bilasiz" line (P1111 3.6: it never makes the
+  card taller). Nothing under the card: the street
   lists ("Adashgan ko‘chalarim", "Ko‘chalarim") are on Profil. In a quiz a double tap answers.
+  **The link is the card** (the owner, 2026-12-07): `/learn?at=toshkent&quiz=buses-toshkent&size=10`
+  (`kind=find|name` too, but for buses) opens the same card; every tap writes the link again.
   **One level deeper** (P1111 3.3, [decision 0030](decisions/0030-mahallas-learn-only.md),
   `KADASTR`): inside Tashkent city a tap on a district opens its mahallas, in place, over the faint
   parts of the city (ground with no mahalla stays plain); the card is "Yunusobod mahallalari".
@@ -232,6 +236,35 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   faces in their colours with their short names wherever it names its map (in a round, on the
   second row by the compass; the players' chip with the count and the clock never shrinks),
   never a joined name cut short.
+- **A room can race at a quiz** (P1111 3.6, [decision 0035](decisions/0035-quiz-races-in-the-room.md)):
+  "Do‘stlar bilan" on a quiz card opens the Do‘stlar tab with the quiz in the room. The lobby is
+  the same, but in place of the picker, the places and the rules line: the quiz's own map, plain
+  and zoomable, and its card (its face and name, "‹ 10 ta savol ›", "Xaritada top" | "Nomini top"),
+  the host's quiet "Ko‘chalarga qaytish" under it; a friend sees the card as one quiet line.
+  "BOSHLASH" stays dimmed while the host is alone: a race needs two. The race: 3, 2, 1, "Ketdik!"
+  over the quiz's map, then Sinov's screen on the room's questions (☰ in place of ×; a bus's stops
+  show 1.5 s, no "Davom etish"); under the pill the others' faces, each ringed in its colour by
+  how far it is, its ✓ under it, 🏁 when done. Finished first: "5 / 5 to‘g‘ri", "⏱ 0:42" and
+  everyone's progress as rows until the last one ends. Who joined after the start watches. The end
+  is the room's podium with "✓ 5" over "⏱ 0:42" on each step (more right answers, then less time),
+  against the player's last race at that quiz and size, small plain gold text right after the
+  number it changes: "✓ 5 +1", "⏱ 0:09 −2 s" (faster by a whole second or more; nothing when
+  worse; no pills). Two places side by side with the same ✓ and seconds show tenths ("0:09.2",
+  "0:09.7"): nobody loses without a reason. "YANA O‘YNASH" is a new order.
+- **Every race is kept, question by question** (the owner, 2026-12-07: friends talk it over).
+  Under the podium "Savollar" (on a laptop the right column): each question a milk row with its
+  face (the flag, the place's face, the bus's number), its name, and every racer's small face with
+  a green ✓ or red ✗; a row everyone missed is all red. A tap opens it in place: the question's
+  small map (the right shape green, every wrong pick red) and one line per racer who missed:
+  "<face> Ali → Latviya ⏱ 0:05" ("Vaqt tugadi" for a timeout); the small map has no zoom keys.
+  Under the list, for the player who missed any, a quiet "Xatolarimni o‘rganish": O‘rganish on
+  exactly those places. A share chip at the right of "Savollar" (and ⋯ "Ulashish") sends
+  `/race/{id}`: the same race for anyone with the link (its face and name, the standings with ✓,
+  ⏱ and the gains, each racer in the colour the room gave them, then "Savollar" with the first
+  missed question open; for someone who wasn't in it, one green "O‘YNASH" to the quiz's card at
+  that size). Profil: "Poygalar", the last five races as rows (the other racers' faces,
+  overlapping, "bugun 14:32", "✓ 8/10", "2-o‘rin"), "Hammasi" to `/races`; no section until there
+  is a race.
 - **A room goes on by itself** (P1028 2.2 c): after a reveal a green ring counts ten seconds on
   every phone; the host has ⏸ and a green "HOZIR"; held, the host gets the big key back. A
   room's round has ☰ "Menyu" with "Xonadan chiqish", never a pause: a room's clock never stops.

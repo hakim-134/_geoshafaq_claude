@@ -39,7 +39,7 @@ real secrets here: no players' data yet, only development keys.
 | Area | Without asking, Claude may | Details |
 |---|---|---|
 | Code | read and change everything under `~/131/github.com/hakim-134/` | [access.md §1](access.md#1-code) |
-| Git | read-only git any time; on **"push"**, commit and push `main` | [access.md §2](access.md#2-git) |
+| Git | read-only git any time; on **"push"**, commit and push `main`; queued tasks on their own branches, pushed ([decision 0037](decisions/0037-queued-tasks-on-branches.md)) | [access.md §2](access.md#2-git) |
 | Keys | read and use every key and password of this project, and show them in chat. They only stay out of git | [access.md §3](access.md#3-secrets-and-keys) |
 | Docker | build, run, recreate and remove Shafaq's own containers and images | [local.md](local.md) |
 | Databases | in the shared `postgres`: create, migrate, fill, reset and drop the `shafaq_*` databases; in the shared `redis`: database 1 | [local.md §2](local.md#2-the-shared-postgres-and-redis) |
@@ -52,12 +52,12 @@ the owner's other projects on this laptop ([access.md §6](access.md#6-still-the
 
 | The owner says | Claude does |
 |---|---|
-| **"push"** (also `p2r`, "git push") | commit the uncommitted work in the repos here and push `main` ([access.md §2](access.md#2-git)) |
+| **"push"** (also `p2r`, "git push") | commit the uncommitted work in the repos here and push `main`; on a queued task's branch, merge it into `main` ([access.md §2](access.md#2-git)) |
 | **"docker up"** (also "update docker") | rebuild and restart the two local containers from the current code, play it once, give the links ([local.md §3](local.md#3-docker-up)) |
 | **"steve jobs"** | the taste review of what runs now, in a fresh agent ([skills/steve-jobs](skills/steve-jobs/SKILL.md)) |
 | **`+w/b&as`** (added to a task; only then) | with before & after screenshots: photograph the game before the first edit; the task ends with one page of what was asked and every change, before next to after ([skills/before-after](skills/before-after/SKILL.md)) |
 | **"do P1111 3.2"** (or "do P1028 2.1", "do 3.2") | that task from [P1111.md](P1111.md) (or [P1028.md](P1028.md), or `PLAN.md`); tick it there and update [roadmap.md](roadmap.md). A P1111 task is done the way [P1111 §4](P1111.md#4-how-each-session-works) says |
-| **`schtodo 01:00`** (also `now`, `weekend`, `off`, `status`, `log`; or "add X to schtodo") | the scheduled to-do: queued tasks run while the owner is away, one per run, each waiting for the owner's "push" before the next. The queue and its settings: [schtodo.md](schtodo.md); the rules: `_claude/skills/schtodo/SKILL.md` |
+| **`schtodo 01:00`** (also `now`, `weekend`, `off`, `status`, `log`; or "add X to schtodo") | the scheduled to-do: queued tasks run while the owner is away, one per run, each on its own branch made from the last one's, pushed; the owner reviews them later ([decision 0037](decisions/0037-queued-tasks-on-branches.md)). The queue and its settings: [schtodo.md](schtodo.md); the rules: `_claude/skills/schtodo/SKILL.md` |
 
 ## Who plays
 
@@ -173,7 +173,9 @@ change would make a later rename harder.
   ([decision 0023](decisions/0023-kadastr-borders.md)). Everything that exists because of them
   carries a `KADASTR:` comment, every row its source, and the file stays out of git, so it
   can all come out in one go.
-- One branch, `main` ([decision 0002](decisions/0002-deploy-branches.md)).
+- One long-lived branch, `main` ([decision 0002](decisions/0002-deploy-branches.md)); a queued task
+  runs on its own branch, made from the task before's, and is merged on the owner's "push"
+  ([decision 0037](decisions/0037-queued-tasks-on-branches.md)).
 - No database or cache containers of our own: the shared `postgres` and `redis` only
   ([decision 0010](decisions/0010-local-docker.md)).
 - How the code works is in each code repo's `README.md`, not here.

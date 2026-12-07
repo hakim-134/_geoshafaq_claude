@@ -299,6 +299,11 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   "✓ Ko‘cha o‘rganildi" with a rising note.
 - **A face on the gold coin must show**: no mostly-yellow emoji among the faces (🌙 ⭐ 🍋 🌽 🌻
   went, 2026-11-23).
+- **A face is the player's own photo, or their emoji** (P1111 4.2, [decision 0036](decisions/0036-own-photo.md)):
+  one `Face` everywhere (Profil's coin, the tab bar, lobbies, tables, result pins, podiums,
+  boards), round, inside the bought frame; no photo, or it fails to load: the emoji. A signed-in
+  player's photo is the first tile of the picker on "Ism va belgi" (a camera tile until there is
+  one), cropped in a sheet with a round mask, "Tayyor"; a guest's camera tile asks them to sign in.
 - **Every map zooms, and its names show where they fit** ([decision 0033](decisions/0033-every-map-zooms-names-by-room.md)):
   pinch and drag on a phone, the wheel on a laptop, the "−" key back to the whole place; zoom only
   looks closer, a tap goes in. A name stands whole inside its own shape, from the zoom it fits at,

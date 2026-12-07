@@ -25,6 +25,9 @@ reviews when he can. Decision 0002 kept one branch, `main`.
    `main` (a fast-forward: the chain sits on `main`) and pushes `main`; the tasks before it in the
    chain come with it. Merged branches go, locally and on GitHub. Feedback on a waiting task is
    fixed on the newest branch of the chain, so the chain stays one line.
+   *Confirmed by the owner on 2026-12-08, after a mix-up:* a finished task's branch is pushed
+   without his word, and **his "push" always means `main`**: *"My words should take bigger
+   things, so that's why my push means pushing to main."*
 4. **Everything else is as before:** sessions with the owner work in the checked-out tree, and his
    "push" there commits and pushes as [access.md §2](../access.md#2-git) says. `main` is still the
    only long-lived branch and what a server would run ([decision 0002](0002-deploy-branches.md)).

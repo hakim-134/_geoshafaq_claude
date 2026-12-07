@@ -15,11 +15,15 @@ Runs rewrite State, Now and Log; the owner edits Next.
 
 ## State
 
-State: ready
+State: working
 
 ## Now
 
-(empty: the next run starts P1111 session 14 from `cld20261207_duel`)
+P1111 session 14: [P1111-prompts.md §14](P1111-prompts.md#14-strangers-and-the-rating), strangers, the rating, fair play (5.2–5.4), on branch `cld20261208_rating` (all three repos, made from `cld20261207_duel`). Started 2026-12-08 in the owner's live session (8ee856c7) on the owner's "let's do the next task", on Opus.
+
+Done: branch made; read the prompt, P1111 5.2–5.4, research (Elo, one table); the contract written in `api-geo-shafaq/api/openapi.yaml` (`/v1/match`, `/v1/ratings`, `RoomState.stranger`, `RoomDuel.ratings`, `AppConfig.strangers`, `User/PublicUser.rating`; `make gen` + `npm run gen` done). Design (lead): a quiet "Notanish bilan duel" key under Play → sheet "Reyting uchun" (all Uzbekistan, accounts) / "Shunchaki" (the picked place) + "Halol o‘yin"; a `/duel` search page polling every 2 s, "nobody there" after 15 s with Kutaman / Do‘st bilan / Yolg‘iz; stranger rooms with no host, "Yangi raqib" at the end, rating change under the bars; Profil row → `/rating` table; Elo K 32 from 1 000; `fair_flags` (≤0.1 km in ≤8 s) + `shafaq-tools suspects`; `STRANGERS` env, on in lcl; `cmd/matchsim`. Building: Codex xhigh on both repos at once (briefs `~/.claude/jobs/8ee856c7/tmp/brief-s14-api.md`, `brief-s14-web.md`).
+
+Left: check Codex's work, `make test`, docker up, matchsim, playtest `strangers`, Codex review, steve-jobs (fresh agent) + one fix round, write down (P1111 ticks, roadmap, design, decision 0040, AGENTS.md if a rule changed), commit + push the branch.
 
 ## Waiting
 
@@ -69,11 +73,11 @@ Not done / known issues
 
 ## Next
 
-1. P1111 session 14: [P1111-prompts.md §14](P1111-prompts.md#14-strangers-and-the-rating), strangers and the rating (5.2–5.4)
-2. P1111 session 15: [P1111-prompts.md §15](P1111-prompts.md#15-finished), finished (6.1)
+1. P1111 session 15: [P1111-prompts.md §15](P1111-prompts.md#15-finished), finished (6.1)
 
 ## Log
 
+- 2026-12-08 02:21: session 14 (strangers, the rating) started in the owner's live session (8ee856c7), branch `cld20261208_rating`.
 - 2026-12-08 02:04: session 13 (the duel) finished, committed on `cld20261207_duel` and pushed (all three repos); report in Waiting; State: ready.
 - 2026-12-08 01:34: schtodo run (Opus) continues session 13 from Now step 2 (end map, red pulse).
 - 2026-12-07 23:15: session 13 committed so far on `cld20261207_duel` and pushed; left: the phone end map, the red pulse, a Codex review (see Now). Review points 23:15: (1) one score in the band only (2) hit felt: red edges + red bar piece (3) end map on phone (4) lobby: empty seat is the invite, no plate/QR when full (5) no DO‘STNI CHAQIRISH on the end (6) end: two bars, no ♥ rows (7) ×badge on the face's corner (8) one-line waiting bar (9) "O‘rta · ♥ 6 000" (10) no "Yana bir bor?".

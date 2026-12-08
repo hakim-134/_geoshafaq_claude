@@ -214,7 +214,9 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   name floating, the Barg chip; **"Sizning Toshkentingiz"**, Tashkent's districts as milk tiles
   in gold as strong as what is learned (a district's sheet lists its streets and plays there; a
   learned street shows its gold tick and how close it was, "120 m uzoqda" ("Aniq topildi" under
-  10 m), a missed one its red ↔ and distance); three numbers on a milk strip; a milk menu with raised colour tiles (Reyting,
+  10 m), a missed one its red ↔ and distance; the distance big with a small unit, in a box of one
+  width on every row (up to "14.9 km" and "999 km"; "4 512 km" smaller to fit), so the ticks and
+  arrows stand in one column); three numbers on a milk strip; a milk menu with raised colour tiles (Reyting,
   O‘yinlarim, Poygalarim once there is a race, Rekordlarim, …). On a laptop the map large at the
   right.
 - **The shop** is calm milk tiles with the thing itself, its name and its price in Barg: no

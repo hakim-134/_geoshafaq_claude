@@ -25,8 +25,13 @@ git). <http://localhost:8133>, on the phone <http://10.42.0.1:8133>. Remove it
 
 | Who | Opens |
 |---|---|
-| The owner, on the laptop | <http://localhost:8130> |
-| The owner's phone, on the laptop's Wi-Fi hotspot | <http://10.42.0.1:8130> |
+| The owner, on the MacBook and the phone (both on this machine's Wi-Fi hotspot) | <http://10.42.0.1:8130> |
+| Claude's headless Chrome, on this machine | <http://localhost:8130> |
+
+This "laptop" is a Linux monoblock. The owner never uses its screen: they work from a MacBook
+(VS Code Remote over SSH) and open the game at `10.42.0.1`, the monoblock's hotspot address,
+the same for a year (2026-12-08). `localhost` on the MacBook is the MacBook, so every link in a
+report is `http://10.42.0.1:8130`.
 
 **Panoramas.** Players get Yandex only (`PROVIDERS=yandex`), as on the server; the owner's
 games here spend real Yandex views. `demo` (drawn test panoramas, free) is a test provider

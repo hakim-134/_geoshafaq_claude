@@ -37,7 +37,7 @@
 The owner reads it as a player would. Short, plain words:
 
 ```text
-Ready to try: http://localhost:8130   (phone on the laptop's Wi-Fi: http://10.42.0.1:8130)
+Ready to try: http://10.42.0.1:8130   (the owner's MacBook and phone; never a localhost link)
 
 What changed
 - <what a player sees, one line each>

@@ -43,6 +43,6 @@ invite, short sentences, phone and dark mode) catches it before the owner plays.
 - Every player-facing task costs one or two review rounds more (minutes, with the script).
 - A task that changes a journey updates `geo-shafaq/scripts/playtest/playtest.ts` with it, or
   the next review plays the old screens.
-- The first full review (2026-10-28) replaced the list of fixes in [P1028.md](../P1028.md) §1;
+- The first full review (2026-10-28) replaced the list of fixes in [P1028.md](../plans/P1028.md) §1;
   what Stage 2 doesn't cover went into its 2.4.
 - The review only advises; the owner's play and word still decide what ships.

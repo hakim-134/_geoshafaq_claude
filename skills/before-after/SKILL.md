@@ -11,7 +11,7 @@ they asked, then a picture of every change, before next to after. They look and 
 good" or "not that one", without playing through the whole game first.
 
 The word is `+` an add-on, `w/` with, `b&a` before and after, `s` screenshots. It adds to the
-usual flow ([owner.md](../../owner.md#how-a-task-goes)) and replaces no step of it.
+usual flow ([owner.md](../../product/owner.md#how-a-task-goes)) and replaces no step of it.
 
 **Only on the owner's word.** It costs extra playtests and hundreds of pictures, so Claude
 never adds it to a task or a prompt ([decision 0026](../../decisions/0026-codex-and-lean-sessions.md)).
@@ -41,9 +41,9 @@ npm run playtest -- --views phone-light --only solo --out "$BA/before"
   timer's last seconds): write `$BA/capture.mjs` and run the same script before and after, so
   both pictures show the same moment. Headless Chrome only, with `--disable-gpu` and
   `localStorage.sg_test_providers = 'demo'`, as in
-  [local.md §1](../../local.md#1-what-runs). Load puppeteer from the game's folder:
+  [local.md §1](../../work/local.md#1-what-runs). Load puppeteer from the game's folder:
   `createRequire('<geo-shafaq>/x.js')('puppeteer-core')`. **Never in the owner's Chrome.**
-- If the game isn't up, `docker up` first ([local.md §3](../../local.md#3-docker-up)).
+- If the game isn't up, `docker up` first ([local.md §3](../../work/local.md#3-docker-up)).
 - It may run in the background while you start editing. Nothing changes on :8130 until the next
   `npm run lcl`, so don't `docker up` until it has finished.
 
@@ -123,7 +123,7 @@ Tapping a picture shows it big and flips between before and after.
 
 Send the page with `SendUserFile` (`display: "render"`, `status: "proactive"`), so it reaches
 the laptop and the phone. Without that tool, open it with `xdg-open`. Then the usual
-[report](../../owner.md#the-report), with these differences:
+[report](../../product/owner.md#the-report), with these differences:
 
 - the first line is the page's full path;
 - "What changed" uses the page's numbers, so the owner can answer "2 is good, 3 is not".

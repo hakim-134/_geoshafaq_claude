@@ -62,7 +62,7 @@ If the agency, or anyone with a right to the data, asks us to stop: delete the r
 `learn_bests` rows `mahallas-%`), delete the gitignored file, remove every line
 `grep -rn KADASTR` finds, restart the API ([decision 0030](0030-mahallas-learn-only.md)), and 3.3 falls
 back to OpenStreetMap only (holes said plainly on the screen) or moves to
-[P1111 §11](../P1111.md#11-what-waits). Write it here. If the agency ever says yes, write that
+[P1111 §11](../plans/P1111.md#11-what-waits). Write it here. If the agency ever says yes, write that
 here too, and the `KADASTR:` comments stay as plain source notes.
 
 ## Why

@@ -10,7 +10,7 @@ github.com/omer-metin/skills-for-antigravity/tree/main/skills/game-ui-design), a
 Shafaq Geo on 2026-10-27 unchanged except this note. Use it for **HUD clarity**; for the
 layout budget use [game-ui-frontend](../game-ui-frontend/SKILL.md).
 
-**In Shafaq Geo:** where this file and [design.md](../../design.md) disagree, design.md
+**In Shafaq Geo:** where this file and [design.md](../../product/design.md) disagree, design.md
 wins. Ignore "controller-first" and TV safe zones: Shafaq is **phone first, touch, one
 thumb**, then laptop mouse and keyboard. No controllers.
 

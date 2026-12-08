@@ -10,7 +10,7 @@ From Anthropic's `skills` repo (Apache-2.0, see LICENSE.txt,
 github.com/anthropics/skills/tree/main/skills/frontend-design), added to Shafaq Geo on
 2026-10-27 unchanged except this note.
 
-**In Shafaq Geo:** the brief is [design.md](../../design.md) and [players.md](../../players.md);
+**In Shafaq Geo:** the brief is [design.md](../../product/design.md) and [players.md](../../product/players.md);
 they are the client's own words and win. The product is a game for friends in Uzbekistan,
 phone first. For anything shown during a round, [game-ui-frontend](../game-ui-frontend/SKILL.md)
 comes first.

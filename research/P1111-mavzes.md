@@ -1,7 +1,7 @@
 # Mavzes of Tashkent and Qibray: what people call each place (2026-12-02/03)
 
 What a mavze is in GeoShafaq, and why: [decision 0031](../decisions/0031-mavze-a-bridge.md) and
-the owner's words, [P1111-owner-words §13](../P1111-owner-words.md#13-between-tuman-and-mahalla-the-mavze-2026-12-02).
+the owner's words, [P1111-owner-words §13](../plans/P1111-owner-words.md#13-between-tuman-and-mahalla-the-mavze-2026-12-02).
 In short: **any name people use between tuman and mahalla**, so that a player who knows
 "Chilonzor-9" or "Salar" learns the mahallas inside it.
 

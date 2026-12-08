@@ -1,6 +1,6 @@
 # Shafaq Geo — The Plan
 
-From a working prototype to **the product**. Built from [TODO.md](TODO.md), the current code of
+From a working prototype to **the product**. Built from [TODO.md](../../api-geo-shafaq/TODO.md), the current code of
 both repos, and research (sources at the end).
 
 _Written: 2026-10-22, updated 2026-10-26. Status: being built. ☑ = done, ◐ = partly done (the note
@@ -149,7 +149,7 @@ Ordered by dependency. Each phase ends with something usable. ☐ = task, ☑ = 
 
 One line = about one session. Take them top-down; skip a line only if the owner says so.
 
-> **2026-10-28:** the order now lives in [P1028.md](P1028.md), from the owner's intentions. Its
+> **2026-10-28:** the order now lives in [P1028.md](../plans/P1028.md), from the owner's intentions. Its
 > Stage 6 takes 8.3 and 3.5 from this table; Phase 6 is its Stage 7, Phase 9 its Stage 8.
 
 | # | Tasks | What the session delivers |
@@ -178,7 +178,7 @@ the latest before launch** (Phase 6). Only selling needs a legal entity (Phase 9
   by Moscow time, as Yandex's do._
 
 **When the free limit gets close, at the latest before launch (the owner buys):** each one is
-worked out in `_geoshafaq_claude/before-launch.md` (prices, what to ask Yandex, where to host,
+worked out in `_geoshafaq_claude/product/before-launch.md` (prices, what to ask Yandex, where to host,
 how to register the database, which company), so it is a short job when its time comes.
 
 - ☐ **0.3** **Yandex commercial license.** Get a quote for the expected volume (§6: around 2–6M panorama
@@ -418,7 +418,7 @@ The provider interface (§4) keeps the door open.
 - ◐ **8.3** **Challenge links**: same panoramas + rules for everyone; leaderboard per challenge; share
   card for Telegram.
   _Built and played on the laptop, guests on one board (2026-11-02,
-  [decision 0018](decisions/0018-challenge-links.md)). Left: a link sent to a real Telegram group,
+  [decision 0018](../decisions/0018-challenge-links.md)). Left: a link sent to a real Telegram group,
   which needs the site up (P1028 5.1)._
 - ☐ **8.4** **Daily challenge**: one per day per official map, Wordle-style share text.
 - ☑ **8.5** (Own idea, for the learning goal) **"Streets I miss"**: a map built from the player's worst
@@ -439,7 +439,7 @@ The provider interface (§4) keeps the door open.
 - ☑ **9.3** **Barg**, the one currency. **Wallet as a ledger**:
   append-only entries, balance = sum, idempotency keys, no edits. Earn Barg by learning and playing
   well, never by time spent; buy Barg with money (9.5, later).
-  _Done 2026-11-03 ([decision 0021](decisions/0021-barg.md)): +5 a street learned, +50 a district learned,
+  _Done 2026-11-03 ([decision 0021](../decisions/0021-barg.md)): +5 a street learned, +50 a district learned,
   +20 a challenge won; on the profile and `/me/wallet`. **The daily challenge earns nothing yet: 8.4 isn't
   built.** When it is, it earns through the same ledger. Nothing is sold._
 - ◐ **9.4** **Shop**: profile frames first (TODO 8); then avatar packs, compass skins, pin and trail skins,

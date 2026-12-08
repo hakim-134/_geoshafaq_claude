@@ -4,9 +4,9 @@ The owner sends these in order, one per new Claude Code session opened in
 `~/131/github.com/hakim-134`, **with Fable as the session's model**, each after the last one is
 played and pushed. A prompt that says "Send only when" waits for that. They match the "Next up"
 table in [P1111.md](P1111.md#next-up). Since 2026-12-07 the rest are also queued in
-[schtodo.md](schtodo.md), so they can run while the owner is away, on Opus (Fable needs paid
+[schtodo.md](../schtodo.md), so they can run while the owner is away, on Opus (Fable needs paid
 credits on this account), each on its own branch made from the one before, pushed, without waiting for the owner's review
-([decision 0037](decisions/0037-queued-tasks-on-branches.md)).
+([decision 0037](../decisions/0037-queued-tasks-on-branches.md)).
 
 Every prompt ends with "Follow P1111 §4": Fable leads, decides and checks; Opus agents build;
 Sonnet agents do the plain work; the game is brought up and played before anything is reported
@@ -15,7 +15,7 @@ Sonnet agents do the plain work; the game is brought up and played before anythi
 ## 1. Look before you build
 
 ```text
-Shafaq Geo, P1111 session 1 of 15. Do P1111 0.1–0.4 (`_geoshafaq_claude/P1111.md` §6).
+Shafaq Geo, P1111 session 1 of 15. Do P1111 0.1–0.4 (`_geoshafaq_claude/plans/P1111.md` §6).
 
 First read P1111.md whole and P1111-owner-words.md whole: they are what I want this month, in my own words. Nothing players see changes in this session.
 
@@ -119,7 +119,7 @@ Follow P1111 §4.
 ## 8. Tashkent's mahallas
 
 The owner's word on the borders is given and the data is ready (2026-11-20,
-[decision 0023](decisions/0023-kadastr-borders.md)), so this can be sent in its turn, after
+[decision 0023](../decisions/0023-kadastr-borders.md)), so this can be sent in its turn, after
 session 7.
 
 ```text

@@ -29,7 +29,7 @@ reviews when he can. Decision 0002 kept one branch, `main`.
    without his word, and **his "push" always means `main`**: *"My words should take bigger
    things, so that's why my push means pushing to main."*
 4. **Everything else is as before:** sessions with the owner work in the checked-out tree, and his
-   "push" there commits and pushes as [access.md §2](../access.md#2-git) says. `main` is still the
+   "push" there commits and pushes as [access.md §2](../work/access.md#2-git) says. `main` is still the
    only long-lived branch and what a server would run ([decision 0002](0002-deploy-branches.md)).
 
 ## Consequences

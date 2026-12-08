@@ -4,8 +4,8 @@ OpenAI's Codex runs on the owner's ChatGPT Plus, through the Claude Code plugin
 `codex@openai-codex` (installed at user level, logged in). **It is the default subagent for
 code** (the owner, 2026-11-24): Claude leads, Codex does the work, only its answer comes back.
 Two reasons, in the owner's order: **save Claude tokens**, then **save time**. Codex usage is
-plentiful: *"feel free to use it as much as needed."* Why: [decision 0026](decisions/0026-codex-and-lean-sessions.md),
-[decision 0028](decisions/0028-codex-default-subagent.md).
+plentiful: *"feel free to use it as much as needed."* Why: [decision 0026](../decisions/0026-codex-and-lean-sessions.md),
+[decision 0028](../decisions/0028-codex-default-subagent.md).
 
 ## Model and effort
 
@@ -91,7 +91,7 @@ node "$S" adversarial-review --wait --model gpt-6.2-astra "doubt the Barg ledger
 **As a subagent, the cheap way:** the same `task` command through `Bash` with
 `run_in_background: true`. Codex works while Claude does something else, Claude is woken when
 it ends, and no Claude agent sits in between. Several at once when their files don't overlap;
-two writers never touch the same file ([P1111 §4](P1111.md#4-how-each-session-works)).
+two writers never touch the same file ([P1111 §4](../plans/P1111.md#4-how-each-session-works)).
 
 The plugin's `codex:codex-rescue` agent does the same through a Sonnet wrapper (Claude tokens).
 If it is used: it starts Codex in Claude's working folder and sets no model or effort itself,

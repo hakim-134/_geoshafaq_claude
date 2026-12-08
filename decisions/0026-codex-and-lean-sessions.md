@@ -30,7 +30,7 @@ Shafaq Geo is ~95% of the owner's Claude use (Claude Code logs, Oct–Nov 2026):
    contract"); digging through code and logs when only the answer matters. Claude keeps
    what needs the whole picture or taste: leading, design, briefs, the OpenAPI contract,
    `docker up`, playing the game, the taste review, writing the knowledge base, git. How:
-   [codex.md](../codex.md).
+   [codex.md](../work/codex.md).
 2. **The taste review is capped:** one full review per task, then one re-check of its musts
    only (the touched journeys), then the report with what is left. More rounds only when the
    owner says "steve jobs". It plays the touched journeys in `phone-light` (+ `phone-dark`

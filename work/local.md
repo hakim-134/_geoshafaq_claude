@@ -1,10 +1,10 @@
 # The game on the owner's laptop (Docker)
 
 The owner tests every change here, on the laptop and on the phone over the laptop's Wi-Fi
-([owner.md](owner.md)). They want **two containers, one for the game and one for the
+([owner.md](../product/owner.md)). They want **two containers, one for the game and one for the
 server**, and **no database containers of our own**: the laptop is short on resources and
 already runs one Postgres and one Redis for all projects
-([decision 0010](decisions/0010-local-docker.md)). Built on 2026-10-24.
+([decision 0010](../decisions/0010-local-docker.md)). Built on 2026-10-24.
 
 ## 1. What runs
 
@@ -19,7 +19,7 @@ already runs one Postgres and one Redis for all projects
 where the owner chooses the new look's colours, font and layout
 (`~/131/github.com/hakim-134/tmp/look-lab/index.html`, built by `src/build.py` there; outside
 git). <http://localhost:8133>, on the phone <http://10.42.0.1:8133>. Remove it
-(`docker rm -f shafaq-lab`) once the look is chosen and built ([P1111 1.1](P1111.md#-11-the-new-look)).
+(`docker rm -f shafaq-lab`) once the look is chosen and built ([P1111 1.1](../plans/P1111.md#-11-the-new-look)).
 `shafaq-web` mounts the whole `geo-shafaq` folder read-only, because each build replaces
 `build/`.
 
@@ -59,7 +59,7 @@ The machine's shared containers: `~/131/git.sriss.uz/abdullayevsh/_claude/me/too
 
 - `shafaq_*` databases are ours to reset or drop. Every other database belongs to another
   project ([access.md §4](access.md#4-docker-and-databases)).
-- The server runs Postgres 17 ([decision 0005](decisions/0005-stack.md)); here it is 16. All
+- The server runs Postgres 17 ([decision 0005](../decisions/0005-stack.md)); here it is 16. All
   migrations and integration tests pass on 16 (2026-10-24). Keep it that way, or say so when a
   change needs 17.
 - The password is never in a URL or in the code: pgx takes `PGPASSWORD` when the URL has none.
@@ -81,7 +81,7 @@ The owner's **"docker up"** (also "update docker"), and the end of every task:
    `ORIGIN=http://localhost:8130 scripts/smoke.sh` in `api-geo-shafaq` (plays a demo game).
    Then play it with the demo switch on (§1), phone size and laptop width, light and dark, in
    a headless Chrome only: `npm run playtest` in `geo-shafaq` plays every journey and saves
-   the screenshots (`scripts/playtest/out/`; the [steve-jobs](skills/steve-jobs/SKILL.md)
+   the screenshots (`scripts/playtest/out/`; the [steve-jobs](../skills/steve-jobs/SKILL.md)
    review reads them). Headless Chrome runs with `--disable-gpu`, not SwiftShader: with SwiftShader, Yandex's map draws only part of its tiles on a laptop-size
    map (grey "Для этого участка местности нет данных" squares or an empty map) though every tile
    downloads. That is the headless browser, not the game (checked 2026-10-26).
@@ -92,7 +92,7 @@ The owner's **"docker up"** (also "update docker"), and the end of every task:
    (through `direnv exec ..`) makes four accounts in `shafaq_lcl`, plays rated duels to the end,
    a fun pair and a lone search, and prints each rating before → after.
 4. **Tidy.** `docker image prune -f` (dangling images only; the disk is over 80% full).
-5. **Report** the two links and what to try ([owner.md](owner.md#the-report)).
+5. **Report** the two links and what to try ([owner.md](../product/owner.md#the-report)).
 
 Both build the working tree as it is, other sessions' uncommitted work included. If the build
 breaks on another session's half-done work, name the files and stop there. Don't fix or revert
@@ -114,12 +114,12 @@ so a reload shows the new version.
   app". They get checked on the real site.
 - A challenge's Telegram card: `curl localhost:8131/v1/challenges/<code>/card` and `…/card.png`.
   Telegram can't reach the laptop; on the server Caddy serves it to preview robots
-  (`deploy/caddy/Caddyfile`, [decision 0018](decisions/0018-challenge-links.md)).
+  (`deploy/caddy/Caddyfile`, [decision 0018](../decisions/0018-challenge-links.md)).
 - A fresh database: drop `shafaq_lcl`, then `make up` and `make setup` (OpenStreetMap, the
   world atlas and v0's pools; then, when `KADASTR_MAHALLAS` in the parent folder's `.envrc` names
-  the mahallas file, the Mirzo Ulug‘bek / Yashnobod line redrawn from them, [decision 0029](decisions/0029-quiz-engine.md),
-  and the 645 mahallas and their mavzes loaded for O‘rganish, decisions [0030](decisions/0030-mahallas-learn-only.md)
-  and [0031](decisions/0031-mavze-a-bridge.md); alone: `direnv exec .. go run ./cmd/tools mahallas`,
+  the mahallas file, the Mirzo Ulug‘bek / Yashnobod line redrawn from them, [decision 0029](../decisions/0029-quiz-engine.md),
+  and the 645 mahallas and their mavzes loaded for O‘rganish, decisions [0030](../decisions/0030-mahallas-learn-only.md)
+  and [0031](../decisions/0031-mavze-a-bridge.md); alone: `direnv exec .. go run ./cmd/tools mahallas`,
   then `… mavzes`, in `api-geo-shafaq`, then `docker restart shafaq-api`). The old `shafaq-geo-db-1` (6 072 panoramas, the test games) was copied in on
   2026-10-24; its full dump waits in `~/131/github.com/hakim-134/tmp/` until the owner deletes
   it.
@@ -128,4 +128,4 @@ so a reload shows the new version.
 Valkey, Caddy and the watch tools ([deploy.md §A](deploy.md#a-v1-the-server-stack)); the
 laptop doesn't run it. To rehearse it here, run it with an override file and an env file on
 spare ports (HTTP_PORT, HTTPS_PORT, `*.localhost` names), check, then `down -v` and remove its
-images: nothing of it stays on the laptop ([decision 0011](decisions/0011-server-stack.md)).
+images: nothing of it stays on the laptop ([decision 0011](../decisions/0011-server-stack.md)).

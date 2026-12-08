@@ -2,8 +2,8 @@
 
 The game should feel **Uzbek, bold and playful**: a real game, as finished as GeoGuessr, but
 ours. The owner chose the look himself, option by option, in a look lab
-([decision 0024](decisions/0024-look-chosen-in-a-lab.md)); since P1111 session 3 (2026-11-20) it
-is on every screen ([decision 0025](decisions/0025-place-faces.md)). The tokens and the kit are
+([decision 0024](../decisions/0024-look-chosen-in-a-lab.md)); since P1111 session 3 (2026-11-20) it
+is on every screen ([decision 0025](../decisions/0025-place-faces.md)). The tokens and the kit are
 in `geo-shafaq/src/app.css`, whose header lists every class.
 
 ## The look: Turquoise tile
@@ -70,7 +70,7 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   with the number of people in it. Hidden
   during a game and in a room once it starts. Nothing fixed at the bottom ever covers a tap:
   pages end above the bars. The top bar keeps the brand, the language and light or dark.
-- **O‘rganish** (P1111 3.1, 3.2, [decision 0029](decisions/0029-quiz-engine.md)): the map of
+- **O‘rganish** (P1111 3.1, 3.2, [decision 0029](../decisions/0029-quiz-engine.md)): the map of
   Uzbekistan's 14 parts, what the player knows in gold; a tap on a part goes in, in place (its
   districts and towns, a name only where it fits inside its shape; a tap shows a name), the square
   at the top left goes back up. It is the game's one map (the O‘yin and Do‘stlar tabs use it
@@ -84,7 +84,7 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   lists ("Adashgan ko‘chalarim", "Ko‘chalarim") are on Profil. In a quiz a double tap answers.
   **The link is the card** (the owner, 2026-12-07): `/learn?at=toshkent&quiz=buses-toshkent&size=10`
   (`kind=find|name` too, but for buses) opens the same card; every tap writes the link again.
-  **One level deeper** (P1111 3.3, [decision 0030](decisions/0030-mahallas-learn-only.md),
+  **One level deeper** (P1111 3.3, [decision 0030](../decisions/0030-mahallas-learn-only.md),
   `KADASTR`): inside Tashkent city a tap on a district opens its mahallas, in place, over the faint
   parts of the city (ground with no mahalla stays plain); the card is "Yunusobod mahallalari".
   Qibray, in Toshkent viloyati, opens the same way. A mahalla card's map rests on its own
@@ -93,7 +93,7 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   ochiq to‘plami (CC BY 4.0)", linked: at the map's bottom right on the tab, just under the
   question pill in a quiz (never near a button), under the small map on the end screen. On O‘yin
   and Do‘stlar a tap on a district still picks it.
-  **Mavzes, the bridge** ([decision 0031](decisions/0031-mavze-a-bridge.md), `KADASTR`): a
+  **Mavzes, the bridge** ([decision 0031](../decisions/0031-mavze-a-bridge.md), `KADASTR`): a
   district switches "Mahallalar" | "Mavzelar", Qibray too (its "Qibray | Salar" went on 2026-12-03:
   Salar is one of Qibray's mavzes) ("Chilonzor mavzelari": a mavze is its
   1–3 mahallas joined into one clean outline, drawn plain like any tile). Both cards show the
@@ -103,7 +103,7 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   up to 340 px wide so a long one wraps once, and stays 4 s instead of 2. A mahalla whose name
   already holds its mavze ("Katta Chilonzor-1") gets no bridge. In a quiz on O‘rganish the pill's small second line
   is the asked place's mavze (or a mavze's mahallas); Sinov never shows it.
-  **The world** (P1111 3.4, [decision 0032](decisions/0032-the-world-up-from-uzbekistan.md)): up,
+  **The world** (P1111 3.4, [decision 0032](../decisions/0032-the-world-up-from-uzbekistan.md)): up,
   not in. Uzbekistan's root on O‘rganish gets the corner square too: Uzbekistan in Asia, "Osiyo"
   under it; it goes up to Asia's 48 countries, whose square ("Dunyo") goes up to the six
   continents (the world's top: no square; the continents named where the name fits). A world
@@ -125,7 +125,7 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   "Bu — Fransiya", with its small flag in a flags quiz, "Poytaxti — Parij" under it in a capitals
   quiz. On a continent a finger on a big country picks it at once; where dots crowd the first tap
   zooms in.
-  **Tashkent's buses** (P1111 3.5, [decision 0034](decisions/0034-buses-on-tashkents-map.md)): on
+  **Tashkent's buses** (P1111 3.5, [decision 0034](../decisions/0034-buses-on-tashkents-map.md)): on
   Tashkent city's card a switch "Tumanlar" | "Avtobuslar" (the card keeps its height: the
   "Xaritada top" row stays as empty room, so nothing jumps). With "Avtobuslar" the map draws all
   23 routes, the known ones gold on a deep-teal edge, the rest thin and quiet; lines take no taps.
@@ -158,7 +158,7 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   at the left; a "+" for the ready-made maps). O‘yin and Do‘stlar are laid out alike on a phone
   (the same top band, the map and the places' row in the same pixels), so switching tabs never
   moves the map.
-  The map is the picker ([decision 0027](decisions/0027-several-places-one-mixed-map.md)): it
+  The map is the picker ([decision 0027](../decisions/0027-several-places-one-mixed-map.md)): it
   opens on Uzbekistan with no way up; a tap goes in, in place (a region; Tashkent city through
   Toshkent viloyati); a tap on a district or town selects it (outlined, named); the square at the
   top left wears the face of what is on screen and goes up one level; one quiet outline key,
@@ -238,7 +238,7 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   faces in their colours with their short names wherever it names its map (in a round, on the
   second row by the compass; the players' chip with the count and the clock never shrinks),
   never a joined name cut short.
-- **A room can race at a quiz** (P1111 3.6, [decision 0035](decisions/0035-quiz-races-in-the-room.md)):
+- **A room can race at a quiz** (P1111 3.6, [decision 0035](../decisions/0035-quiz-races-in-the-room.md)):
   "Do‘stlar bilan" on a quiz card opens the Do‘stlar tab with the quiz in the room. The lobby is
   the same, but in place of the picker, the places and the rules line: the quiz's own map, plain
   and zoomable, and its card (its face and name, "‹ 10 ta savol ›", "Xaritada top" | "Nomini top"),
@@ -301,7 +301,7 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   "✓ Ko‘cha o‘rganildi" with a rising note.
 - **A face on the gold coin must show**: no mostly-yellow emoji among the faces (🌙 ⭐ 🍋 🌽 🌻
   went, 2026-11-23).
-- **The duel** (P1111 5.1, [decision 0038](decisions/0038-the-duel.md)): GeoGuessr's feel in our
+- **The duel** (P1111 5.1, [decision 0038](../decisions/0038-the-duel.md)): GeoGuessr's feel in our
   kit. Two slanted health bars at the top (yours at the left), each with the face, the name, the
   health in the heavy digits and "×1.5" on the face's corner; gold under 3 000, red under 1 000.
   The "15" pill once the first guess is in. The result's band is the only place with numbers:
@@ -311,7 +311,7 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   (300 px, every flag and both pins, framed on Uzbekistan, far guesses drawn but not framed)
   sits under the bars and stays at the top while the rounds scroll under it, so a tap on a
   round zooms it in place; a laptop keeps it as the right-hand column.
-- **Strangers and the rating** (P1111 5.2–5.4, [decision 0040](decisions/0040-strangers-and-the-rating.md)):
+- **Strangers and the rating** (P1111 5.2–5.4, [decision 0040](../decisions/0040-strangers-and-the-rating.md)):
   O‘yin keeps one green key; "Notanish bilan duel" is a chip under it. Its sheet has two cards
   with a place's face each (Butun O‘zbekiston for rating, the picked place for fun). The search is
   one calm screen: the place's face faint behind, a gold pulse, "Raqib qidirilmoqda…", the line of
@@ -319,12 +319,12 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   gives three choices. The found beat (1.6 s) shows the rival's face, name and rating. At a rated
   end, "Reyting 1 016 +16" under each bar: the gain gold, a loss quiet (never red). The table
   "Eng yaxshilar" is a milk list with faces; your row gold-edged.
-- **A face is the player's own photo, or their emoji** (P1111 4.2, [decision 0036](decisions/0036-own-photo.md)):
+- **A face is the player's own photo, or their emoji** (P1111 4.2, [decision 0036](../decisions/0036-own-photo.md)):
   one `Face` everywhere (Profil's coin, the tab bar, lobbies, tables, result pins, podiums,
   boards), round, inside the bought frame; no photo, or it fails to load: the emoji. A signed-in
   player's photo is the first tile of the picker on "Ism va belgi" (a camera tile until there is
   one), cropped in a sheet with a round mask, "Tayyor"; a guest's camera tile asks them to sign in.
-- **Every map zooms, and its names show where they fit** ([decision 0033](decisions/0033-every-map-zooms-names-by-room.md)):
+- **Every map zooms, and its names show where they fit** ([decision 0033](../decisions/0033-every-map-zooms-names-by-room.md)):
   pinch and drag on a phone, the wheel on a laptop, the "−" key back to the whole place; zoom only
   looks closer, a tap goes in. A name stands whole inside its own shape, from the zoom it fits at,
   the bigger place first, the same size at every zoom, fading in when the fingers stop; no pills,
@@ -336,12 +336,12 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   renames any time** in a room (P1111 2.3): "name ✎" under the own face in the lobby, the
   waiting bar's second line "Ismingiz: … ✎" once they have guessed, the own row (✎) on a result
   and on the podium; everyone sees the new name at once.
-- **A challenge's link is a friend saying "beat this"** ([decision 0018](decisions/0018-challenge-links.md)):
+- **A challenge's link is a friend saying "beat this"** ([decision 0018](../decisions/0018-challenge-links.md)):
   the sender's face, "Suvsar 86 sizni chaqirdi", their score big in gold, "Yenga olasizmi?", the
   map's card with its face, one green key; after playing, "Siz 2-o‘rindasiz" and the board. In
   Telegram the card is the game's ground with the star, the map's face and name, the score in
   gold, its squares and a green "O‘YNASH" (`internal/card` in the server).
-- **Qiyinlik is how hard the place is to guess, nothing else** ([0017](decisions/0017-difficulty-is-the-place.md)).
+- **Qiyinlik is how hard the place is to guess, nothing else** ([0017](../decisions/0017-difficulty-is-the-place.md)).
 - **Long lists have numbered pages**, not endless scrolling. **A name wraps at its spaces**,
   never inside a word (`src/lib/fit.ts`).
 
@@ -360,7 +360,7 @@ part, you can recognise it easily."* A place is never a word alone and never a s
 
 The owner's test: play it as a 5-year-old would. Anything a child can't read at a glance gets a
 picture, a colour or a motion instead of words. The game UI skills
-([game-ui-frontend](skills/game-ui-frontend/SKILL.md) first) carry the details.
+([game-ui-frontend](../skills/game-ui-frontend/SKILL.md) first) carry the details.
 
 ## Before calling a design done
 

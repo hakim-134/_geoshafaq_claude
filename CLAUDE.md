@@ -10,7 +10,7 @@ GeoShafaq.
 P1111 (November–December 2026) finishes it as **four tabs round the map of Uzbekistan**: O‘yin
 (play, alone or a duel with a stranger), Do‘stlar (rooms and duels with friends), O‘rganish
 (learn the regions, districts, mahallas, the world, Tashkent's buses) and Profil. What
-"finished" is, and the order: [P1111.md](P1111.md).
+"finished" is, and the order: [P1111.md](plans/P1111.md).
 
 > The owner's general rules are in `~/131/git.sriss.uz/abdullayevsh/_claude/`. Where they
 > differ from this brief (git, keys, Docker), **this brief wins in this project**.
@@ -28,7 +28,7 @@ P1111 (November–December 2026) finishes it as **four tabs round the map of Uzb
 - **Don't get stuck.** Nothing under "Full access" needs a question. Ask about the product,
   not about permission.
 
-More: [owner.md](owner.md).
+More: [owner.md](product/owner.md).
 
 ## Full access
 
@@ -39,25 +39,25 @@ real secrets here: no players' data yet, only development keys.
 
 | Area | Without asking, Claude may | Details |
 |---|---|---|
-| Code | read and change everything under `~/131/github.com/hakim-134/` | [access.md §1](access.md#1-code) |
-| Git | read-only git any time; on **"push"**, commit and push `main`; queued tasks on their own branches, pushed ([decision 0037](decisions/0037-queued-tasks-on-branches.md)) | [access.md §2](access.md#2-git) |
-| Keys | read and use every key and password of this project, and show them in chat. They only stay out of git | [access.md §3](access.md#3-secrets-and-keys) |
-| Docker | build, run, recreate and remove Shafaq's own containers and images | [local.md](local.md) |
-| Databases | in the shared `postgres`: create, migrate, fill, reset and drop the `shafaq_*` databases; in the shared `redis`: database 1 | [local.md §2](local.md#2-the-shared-postgres-and-redis) |
-| The rest | install packages and tools, search the web, test the game in Chrome | [access.md §5](access.md#5-everything-else) |
+| Code | read and change everything under `~/131/github.com/hakim-134/` | [access.md §1](work/access.md#1-code) |
+| Git | read-only git any time; on **"push"**, commit and push `main`; queued tasks on their own branches, pushed ([decision 0037](decisions/0037-queued-tasks-on-branches.md)) | [access.md §2](work/access.md#2-git) |
+| Keys | read and use every key and password of this project, and show them in chat. They only stay out of git | [access.md §3](work/access.md#3-secrets-and-keys) |
+| Docker | build, run, recreate and remove Shafaq's own containers and images | [local.md](work/local.md) |
+| Databases | in the shared `postgres`: create, migrate, fill, reset and drop the `shafaq_*` databases; in the shared `redis`: database 1 | [local.md §2](work/local.md#2-the-shared-postgres-and-redis) |
+| The rest | install packages and tools, search the web, test the game in Chrome | [access.md §5](work/access.md#5-everything-else) |
 
 Still the owner's call, asked in one line: spending money; the live server once it exists;
-the owner's other projects on this laptop ([access.md §6](access.md#6-still-the-owners-call)).
+the owner's other projects on this laptop ([access.md §6](work/access.md#6-still-the-owners-call)).
 
 ## The owner's words
 
 | The owner says | Claude does |
 |---|---|
-| **"push"** (also `p2r`, "git push") | commit the uncommitted work in the repos here and push `main`; on a queued task's branch, merge it into `main` ([access.md §2](access.md#2-git)) |
-| **"docker up"** (also "update docker") | rebuild and restart the two local containers from the current code, play it once, give the links ([local.md §3](local.md#3-docker-up)) |
+| **"push"** (also `p2r`, "git push") | commit the uncommitted work in the repos here and push `main`; on a queued task's branch, merge it into `main` ([access.md §2](work/access.md#2-git)) |
+| **"docker up"** (also "update docker") | rebuild and restart the two local containers from the current code, play it once, give the links ([local.md §3](work/local.md#3-docker-up)) |
 | **"steve jobs"** | the taste review of what runs now, in a fresh agent ([skills/steve-jobs](skills/steve-jobs/SKILL.md)) |
 | **`+w/b&as`** (added to a task; only then) | with before & after screenshots: photograph the game before the first edit; the task ends with one page of what was asked and every change, before next to after ([skills/before-after](skills/before-after/SKILL.md)) |
-| **"do P1111 3.2"** (or "do P1028 2.1", "do 3.2") | that task from [P1111.md](P1111.md) (or [P1028.md](P1028.md), or `PLAN.md`); tick it there and update [roadmap.md](roadmap.md). A P1111 task is done the way [P1111 §4](P1111.md#4-how-each-session-works) says |
+| **"do P1111 3.2"** (or "do P1028 2.1", "do 3.2") | that task from [P1111.md](plans/P1111.md) (or [P1028.md](plans/P1028.md), or `PLAN.md`); tick it there and update [roadmap.md](roadmap.md). A P1111 task is done the way [P1111 §4](plans/P1111.md#4-how-each-session-works) says |
 | **`schtodo 01:00`** (also `now`, `weekend`, `off`, `status`, `log`; or "add X to schtodo") | the scheduled to-do: queued tasks run while the owner is away, one per run, each on its own branch made from the last one's, pushed; the owner reviews them later ([decision 0037](decisions/0037-queued-tasks-on-branches.md)). The queue and its settings: [schtodo.md](schtodo.md); the rules: `_claude/skills/schtodo/SKILL.md` |
 
 ## Who plays
@@ -65,7 +65,7 @@ the owner's other projects on this laptop ([access.md §6](access.md#6-still-the
 People of Uzbekistan, most of them Muslims: honest, simple, sincere people who want to grow
 and keep away from what is wrong. The game is **not religious** and never mentions religion,
 but it stays **decent and clean**: no gambling, nothing vulgar, no tricks.
-More: [players.md](players.md).
+More: [players.md](product/players.md).
 
 ## Why it exists
 
@@ -74,21 +74,21 @@ country.** Google barely covers Uzbekistan; Yandex covers it widely. The owner, 
 *"I knew I'm not alone … who doesn't know his country well enough, just lives, goes to work …
 But life is more than that. You should be curious about your country."*
 
-- **For all Uzbeks**, *"a lot of people, not just my friends"* ([players.md](players.md)).
+- **For all Uzbeks**, *"a lot of people, not just my friends"* ([players.md](product/players.md)).
 - **Show, don't type.** *"I'm a really visual person. I want to represent and show things."*
   Shapes on a map are remembered; lists of names are not. So our map of borders is the heart
   of every screen, and a place's face is its **place-in-parent** picture: the parent's whole
-  shape with the place filled in ([P1111 §5](P1111.md#5-the-three-building-blocks)).
+  shape with the place filled in ([P1111 §5](plans/P1111.md#5-the-three-building-blocks)).
 - **Useful in life.** Where Buxoro is, which district is which, where bus 67 goes. Uzbekistan
   goes deep (*"it's our nation, it's our place"*); the world gets the basics.
 - **Tashkent first**, the city the owner lives in: real main streets they can later drive or
   take the bus to. Not yards, villages or the outskirts.
 - **Rivalry between people who know each other.** Friends first, strangers for rating second.
 
-The owner's own words, whole: [P1111-owner-words.md](P1111-owner-words.md). New ideas should
+The owner's own words, whole: [P1111-owner-words.md](plans/P1111-owner-words.md). New ideas should
 serve these. **Until P1111 is done, nothing new is added:** the finish line is fixed in
-[P1111.md](P1111.md) ([decision 0022](decisions/0022-four-tabs.md)); a new idea goes to its
-[§11](P1111.md#11-what-waits).
+[P1111.md](plans/P1111.md) ([decision 0022](decisions/0022-four-tabs.md)); a new idea goes to its
+[§11](plans/P1111.md#11-what-waits).
 
 ## What the owner cares about
 
@@ -110,7 +110,7 @@ serve these. **Until P1111 is done, nothing new is added:** the finish line is f
   **One map for the whole game** (2026-12-01): the same plain map on every tab, places drawn as
   they are (no rings, no hatching, no stars); Tashkent city is reached through Toshkent viloyati.
 
-Look and feel: [design.md](design.md). The owner chose the look in a look lab, Turquoise tile
+Look and feel: [design.md](product/design.md). The owner chose the look in a look lab, Turquoise tile
 with M PLUS Rounded ([decision 0024](decisions/0024-look-chosen-in-a-lab.md)); since 2026-11-20
 it is on every screen, and every place is shown by its face, place-in-parent, never by a sign
 or a banner ([decision 0025](decisions/0025-place-faces.md)). The tokens and the kit are in
@@ -127,18 +127,18 @@ or a banner ([decision 0025](decisions/0025-place-faces.md)). The tokens and the
 - **P1111 sessions have one lead and many hands** (the owner asks for Fable; Opus led
   sessions 12–15, as Fable needs paid credits on this account): the lead
   decides, briefs and checks by playing; Codex builds; Opus agents only for taste or what
-  Codex didn't crack; Sonnet agents do the plain work ([P1111 §4](P1111.md#4-how-each-session-works)).
+  Codex didn't crack; Sonnet agents do the plain work ([P1111 §4](plans/P1111.md#4-how-each-session-works)).
 - **Codex is the default subagent; save Claude tokens, then time** (the owner, 2026-11-23/24;
   decisions [0026](decisions/0026-codex-and-lean-sessions.md), [0028](decisions/0028-codex-default-subagent.md)):
   - **Codex** (OpenAI's plugin, on the owner's ChatGPT Plus, plentiful) does all the code
     work a brief can carry: builds, fixes, tests, digging, a review of every task; slices in
     parallel in the background. Always `gpt-6.2-astra`; effort `medium` if easy, `high` if
     typical, `xhigh` if a little harder or more. Claude leads, designs, plays the game,
-    reviews taste and writes this knowledge base. How: [codex.md](codex.md).
+    reviews taste and writes this knowledge base. How: [codex.md](work/codex.md).
   - **Codex's context is `AGENTS.md`** in `geo-shafaq` and `api-geo-shafaq` (its `CLAUDE.md`):
     a brief carries only the task. When a rule Codex could break changes, change both files.
   - **Claude's own final review, not Codex's**, just before the report: the whole change
-    against what the owner asked ([codex.md](codex.md#after-codex)).
+    against what the owner asked ([codex.md](work/codex.md#after-codex)).
   - **The steve-jobs review: one full round, then one re-check of its musts**, on the touched
     journeys. More only on the owner's "steve jobs".
   - **Screenshots are read by agents**, not in the lead's session.
@@ -161,14 +161,14 @@ change would make a later rename harder.
 
 - **Keys never go into git.** The repos are public; bots that scrape GitHub would burn the
   free Yandex quota and the game would stop. Keys live in gitignored files
-  ([access.md §3](access.md#3-secrets-and-keys)).
+  ([access.md §3](work/access.md#3-secrets-and-keys)).
 - **Players see Yandex only** (the owner, 2026-10-26): Yandex panoramas *and Yandex's map*
   ([decision 0012](decisions/0012-yandex-map.md)); no provider choice, no test panoramas, no
   other map or provider anywhere in the game. The server stays multi-provider: `PROVIDERS`
   is what players get, `TEST_PROVIDERS` (`demo`) plays only in games that ask for it
-  ([local.md §1](local.md#1-what-runs)).
+  ([local.md §1](work/local.md#1-what-runs)).
 - The free Yandex key allows ~100 panorama views a day. Claude tests on `demo` through the
-  hidden switch ([local.md §1](local.md#1-what-runs)); real Yandex rounds only when checking
+  hidden switch ([local.md §1](work/local.md#1-what-runs)); real Yandex rounds only when checking
   Yandex itself.
 - **The mahalla borders (Tashkent city and Qibray) are the state cadastre's data**, from an
   open set that republishes it, used without the agency's yes
@@ -187,22 +187,23 @@ change would make a later rename harder.
 | What | Where |
 |---|---|
 | Code | `~/131/github.com/hakim-134/geo-shafaq` (the game), `api-geo-shafaq` (the server) |
-| How the owner works; what a report looks like | [owner.md](owner.md) |
-| What Claude may do; keys; git | [access.md](access.md) |
-| The game on this laptop (Docker) | [local.md](local.md) |
-| Who plays | [players.md](players.md) |
-| Look and feel | [design.md](design.md) |
+| How the owner works; what a report looks like | [owner.md](product/owner.md) |
+| What Claude may do; keys; git | [access.md](work/access.md) |
+| The game on this laptop (Docker) | [local.md](work/local.md) |
+| Who plays | [players.md](product/players.md) |
+| Look and feel | [design.md](product/design.md) |
 | What's next | [roadmap.md](roadmap.md) |
-| **The order now (2026-11-11): the finished game, in 15 sessions** | [P1111.md](P1111.md); one prompt per session: [P1111-prompts.md](P1111-prompts.md) |
+| **The order now (2026-11-11): the finished game, in 15 sessions** | [P1111.md](plans/P1111.md); one prompt per session: [P1111-prompts.md](plans/P1111-prompts.md) |
 | Tasks queued to run while the owner is away (`schtodo`): the queue, what's in progress | [schtodo.md](schtodo.md) |
-| What the owner wants, in their own words (2026-11-10/11) | [P1111-owner-words.md](P1111-owner-words.md) |
+| The owner's review rounds: what they said after playing, and the tasks made from it | [reviews/](reviews/) |
+| What the owner wants, in their own words (2026-11-10/11) | [P1111-owner-words.md](plans/P1111-owner-words.md) |
 | What was checked before building: the three model games, the data for mahallas, buses and the world | [research/](research/) |
-| The order before it (2026-10-28); its open stages wait for P1111 | [P1028.md](P1028.md) |
-| The full plan (from prototype to product) | [PLAN.md](PLAN.md) |
-| What the owner buys before launch | [before-launch.md](before-launch.md) |
-| Putting it on the server | [deploy.md](deploy.md) |
+| The order before it (2026-10-28); its open stages wait for P1111 | [P1028.md](plans/P1028.md) |
+| The full plan (from prototype to product) | [PLAN.md](product/PLAN.md) |
+| What the owner buys before launch | [before-launch.md](product/before-launch.md) |
+| Putting it on the server | [deploy.md](work/deploy.md) |
 | The taste review ("steve jobs"): play it like a stranger, hand exact fixes | [skills/steve-jobs](skills/steve-jobs/SKILL.md), [decision 0014](decisions/0014-taste-review.md) |
-| What goes to Codex, and how; its context (`AGENTS.md` in both code repos) | [codex.md](codex.md) |
+| What goes to Codex, and how; its context (`AGENTS.md` in both code repos) | [codex.md](work/codex.md) |
 | Before & after pictures of a task (`+w/b&as`, only on the owner's word) | [skills/before-after](skills/before-after/SKILL.md) |
 | In-game UI: HUD over the panorama, map, overlays | [skills/game-ui-frontend](skills/game-ui-frontend/SKILL.md) |
 | HUD clarity; game feel (guess, line, score); aesthetic direction | [game-ui-design](skills/game-ui-design/SKILL.md); [game-designer](skills/game-designer/SKILL.md), [playfulness-fun](skills/playfulness-fun/SKILL.md); [frontend-design](skills/frontend-design/SKILL.md) |

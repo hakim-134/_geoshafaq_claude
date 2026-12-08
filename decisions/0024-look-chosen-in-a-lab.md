@@ -7,11 +7,11 @@
 
 ## Context
 
-[P1111 1.1](../P1111.md#-11-the-new-look) asked for the whole look changed: *"a real game, bold
+[P1111 1.1](../plans/P1111.md#-11-the-new-look) asked for the whole look changed: *"a real game, bold
 and finished the way GeoGuessr is, but ours."* Session 2 drew three directions as mock-ups,
 picked one itself ("Lojuvard": lapis ground, white panels, Geologica slanted) and built it on
 three screens. The owner's answer (2026-11-13,
-[his words](../P1111-owner-words.md#11-after-seeing-the-first-new-look-2026-11-13)): potential,
+[his words](../plans/P1111-owner-words.md#11-after-seeing-the-first-new-look-2026-11-13)): potential,
 but the font too edgy, the lapis too sharp, white where he remembered a warm milk, the home's map
 opening another page; keep the logo and the result's plaque with its place-in-parent picture; the
 name is GeoShafaq; and *"make configurable layout alternatives … I test and choose."*
@@ -55,7 +55,7 @@ Uzbek Cyrillic, four ready combinations, a "Copy my choice" line. His pick:
 
 - The tokens live in `geo-shafaq/src/app.css` ("THE NEW LOOK"), still hung on `html.look2` and
   switched on only by the three screens; session 3 moves them to `:root`, deletes the old look
-  and the switch, and rewrites [design.md](../design.md).
+  and the switch, and rewrites [design.md](../product/design.md).
 - "Lojuvard" is gone; its mock-ups stay in `tmp/P1111/look/` for reference only.
 - Choosing the whole of Uzbekistan from the home waits for the map picker (P1111 1.3): on the
   country the gold button doesn't show, so the home at rest keeps one big button.

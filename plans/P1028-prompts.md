@@ -7,7 +7,7 @@ The owner sends these in order, one per new Claude Code session opened in
 ## 1. The Steve Jobs review
 
 ```text
-Shafaq Geo, session 1 of 22. Do P1028 1.1 and 1.2 (`_geoshafaq_claude/P1028.md` §3).
+Shafaq Geo, session 1 of 22. Do P1028 1.1 and 1.2 (`_geoshafaq_claude/plans/P1028.md` §3).
 
 Make the `steve-jobs` skill (`_geoshafaq_claude/skills/steve-jobs/SKILL.md`): a product reviewer with taste who judges the game from the browser like a first-time player, never from the code, and hands exact fixes to the frontend sessions. Its beliefs, method, output and place in every task are in §3.
 

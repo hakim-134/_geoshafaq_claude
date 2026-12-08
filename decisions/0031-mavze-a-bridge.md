@@ -66,7 +66,7 @@ district and mahalla.
 ## Widened the same day: "mavze" means every name between tuman and mahalla
 
 The first build took only what addresses call a mavze or kvartal (96, numbered). The owner, after
-playing it (his words: [P1111-owner-words §13](../P1111-owner-words.md#13-between-tuman-and-mahalla-the-mavze-2026-12-02)):
+playing it (his words: [P1111-owner-words §13](../plans/P1111-owner-words.md#13-between-tuman-and-mahalla-the-mavze-2026-12-02)):
 *"we are giving it one simple name, mavze, even though it's not always the mavze … we need to
 have them all."* So in the game a **mavze is any name people use between tuman and mahalla**:
 the numbered kvartals and mavzes, massivs (Qoraqamish, TTZ, Kadisheva), dahas (Xumoyun), the old

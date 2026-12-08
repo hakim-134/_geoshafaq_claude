@@ -34,7 +34,7 @@ Until the license, `DAILY_CAPS=yandex=…` can also stop play before the free ke
 (it counts rounds, fewer than Yandex counts, so set it well below 100); the owner's call, off
 for now.
 
-**Strangers wait for the license too** ([decision 0040](decisions/0040-strangers-and-the-rating.md)):
+**Strangers wait for the license too** ([decision 0040](../decisions/0040-strangers-and-the-rating.md)):
 the live server runs with `STRANGERS` off; turn it on (one env line, restart `shafaq-api`) once
 the license covers the views a queue of strangers would spend.
 
@@ -65,7 +65,7 @@ Telegram IDs, Google emails). The web app, map tiles and images may sit on a CDN
 
 **First, the HostKey VPS.** On the server: `curl -s ipinfo.io/country`. If it does not say
 `UZ`, it stays for v0 and development only, and the database moves before accounts go public
-([decision 0007](decisions/0007-hosting.md)).
+([decision 0007](../decisions/0007-hosting.md)).
 
 **Hosting: Serverspace, Tashkent region** (opened April 2026, in East Telecom's data center).
 Pay by the hour, an API, cards accepted: right for one person, and the Phase 6 load test can
@@ -83,7 +83,7 @@ rent big servers for a day and give them back. Seen as well: AIRNET (Tier III, o
 **Backups stay in Uzbekistan too.** The server's backups (pgBackRest, encrypted) need
 S3-compatible storage off the server, and they hold the same personal data: pick it at the
 same Uzbek host (or a second Uzbek server), not a foreign cloud. Until then they live on the
-server's own disk ([decision 0011](decisions/0011-server-stack.md)).
+server's own disk ([decision 0011](../decisions/0011-server-stack.md)).
 
 Register in the legal entity's name if it exists by then (0.5). The sources found are from
 2021–2025; check pd.gov.uz for the current form.

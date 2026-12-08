@@ -2,11 +2,11 @@
 
 - **Date:** 2026-11-11
 - **Status:** accepted
-- **Deciders:** the owner, in a long talk with Claude (his words: [P1111-owner-words.md](../P1111-owner-words.md))
+- **Deciders:** the owner, in a long talk with Claude (his words: [P1111-owner-words.md](../plans/P1111-owner-words.md))
 
 ## Context
 
-By 2026-11-03 most of [P1028](../P1028.md) was built, and the owner still felt the game was
+By 2026-11-03 most of [P1028](../plans/P1028.md) was built, and the owner still felt the game was
 *"kind of going, kind of not finishing"*: about 70% of what he wanted, *"but it's not the
 thing."* Some of what was built came from a loose word taken literally (he said "banner" and
 meant a small picture of the place inside its parent). And the plan kept growing, so the end
@@ -21,7 +21,7 @@ kept moving. He wants the game finished in November 2026 and off his mind.
 
 ## Decision
 
-Option 3, as [P1111.md](../P1111.md).
+Option 3, as [P1111.md](../plans/P1111.md).
 
 - **The product is four tabs:** O‘yin (alone, or one against one with a stranger), Do‘stlar
   (rooms), O‘rganish (learning and testing: Uzbekistan deep, the world's basics, Tashkent's
@@ -31,7 +31,7 @@ Option 3, as [P1111.md](../P1111.md).
 - **A game can span several places** of any level. Each is equally likely per round; a round is
   scored by its own place's size.
 - **The whole look changes**, to a bold game look in GeoGuessr's spirit, made our own. The
-  road-sign style of [design.md](../design.md) goes. The owner approves it on three screens
+  road-sign style of [design.md](../product/design.md) goes. The owner approves it on three screens
   before it spreads.
 - **Photos** for signed-in players, kept small in Postgres; emojis stay the fallback.
 - **One against one is a health duel**, as in GeoGuessr, not a fixed number of rounds. Rated

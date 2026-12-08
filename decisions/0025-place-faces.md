@@ -8,10 +8,10 @@
 
 P1111 session 3 put the look the owner chose ([decision 0024](0024-look-chosen-in-a-lab.md))
 on every screen, and place-in-parent wherever a place is named
-([P1111 1.2](../P1111.md#-12-place-in-parent-everywhere)). The old look named places with
+([P1111 1.2](../plans/P1111.md#-12-place-in-parent-everywhere)). The old look named places with
 **road signs**: a blue street plate for "Toshkent ko‘chalari" and for every street, a brown
 sign for sights, a green highway sign for the country, a white entry sign for a picked place
-(`MapSign`, `StreetPlate`, the old [design.md](../design.md) "Signs, not cards"). The API also
+(`MapSign`, `StreetPlate`, the old [design.md](../product/design.md) "Signs, not cards"). The API also
 had a `banner` photo per place, never filled. The owner: *"I didn't want a banner, I wanted it
 as an avatar showing place in parent … I randomly said banner, and that's what Claude Code
 implemented."*
@@ -46,7 +46,7 @@ Option 2.
 
 ## Consequences
 
-- [design.md](../design.md) is rewritten for the new look; "Signs, not cards" is gone.
+- [design.md](../product/design.md) is rewritten for the new look; "Signs, not cards" is gone.
 - A new place kind (mahallas, P1111 3.3) gets its face for free: its frame is its district.
 - A history row for a map spread over the country (the historic cities) shows all of
   Uzbekistan gold, not its few cities.

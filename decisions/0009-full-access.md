@@ -28,8 +28,8 @@ don't read code. Fewer than 10 people play, all friends, and there is no players
 
 Option 2, in the owner's words: *"You have all access to Git, like databases, Docker,
 containers, code, secrets, API keys, everything."* *"When I say git push, you need to push to
-main branch, simple."* What it covers: [access.md](../access.md). How a task goes and ends:
-[owner.md](../owner.md).
+main branch, simple."* What it covers: [access.md](../work/access.md). How a task goes and ends:
+[owner.md](../product/owner.md).
 
 Auto mode is told the same in two places: this knowledge base's `CLAUDE.md` (auto mode reads
 CLAUDE.md) and `autoMode.environment` in `~/.claude/settings.json`, the only place it learns

@@ -23,7 +23,7 @@ The laptop is short on resources and runs one Postgres and one Redis for all pro
 
 Option 2: *"Don't create some new database like Postgres or Redis. We have existing ones, and
 just in those containers create new databases."* `shafaq-web` on 8130, `shafaq-api` on 8131,
-the database `shafaq_lcl`, Redis database 1. Details: [local.md](../local.md).
+the database `shafaq_lcl`, Redis database 1. Details: [local.md](../work/local.md).
 
 ## Why
 
@@ -38,6 +38,6 @@ the PostGIS extension (checked 2026-10-24), and Valkey speaks Redis.
 - `api-geo-shafaq/docker-compose.yml` describes the server only; the local files are
   `docker-compose.lcl.yml` in both repos.
 - `shafaq-geo-db-1` and `shafaq-geo-valkey-1` were removed on 2026-10-24, after their data was
-  copied into `shafaq_lcl` ([local.md §4](../local.md#4-when-something-is-off)).
+  copied into `shafaq_lcl` ([local.md §4](../work/local.md#4-when-something-is-off)).
 - The API links demo images relative to itself when `PUBLIC_URL` is unset, and the game
   resolves them against the API, so a phone on the laptop's Wi-Fi works too.

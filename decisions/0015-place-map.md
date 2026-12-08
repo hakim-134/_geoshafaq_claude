@@ -12,7 +12,7 @@ region main, then show tumans; tumans are clickable as well, if click it is choo
 user stops, use that place."* And: *"I want to use patterns Uzbek people are used to, like the
 map of Uzbekistan or the map of Tashkent."* The place picker was a page of signs and
 statistics, one level at a time. The owner's UFA project has an SVG map of Uzbekistan
-([P1028 §6](../P1028.md#6-stage-4-the-map-of-uzbekistan)).
+([P1028 §6](../plans/P1028.md#6-stage-4-the-map-of-uzbekistan)).
 
 ## Options
 

@@ -7,7 +7,7 @@ description: Use when designing game feel, player feedback systems, or when crea
 
 From dylantarre's `animation-principles` (MIT, see LICENSE,
 github.com/dylantarre/animation-principles), added to Shafaq Geo on 2026-10-27 unchanged
-except this note. Where it and [design.md](../../design.md) disagree, design.md wins.
+except this note. Where it and [design.md](../../product/design.md) disagree, design.md wins.
 
 **In Shafaq Geo** the moments that need feel are: the pin dropping on the map, the guess
 landing, the line drawing from guess to answer, the score counting up, the timer running

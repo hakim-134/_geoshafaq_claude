@@ -5,7 +5,7 @@ What the owner said on 2026-11-10 and 2026-11-11, in a chat with Claude, dictate
 tidied for reading: repeats and filler cut, small slips of grammar fixed, nothing added.
 **When P1111.md and these words disagree, ask the owner.**
 
-Read them for intent, as [owner.md](owner.md) says: dictation mishears a word here and there
+Read them for intent, as [owner.md](../product/owner.md) says: dictation mishears a word here and there
 ("truncated format" is the ranked format, "rhyme room" is a room with friends, "Tashkent
 religion" is Toshkent viloyati).
 
@@ -362,7 +362,7 @@ mavze is in this game:
 > users can learn and use it in life. It has to be something truly valuable, useful and helpful.
 > … It's not just about Qibray right now. It's about all of Tashkent.
 
-What it means ([decision 0031](decisions/0031-mavze-a-bridge.md)): a **mavze** in GeoShafaq is
+What it means ([decision 0031](../decisions/0031-mavze-a-bridge.md)): a **mavze** in GeoShafaq is
 any name people use for a place bigger than a mahalla and smaller than a tuman: a mavze or
 kvartal (Chilonzor-9), a massiv (Qoraqamish, TTZ), a daha (Xumoyun), an old part of the city
 (Beshyog‘och, Chorsu, Ko‘kcha), a shaharcha or a village (Salar, Do‘rmon). All of Tashkent and

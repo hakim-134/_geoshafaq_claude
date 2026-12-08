@@ -15,7 +15,7 @@ switch.
 1. **One switch:** `STRANGERS` (env, off by default, on in `docker-compose.lcl.yml`).
    `AppConfig.strangers` tells the game; off, nothing of this shows and `/v1/match` answers
    `403 strangers_off`. On the live server it stays off until the Yandex license
-   ([before-launch.md](../before-launch.md)).
+   ([before-launch.md](../product/before-launch.md)).
 2. **A polling queue, in the API's memory** (`internal/match`): the page calls `POST /v1/match`
    every 2 s; 6 s without a call drops the entry. Queues by kind + place + test providers. Fun:
    first come, first paired. Rated: the closest ratings, but anyone once the older has waited

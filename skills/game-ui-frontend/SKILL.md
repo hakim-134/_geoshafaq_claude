@@ -7,7 +7,7 @@ description: Design the in-game UI of Shafaq Geo — the HUD over the panorama, 
 
 From OpenAI's `game-studio` plugin (MIT,
 github.com/openai/plugins/tree/main/plugins/game-studio/skills/game-ui-frontend), adapted
-for Shafaq Geo on 2026-10-26. Where this file and [design.md](../../design.md) disagree,
+for Shafaq Geo on 2026-10-26. Where this file and [design.md](../../product/design.md) disagree,
 **design.md wins**: it holds the colours, fonts, signs and the owner's own taste.
 
 ## In Shafaq Geo
@@ -32,7 +32,7 @@ UI is DOM.
 
 ## Frontend Standards
 
-1. Establish visual direction before coding (for us: [design.md](../../design.md)).
+1. Establish visual direction before coding (for us: [design.md](../../product/design.md)).
    - Genre and fantasy
    - Material language
    - Typography
@@ -121,6 +121,6 @@ Related skills here: [game-ui-design](../game-ui-design/SKILL.md) (HUD clarity),
 
 ## Before calling it done
 
-Play it in the browser the way [owner.md](../../owner.md) and [local.md](../../local.md)
+Play it in the browser the way [owner.md](../../product/owner.md) and [local.md](../../work/local.md)
 say: phone size and laptop, light and dark, on the `demo` panoramas. Look at the
 screenshots and ask: does this still read as a street in Tashkent with a game on top?

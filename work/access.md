@@ -1,8 +1,8 @@
 # What Claude may do in Shafaq Geo
 
-The owner's decision of 2026-10-24 ([decision 0009](decisions/0009-full-access.md)): full
+The owner's decision of 2026-10-24 ([decision 0009](../decisions/0009-full-access.md)): full
 access, no permission questions. This page is the detail behind
-[CLAUDE.md → Full access](CLAUDE.md#full-access).
+[CLAUDE.md → Full access](../CLAUDE.md#full-access).
 
 ## 1. Code
 
@@ -16,10 +16,10 @@ access, no permission questions. This page is the detail behind
 ## 2. Git
 
 - Read-only git (`status`, `diff`, `log`, `show`, `fetch`) any time.
-- One long-lived branch, `main`, in every repo ([decision 0002](decisions/0002-deploy-branches.md)). No
+- One long-lived branch, `main`, in every repo ([decision 0002](../decisions/0002-deploy-branches.md)). No
   `alw…` working branches here. **Queued (schtodo) tasks run on their own branches**,
   `cldYYYYMMDD_<word>` in all three repos, each made from the one before; a finished task is
-  committed there and its branch pushed, never `main` ([decision 0037](decisions/0037-queued-tasks-on-branches.md)).
+  committed there and its branch pushed, never `main` ([decision 0037](../decisions/0037-queued-tasks-on-branches.md)).
   The owner's "push" about a waiting task merges its branch into `main` (fast-forward), pushes
   `main` and deletes the merged branches, locally and on GitHub. `cld20261028`, the redesign's branch, went into `main` on 2026-11-03 and is
   gone. One other branch stays: `cld20261103_maps`, the parked players' maps.
@@ -32,7 +32,7 @@ access, no permission questions. This page is the detail behind
      the work splits easily, otherwise one.
   3. `git push origin main`. Rejected because the branch moved? `git pull --rebase`, then push again. Resolve conflicts you understand; otherwise stop and name the files.
   4. The checked-out branch is a queued task's `cld…` branch? Commit there, merge it into `main`
-     (fast-forward), push `main`, delete the merged branches. Then in [schtodo.md](schtodo.md)
+     (fast-forward), push `main`, delete the merged branches. Then in [schtodo.md](../schtodo.md)
      move the approved tasks from Waiting (or Now, on `State: review`) into Log as done.
 - Never force-push, rewrite pushed history or delete tags.
 - A push deploys nothing: no server pulls `main` by itself ([deploy.md](deploy.md)).
@@ -49,11 +49,11 @@ auto mode refuses such a commit anyway.)
 | Key | Where | For |
 |---|---|---|
 | `PUBLIC_YANDEX_KEY` | `geo-shafaq/.env.local` | panoramas in the browser. It ships inside the game's JavaScript by design; Yandex protects it with its list of allowed sites, not by secrecy |
-| `GOOGLE_MAPS_KEY` | `geo-shafaq/.env.local` | `shafaq-tools google` (coverage look-ups). Google rounds are off ([decision 0008](decisions/0008-yandex-and-google.md)) |
+| `GOOGLE_MAPS_KEY` | `geo-shafaq/.env.local` | `shafaq-tools google` (coverage look-ups). Google rounds are off ([decision 0008](../decisions/0008-yandex-and-google.md)) |
 | `TELEGRAM_ALERT_TOKEN`, `TELEGRAM_ALERT_CHAT` | `~/131/github.com/hakim-134/.envrc` | the worker's warning at 80% of the Yandex limit |
-| `TELEGRAM_BOT_TOKEN` | not set yet: the owner's to-do ([roadmap.md](roadmap.md)); until then the alert bot's token (`tmp67bot`) | "sign in with Telegram" (the bot's link, the Mini App) |
-| `GOOGLE_CLIENT_ID` | not set yet: the owner's to-do ([roadmap.md](roadmap.md)) | Google's sign-in button; public by design, like the Yandex key |
-| `YANDEX_CABINET_KEY` | not set yet: the owner's to-do ([roadmap.md](roadmap.md)) | the worker reads Yandex's own count |
+| `TELEGRAM_BOT_TOKEN` | not set yet: the owner's to-do ([roadmap.md](../roadmap.md)); until then the alert bot's token (`tmp67bot`) | "sign in with Telegram" (the bot's link, the Mini App) |
+| `GOOGLE_CLIENT_ID` | not set yet: the owner's to-do ([roadmap.md](../roadmap.md)) | Google's sign-in button; public by design, like the Yandex key |
+| `YANDEX_CABINET_KEY` | not set yet: the owner's to-do ([roadmap.md](../roadmap.md)) | the worker reads Yandex's own count |
 | Shared Postgres password | `PGPASSWORD` in `~/131/github.com/hakim-134/.envrc` (a copy of the work projects' `POSTGRES_PASSWORD`) | the local database ([local.md §2](local.md#2-the-shared-postgres-and-redis)); `docker exec postgres psql -U postgres` needs none |
 | The VPS address and access | from the owner, when the server is set up | [deploy.md](deploy.md) |
 | The server's passwords (database, Grafana, GlitchTip, backups) and `GLITCHTIP_DSN` | the server's `/srv/shafaq/api-geo-shafaq/.env`, made from `deploy/env.example` | [deploy.md §A](deploy.md#a-v1-the-server-stack) |
@@ -73,7 +73,7 @@ add it here.
 - **Everything else on that Docker belongs to the owner's other projects**: every other
   database, the `postgres` and `redis` containers themselves, every other container. Never
   change, stop or remove them.
-- No database or cache containers of our own ([decision 0010](decisions/0010-local-docker.md)).
+- No database or cache containers of our own ([decision 0010](../decisions/0010-local-docker.md)).
 
 ## 5. Everything else
 
@@ -101,7 +101,7 @@ Ask in one line, then wait:
 Claude Code's auto mode checks every action. It reads this knowledge base's `CLAUDE.md`, and
 it learns which repos, keys and containers here are trusted from `autoMode.environment` in
 `~/.claude/settings.json`; project settings can't set that. The entries are in
-[decision 0009](decisions/0009-full-access.md#the-auto-mode-entries); `claude auto-mode config`
+[decision 0009](../decisions/0009-full-access.md#the-auto-mode-entries); `claude auto-mode config`
 shows whether they are in place. Only the owner's own message can add them: auto mode blocks
 Claude from widening its own permissions.
 

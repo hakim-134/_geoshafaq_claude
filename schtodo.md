@@ -19,7 +19,7 @@ State: ready
 
 ## Now
 
-(empty: P1111 is done; nothing queued)
+(empty)
 
 ## Waiting
 
@@ -29,10 +29,15 @@ Finished tasks the owner hasn't reviewed yet, oldest first. Each next task's bra
 
 ## Next
 
-(empty: P1111 ends with session 15)
+The owner sets when they run (`schtodo HH:MM`); Claude only fills this list (2026-12-08).
+
+1. Review 1208, task 1: small fixes (the avatar's lip, Poygalarim row, how close on a learned street, hover draws the border): [reviews/review-1208.md § Task 1](reviews/review-1208.md#task-1-small-fixes)
+2. Review 1208, task 2: modes and addresses (Yakka | Duel on O‘yin, the room's mode control, `/duel/<code>`, addresses that say what and where): [reviews/review-1208.md § Task 2](reviews/review-1208.md#task-2-modes-and-addresses)
+3. Review 1208, task 3: feel (the duel's end table, the 5K moment): [reviews/review-1208.md § Task 3](reviews/review-1208.md#task-3-feel)
 
 ## Log
 
+- 2026-12-08: the knowledge base put in folders (product/, work/, plans/, reviews/); three tasks from review 1208 queued in Next, not scheduled.
 - 2026-12-08: the owner reviewed sessions 12–15 (feedback: review-1208.md); their "push" merged `cld20261208_finish` (photo, duel, strangers with it) into `main`; the four `cld2026120…` branches deleted.
 - 2026-12-08 04:39: session 15 (finished) done, committed on `cld20261208_finish` and pushed (all three repos); report in Waiting; P1111 complete; State: ready.
 - 2026-12-08 03:35: session 15 (finished) started in the owner's live session (8ee856c7), branch `cld20261208_finish`.

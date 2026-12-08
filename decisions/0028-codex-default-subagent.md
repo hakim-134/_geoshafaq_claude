@@ -55,6 +55,6 @@ usual risk.
 
 - The shared part of the two `AGENTS.md` files has to be kept the same, and true. When a rule
   in this knowledge base changes and Codex could break it, both files change with it
-  ([codex.md](../codex.md#the-context-codex-gets-agentsmd)).
+  ([codex.md](../work/codex.md#the-context-codex-gets-agentsmd)).
 - The config change is global for the owner's Codex on this laptop, not only for this project.
 - The week's check from 0026 (2026-11-30) now also says what Codex on Astra did well and badly.

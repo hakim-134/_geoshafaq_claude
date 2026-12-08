@@ -9,7 +9,7 @@ From dylantarre's `animation-principles` (MIT, see LICENSE,
 github.com/dylantarre/animation-principles), added to Shafaq Geo on 2026-10-27 unchanged
 except this note.
 
-**In Shafaq Geo:** [design.md](../../design.md) wins on colours, shapes and tone. Use the
+**In Shafaq Geo:** [design.md](../../product/design.md) wins on colours, shapes and tone. Use the
 bounce and pop for reward moments (score, result, sharing), not on the HUD while looking
 around, and respect reduced motion.
 

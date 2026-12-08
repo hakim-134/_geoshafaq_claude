@@ -171,7 +171,12 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   colour; on the country a region holding a picked district wears it as an outline. It is the same
   plain map as O‘rganish's: no hatching, stars or rings. The
   settings as one quiet line of facts that opens a sheet; the big green "O‘YNASH", its second
-  line naming what it plays (the place on screen if it isn't picked, else the list). Friends and
+  line naming what it plays (the place on screen if it isn't picked, else the list). Above them,
+  when strangers are on, the mode is chosen, not switched on: **Yakka | Duel** (`.segmented.on-ground`:
+  a glass track, the chosen half a milk tile; remembered; review 1208, [decision 0042](../decisions/0042-modes-and-addresses.md)). Duel: the
+  map read-only, the rating in place of the settings line, the key's second line "Butun
+  O‘zbekiston" (the country's face in the place row), "Halol o‘yin" quiet under the key; a guest's key
+  opens the sign-in. Switching never moves the control or the key: every row keeps its height. Friends and
   "Kodim bor" live on the Do‘stlar tab.
 - **A round:** little over the street: small dark capsules with a lip (round, score, the clock
   only when there is one), no blur. A round opens with a slanted plaque, gone in a second and a
@@ -237,7 +242,9 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   dashed seat with the person-plus icon invites; a long name wraps at a space, never inside a
   word); the map as the main thing, the same picker as O‘yin, where the host
   picks the places and the friends see them appear in their colours (no Tanlash, no ×); the
-  picked places as faces with their short names, under the map as on O‘yin; "DO‘STLARNI CHAQIRISH" (the share sheet only on this tap), the number
+  picked places as faces with their short names, under the map as on O‘yin; for the host the
+  room's mode, **Birga | Duel** (`.segmented.on-ground`, one quiet line under it: "Hamma birga, eng ko‘p
+  ball yutadi" or "Yakkama-yakka, joni tugaguncha"); "DO‘STLARNI CHAQIRISH" (the share sheet only on this tap), the number
   plate with its QR key, quiet once a friend is in; one line of rules (the host taps it);
   "Kodim bor" and "Xonadan chiqish" as one quiet row (a friend who joined sees only
   "Xonadan chiqish"); "BOSHLASH" in a bar above the tab bar, a
@@ -320,8 +327,8 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   sits under the bars and stays at the top while the rounds scroll under it, so a tap on a
   round zooms it in place; a laptop keeps it as the right-hand column.
 - **Strangers and the rating** (P1111 5.2–5.4, [decision 0040](../decisions/0040-strangers-and-the-rating.md)):
-  O‘yin keeps one green key; "Notanish bilan duel" is a chip under it. Its sheet has two cards
-  with a place's face each (Butun O‘zbekiston for rating, the picked place for fun). The search is
+  O‘yin's "Duel" mode and its one green key (above); there is no duel with a stranger just for
+  fun ("Yakka" is the fun; a duel for fun is with a friend, in a room). The search is
   one calm screen: the place's face faint behind, a gold pulse, "Raqib qidirilmoqda…", the line of
   what is sought, the clock, real others only; alone after 15 s it says so in four words and
   gives three choices. The found beat (1.6 s) shows the rival's face, name and rating. At a rated

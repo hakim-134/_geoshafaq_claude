@@ -120,6 +120,12 @@ again) before the report.
   with `bwrap: loopback: Failed RTM_NEWADDR`, the sandbox itself didn't start and nothing was
   done: see the AppArmor profile below.
 - It doesn't play the game. Anything judged by playing or looking is Claude's.
+- **Two runs at once can fail on the login** (2026-12-08): the second of two tasks started in
+  parallel answered "Your access token could not be refreshed because you have since logged out
+  or signed in to another account" while the first ran fine, and again on a retry while the
+  first was still running. Run Codex tasks one after another (or give the second slice to a
+  Claude agent); it is not a real logout. `review` sometimes answers "Reviewer failed to output a
+  response": retry once, then Claude reads that diff itself.
 - **Logged out:** every task fails at once with `401 Unauthorized` (or `workspace routing
   discovery unauthorized`) and `codex login status` says "Not logged in" (2026-12-07). Logging in
   opens the browser, so it is the owner's: `codex login`. Until then Claude agents build (Opus for

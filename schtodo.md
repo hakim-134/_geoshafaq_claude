@@ -25,17 +25,23 @@ State: ready
 
 Finished tasks the owner hasn't reviewed yet, oldest first. Each next task's branch is made from the last one here.
 
-(empty: review 1208 task 1 merged into `main` on 2026-12-08)
+1. **Review 1208, task 2: modes and addresses**, branch `cld20261208_modes` (all three repos, from `main`), the owner's live session 4a4bad8e.
+   - **O‘yin:** above the green key, **Yakka | Duel** (remembered). Yakka plays the place on the map, as before. Duel: the map shows all of Uzbekistan and can't be tapped, your rating stands where the rules were, O‘YNASH starts the rated search, "Halol o‘yin" under it; a guest's key opens the sign-in. Switching moves nothing on the screen. "Notanish bilan duel" and "Shunchaki" are gone, front and server (one rated queue; an old "Shunchaki" link opens O‘yin). The search's "Yolg‘iz o‘ynash" is now "Yakka o‘ynash".
+   - **Room:** the host chooses **Birga | Duel** with one line under it, instead of a Duel on/off toggle. The chosen half is a milk tile on a glass track (easy to see in light and dark).
+   - **Addresses:** `/game/<id>`, `/room/<code>` (friends), `/duel/<code>` (a stranger), `?mode=game|duel|race&place=<map>` or `&quiz=…&kind=…`, `#lobby` / `#round-3` / `#result`, kept up to date as you play; an old `/room/<code>` of a stranger duel moves to `/duel/<code>` ([decision 0042](decisions/0042-modes-and-addresses.md)).
+   - Try: http://10.42.0.1:8130 on the phone: switch Yakka ↔ Duel; in Do‘stlar switch Birga ↔ Duel; play a round and copy the address.
+   - Assumed: `place=` is the map's slug (a mix is `mix-…`); a race's `#round-N` is your own question. Taste review: "Not yet" for one must (the switch jumped), fixed and measured; not taken: keeping the invite row in a duel lobby (your session-13 choice: the empty seat is the invite) and rewriting "Halol o‘yin" (decision 0040). Codex built most of it; a second Codex run at the same time fails on its login refresh, so the server part was a Claude agent's.
 
 ## Next
 
 The owner sets when they run (`schtodo HH:MM`); Claude only fills this list (2026-12-08).
 
-1. Review 2026-12-08, task 2: modes and addresses (Yakka | Duel on O‘yin, the room's mode control, `/duel/<code>`, addresses that say what and where): [reviews/20261208-p1111-sess12_15.md § Task 2](reviews/20261208-p1111-sess12_15.md#task-2-modes-and-addresses)
-2. Review 2026-12-08, task 3: feel (the duel's end table, the 5K moment): [reviews/20261208-p1111-sess12_15.md § Task 3](reviews/20261208-p1111-sess12_15.md#task-3-feel)
+1. Review 2026-12-08, task 3: feel (the duel's end table, the 5K moment): [reviews/20261208-p1111-sess12_15.md § Task 3](reviews/20261208-p1111-sess12_15.md#task-3-feel)
 
 ## Log
 
+- 2026-12-08 18:00: review 1208 task 2 (modes and addresses) finished in the owner's live session, committed on `cld20261208_modes` and pushed (all three repos); report in Waiting; task 3 next, from this branch.
+- 2026-12-08 17:08: review 1208 task 2 (modes and addresses) started in the owner's live session 4a4bad8e, branch `cld20261208_modes`.
 - 2026-12-08 17:05: the owner's "push": `cld20261208_fixes` (review 1208 task 1, small fixes, and its feedback) merged into `main` and deleted; tasks 2 and 3 to run in the owner's live session (4a4bad8e), on their own branches.
 - 2026-12-08 16:56: the owner's feedback on task 1 (the distance column: one width, ticks in one column; the owner's address is 10.42.0.1) done in run 4a4bad8e, committed on `cld20261208_fixes` and pushed; State stays ready.
 - 2026-12-08 15:58: review 1208 task 1 (small fixes) finished, committed on `cld20261208_fixes` and pushed (all three repos); report in Waiting; State: ready.

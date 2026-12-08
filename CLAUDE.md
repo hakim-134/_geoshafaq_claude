@@ -195,7 +195,7 @@ change would make a later rename harder.
 | What's next | [roadmap.md](roadmap.md) |
 | **The order now (2026-11-11): the finished game, in 15 sessions** | [P1111.md](plans/P1111.md); one prompt per session: [P1111-prompts.md](plans/P1111-prompts.md) |
 | Tasks queued to run while the owner is away (`schtodo`): the queue, what's in progress | [schtodo.md](schtodo.md) |
-| The owner's review rounds: what they said after playing, and the tasks made from it | [reviews/](reviews/) |
+| The owner's review rounds: what they said after playing, and the tasks made from it (`YYYYMMDD-<topic>.md`, e.g. `20261208-p1111-sess12_15.md`) | [reviews/](reviews/) |
 | What the owner wants, in their own words (2026-11-10/11) | [P1111-owner-words.md](plans/P1111-owner-words.md) |
 | What was checked before building: the three model games, the data for mahallas, buses and the world | [research/](research/) |
 | The order before it (2026-10-28); its open stages wait for P1111 | [P1028.md](plans/P1028.md) |

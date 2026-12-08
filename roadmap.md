@@ -11,8 +11,7 @@ _Last checked: 2026-12-08 (review 1208 task 1, small fixes: faces flat, Poygalar
 - **Review 2026-12-08** (2026-12-08): the owner played sessions 12–15 and said "push" (all in `main`);
   their feedback is three tasks, queued in [schtodo.md](schtodo.md) Next, run when the owner
   schedules them: small fixes, modes and addresses, feel ([reviews/20261208-p1111-sess12_15.md](reviews/20261208-p1111-sess12_15.md)).
-  **Task 1 (small fixes) is built** on `cld20261208_fixes` (schtodo run, 2026-12-08), waiting
-  for the owner's review: no lip under any face, a press shrinks it ([decision 0041](decisions/0041-a-face-is-flat.md));
+  **Task 1 (small fixes) is done** and in `main` (2026-12-08): no lip under any face, a press shrinks it ([decision 0041](decisions/0041-a-face-is-flat.md));
   Profil's "Poygalarim" row to `/races`; a learned street says how close; a mouse over a place
   on any map draws its border.
 - **P1111 is the order** (2026-11-11, [decision 0022](decisions/0022-four-tabs.md)): the game

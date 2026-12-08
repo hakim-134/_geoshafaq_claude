@@ -25,13 +25,7 @@ State: ready
 
 Finished tasks the owner hasn't reviewed yet, oldest first. Each next task's branch is made from the last one here.
 
-1. **Review 1208, task 1: small fixes**, branch `cld20261208_fixes` (all three repos, from `main`), run 4a4bad8e.
-   - **Faces are flat:** no gold "moon" under your face on Profil, and no lip under any face anywhere (lobby, podium, duel, tab bar…); a press shrinks it. A photo with a frame is a clean circle in its ring ([decision 0041](decisions/0041-a-face-is-flat.md)).
-   - **Profil:** the race list is gone; a row "Poygalarim · 2 ta poyga" under O‘yinlarim opens `/races` (no row before the first race). A learned street says how close it was ("120 m uzoqda", or "Aniq topildi" under 10 m), in Ko‘chalarim and a district's sheet.
-   - **Maps:** on a laptop the place under the mouse has its border drawn (line only; by night on a milk line), on Profil, Do‘stlar and O‘rganish; a phone is as before.
-   - **The owner's feedback (2026-12-08, in run 4a4bad8e), done the same day:** the distance big with a small "m"/"km", in a box of one width on every row, so the gold ticks and red arrows stand in one column and don't jiggle as you scroll (checked: every row's tick at the same x, "4 512 km" included); the red ↔ a little bolder.
-   - Try: http://10.42.0.1:8130/me on the phone and the MacBook, hover Tashkent's districts, tap one with learned streets; Ko‘chalarim for the distance column.
-   - Assumed: Codex answered 402 (workspace deactivated), so Claude built it (it answers again, checked 16:50); the Poygalarim tile is blue (`--picked`); the playtest checks all four (race, solo hover on a laptop, challenge's learned street). Taste review: "Ship it", its three shoulds fixed.
+(empty: review 1208 task 1 merged into `main` on 2026-12-08)
 
 ## Next
 
@@ -42,6 +36,7 @@ The owner sets when they run (`schtodo HH:MM`); Claude only fills this list (202
 
 ## Log
 
+- 2026-12-08 17:05: the owner's "push": `cld20261208_fixes` (review 1208 task 1, small fixes, and its feedback) merged into `main` and deleted; tasks 2 and 3 to run in the owner's live session (4a4bad8e), on their own branches.
 - 2026-12-08 16:56: the owner's feedback on task 1 (the distance column: one width, ticks in one column; the owner's address is 10.42.0.1) done in run 4a4bad8e, committed on `cld20261208_fixes` and pushed; State stays ready.
 - 2026-12-08 15:58: review 1208 task 1 (small fixes) finished, committed on `cld20261208_fixes` and pushed (all three repos); report in Waiting; State: ready.
 - 2026-12-08 15:25: run 4a4bad8e (Opus) started review 1208 task 1 (small fixes), branch `cld20261208_fixes`.

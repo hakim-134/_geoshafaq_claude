@@ -195,15 +195,20 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   counts up big in the leaning numbers, and the place's plaque swings in: deep teal with a gold
   seam, the district in gold capitals over the street, its face at the left. A round of
   4 900 or more gets confetti.
-- **The 5 000 moment** (P1111 2.4): exactly 5 000 (after any hint's cost) gets its own burst
-  the moment the count lands, **on the map's 🏁 badge and inside the map, never over the card**,
-  gone in about 2.5 s, every tap passing through it: a white flash, a gold glow, then stacked
-  with nothing overlapping the round's place lit up as its face, a huge gold "5 000" in the
-  leaning lettering, and the place's name (or "Siz!" in a room); gold 🏁 coins (the badge's gold
-  twin: the only green 🏁 is the real one) and sparkles fly out; a bright rising chime and a
-  buzz on phones. **Someone else's 5 000 is theirs, not yours:** the others in the room see the
-  scorer's face as a gold coin with their name and a small 5 000, the chime only, their own
-  score still the biggest number. It replaces the confetti for that round, plays once (a reload
+- **The 5 000 moment** (P1111 2.4; made big in review 1208): exactly 5 000 (after any hint's
+  cost) is an event, **on the map's 🏁 badge and inside the map, never over the card**, gone in
+  about 3 s, every tap passing through it, with its own short sound and a buzz on phones. Three
+  versions wait for the owner's pick on a hidden page, **`/lab/5k`** (tiles "Shafaq", "Zarba",
+  "Medal", "O‘zim | Do‘stim", "Yana bir bor"); the game plays **Medal** until then
+  (`FIVE_K_WAY` in `five-k.svelte.ts`): the gold eight-point star medal with the place's face
+  drops in spinning, lands with a thump, a flash and a ring of eight small gold stars flying out
+  (your own 5K only), a deep-teal band stamps "5 000" across it, two rings pulse out, a shine
+  crosses it. Shafaq: a gold dawn rises from the map's foot, rays fan out
+  behind the place's face, "5 000" rises into the light. Zarba: a white flash, "5 000" crashes
+  in, one shake, gold stars burst. After the pick the other two and the lab page go. **Someone
+  else's 5 000 is theirs, not yours:** the others in the room see the same family smaller and
+  calmer, with the scorer's face, name and a small 5 000, their own score still the biggest
+  number. It replaces the confetti for that round, plays once (a reload
   doesn't replay it), and only fades for reduced motion. That round's score stays gold with a
   small 🏁 in the game's list; the shared squares give it 🏁 (`FiveK.svelte`).
 - **The end of a game is the streets collected**, on the ground under the map: the map's face
@@ -322,7 +327,11 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   The "15" pill once the first guess is in. The result's band is the only place with numbers:
   scores count up, crash, the hit flies into the loser's bar, and the one hit gets a red pulse
   at the edges, as strong as the last seconds' glow (two beats, held, gone in 1.5 s). The end is
-  kind: "G‘ALABA!" or "Bu safar {name}", never a red "you lost". On a phone the rounds' map
+  kind: "G‘ALABA!" or "Bu safar {name}", never a red "you lost". The rounds read like
+  GeoGuessr's summary (review 1208): a header row names the two players (faces, no hover), and
+  each round gives each player their own cell, the score (the round's winner in gold) and, under
+  the score of the one who took it, the hit in red with the winner's multiplier ("−4 217 · ×1.5"); both names in one colour, gold only on a round's winner.
+  On a phone the rounds' map
   (300 px, every flag and both pins, framed on Uzbekistan, far guesses drawn but not framed)
   sits under the bars and stays at the top while the rounds scroll under it, so a tap on a
   round zooms it in place; a laptop keeps it as the right-hand column.

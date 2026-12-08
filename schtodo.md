@@ -31,15 +31,22 @@ Finished tasks the owner hasn't reviewed yet, oldest first. Each next task's bra
    - **Addresses:** `/game/<id>`, `/room/<code>` (friends), `/duel/<code>` (a stranger), `?mode=game|duel|race&place=<map>` or `&quiz=…&kind=…`, `#lobby` / `#round-3` / `#result`, kept up to date as you play; an old `/room/<code>` of a stranger duel moves to `/duel/<code>` ([decision 0042](decisions/0042-modes-and-addresses.md)).
    - Try: http://10.42.0.1:8130 on the phone: switch Yakka ↔ Duel; in Do‘stlar switch Birga ↔ Duel; play a round and copy the address.
    - Assumed: `place=` is the map's slug (a mix is `mix-…`); a race's `#round-N` is your own question. Taste review: "Not yet" for one must (the switch jumped), fixed and measured; not taken: keeping the invite row in a duel lobby (your session-13 choice: the empty seat is the invite) and rewriting "Halol o‘yin" (decision 0040). Codex built most of it; a second Codex run at the same time fails on its login refresh, so the server part was a Claude agent's.
+2. **Review 1208, task 3: feel**, branch `cld20261208_feel` (all three repos, made from `cld20261208_modes`), the owner's live session 4a4bad8e.
+   - **The duel's end table** reads like GeoGuessr's: a header with the two players, then each round gives each player their own cell, the score (the round's winner in gold) and, under the one who took it, the hit in red with the winner's multiplier ("−4 217 · ×1.5"). On a laptop the last round is no longer hidden by the fade.
+   - **The 5K moment:** three versions to pick on **http://10.42.0.1:8130/lab/5k**: Shafaq (a gold dawn), Zarba (a flash, a crash, stars), Medal (a star medal drops, spins, lands with a flash and a ring of stars, "5 000" stamped on it). Tap a tile, then "Yana bir bor"; "O‘zim | Do‘stim" shows a friend's. The game plays **Medal** until you pick (both the builder and the taste review chose it: earned, not luck; the place's face on it). Say which one, and the other two and the page go.
+   - Try: the lab page with sound on your phone; a duel to its end.
+   - Assumed: the moment lasts ~3 s (was ~2.5). Taste review: one must ("−2 118· ×1.5" lost its space) fixed; its shoulds done. Codex built most of it; its 5-hour window was at 84 % (resets 21:54).
 
 ## Next
 
 The owner sets when they run (`schtodo HH:MM`); Claude only fills this list (2026-12-08).
 
-1. Review 2026-12-08, task 3: feel (the duel's end table, the 5K moment): [reviews/20261208-p1111-sess12_15.md § Task 3](reviews/20261208-p1111-sess12_15.md#task-3-feel)
+(empty: the three tasks of review 2026-12-08 are in Waiting or in Now)
 
 ## Log
 
+- 2026-12-08 18:58: review 1208 task 3 (feel) finished in the owner's live session, committed on `cld20261208_feel` and pushed (all three repos); report in Waiting; the queue is empty; State: ready.
+- 2026-12-08 18:02: review 1208 task 3 (feel) started in the owner's live session, branch `cld20261208_feel` from `cld20261208_modes`.
 - 2026-12-08 18:00: review 1208 task 2 (modes and addresses) finished in the owner's live session, committed on `cld20261208_modes` and pushed (all three repos); report in Waiting; task 3 next, from this branch.
 - 2026-12-08 17:08: review 1208 task 2 (modes and addresses) started in the owner's live session 4a4bad8e, branch `cld20261208_modes`.
 - 2026-12-08 17:05: the owner's "push": `cld20261208_fixes` (review 1208 task 1, small fixes, and its feedback) merged into `main` and deleted; tasks 2 and 3 to run in the owner's live session (4a4bad8e), on their own branches.

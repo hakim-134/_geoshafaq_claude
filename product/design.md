@@ -21,7 +21,8 @@ in `geo-shafaq/src/app.css`, whose header lists every class.
   `.lbl` inside a key; the font has no italic, so the lean is a skew); Onest for text. Digits
   are one width, so a counting score doesn't jump. A title on the ground floats on a stacked
   shadow (`.float`); a small gold tag over it (`.kick-tag`) names a kind or a parent.
-- **Keys are raised, with a lip, and go down when pressed.** Their words are capitals. One
+- **Keys are raised, with a lip, and go down when pressed; faces are flat** (no lip under a face,
+  a press shrinks it: [decision 0041](../decisions/0041-a-face-is-flat.md)). Their words are capitals. One
   green key per screen (`.btn-primary`); everything else is quiet: a glass chip on the ground
   (`.btn-chip`), an outline on milk (`.btn-ghost`), a red outline for leaving (`.btn-danger`).
   Telegram's button keeps Telegram's blue.
@@ -75,7 +76,10 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   districts and towns, a name only where it fits inside its shape; a tap shows a name), the square
   at the top left goes back up. It is the game's one map (the O‘yin and Do‘stlar tabs use it
   too): places drawn as they are, no rings; Tashkent city is a tile inside Toshkent viloyati (a
-  tap on it on the country goes into the region), and its square goes back to the region. Under it one card, the quiz of what is on screen: on the country a
+  tap on it on the country goes into the region), and its square goes back to the region. On a
+  laptop (a mouse or a pen, never a finger) the place under the pointer has its border drawn, the
+  line only, deep teal (by night on a milk line, so it stays closed on the dark ground), on every
+  map that takes taps (review 1208). Under it one card, the quiz of what is on screen: on the country a
   switch "Viloyatlar" | "Barcha tumanlar" (gold on the map follows it), in a part "Buxoro viloyati
   tumanlari"; "{n} / {m} bilasiz"; one line "2-bosqich · 10 ta" with ‹ ›; "Xaritada top" |
   "Nomini top"; the green "O‘rganish" and a quieter "Sinov"; a small quiet "Do‘stlar bilan" with
@@ -208,9 +212,11 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   face, its name, rounds and hints, the score.
 - **The profile is about the streets, and short:** the face as a big gold coin with a pen, the
   name floating, the Barg chip; **"Sizning Toshkentingiz"**, Tashkent's districts as milk tiles
-  in gold as strong as what is learned (a district's sheet lists its streets and plays there);
-  three numbers on a milk strip; a milk menu with raised colour tiles. On a laptop the map large
-  at the right.
+  in gold as strong as what is learned (a district's sheet lists its streets and plays there; a
+  learned street shows its gold tick and how close it was, "120 m uzoqda" ("Aniq topildi" under
+  10 m), a missed one its red ↔ and distance); three numbers on a milk strip; a milk menu with raised colour tiles (Reyting,
+  O‘yinlarim, Poygalarim once there is a race, Rekordlarim, …). On a laptop the map large at the
+  right.
 - **The shop** is calm milk tiles with the thing itself, its name and its price in Barg: no
   sales, no timers, no "new", nothing random, "Faqat chiroy uchun: ballni o‘zgartirmaydi". A
   tap shows it big with one key; too little Barg says how much is missing, never a dead key.
@@ -264,9 +270,9 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   `/race/{id}`: the same race for anyone with the link (its face and name, the standings with ✓,
   ⏱ and the gains, each racer in the colour the room gave them, then "Savollar" with the first
   missed question open; for someone who wasn't in it, one green "O‘YNASH" to the quiz's card at
-  that size). Profil: "Poygalar", the last five races as rows (the other racers' faces,
-  overlapping, "bugun 14:32", "✓ 8/10", "2-o‘rin"), "Hammasi" to `/races`; no section until there
-  is a race.
+  that size). Profil: a menu row "Poygalarim · 3 ta poyga" to `/races` (review 1208), the races
+  as rows there (the other racers' faces, overlapping, "bugun 14:32", "✓ 8/10", "2-o‘rin"); no row
+  until there is a race.
 - **A room goes on by itself** (P1028 2.2 c): after a reveal a green ring counts ten seconds on
   every phone; the host has ⏸ and a green "HOZIR"; held, the host gets the big key back. A
   room's round has ☰ "Menyu" with "Xonadan chiqish", never a pause: a room's clock never stops.

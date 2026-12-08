@@ -25,18 +25,24 @@ State: ready
 
 Finished tasks the owner hasn't reviewed yet, oldest first. Each next task's branch is made from the last one here.
 
-(empty: sessions 12–15 reviewed and merged into `main` on 2026-12-08)
+1. **Review 1208, task 1: small fixes**, branch `cld20261208_fixes` (all three repos, from `main`), run 4a4bad8e.
+   - **Faces are flat:** no gold "moon" under your face on Profil, and no lip under any face anywhere (lobby, podium, duel, tab bar…); a press shrinks it. A photo with a frame is a clean circle in its ring ([decision 0041](decisions/0041-a-face-is-flat.md)).
+   - **Profil:** the race list is gone; a row "Poygalarim · 2 ta poyga" under O‘yinlarim opens `/races` (no row before the first race). A learned street says how close it was ("120 m uzoqda", or "Aniq topildi" under 10 m), in Ko‘chalarim and a district's sheet.
+   - **Maps:** on a laptop the place under the mouse has its border drawn (line only; by night on a milk line), on Profil, Do‘stlar and O‘rganish; a phone is as before.
+   - Try: http://localhost:8130/me on the phone and the laptop, hover Tashkent's districts, tap one with learned streets.
+   - Assumed: Codex answered 402 (workspace deactivated), so Claude built it; the Poygalarim tile is blue (`--picked`); the playtest checks all four (race, solo hover on a laptop, challenge's learned street). Taste review: "Ship it", its three shoulds fixed.
 
 ## Next
 
 The owner sets when they run (`schtodo HH:MM`); Claude only fills this list (2026-12-08).
 
-1. Review 2026-12-08, task 1: small fixes (the avatar's lip, Poygalarim row, how close on a learned street, hover draws the border): [reviews/20261208-p1111-sess12_15.md § Task 1](reviews/20261208-p1111-sess12_15.md#task-1-small-fixes)
-2. Review 2026-12-08, task 2: modes and addresses (Yakka | Duel on O‘yin, the room's mode control, `/duel/<code>`, addresses that say what and where): [reviews/20261208-p1111-sess12_15.md § Task 2](reviews/20261208-p1111-sess12_15.md#task-2-modes-and-addresses)
-3. Review 2026-12-08, task 3: feel (the duel's end table, the 5K moment): [reviews/20261208-p1111-sess12_15.md § Task 3](reviews/20261208-p1111-sess12_15.md#task-3-feel)
+1. Review 2026-12-08, task 2: modes and addresses (Yakka | Duel on O‘yin, the room's mode control, `/duel/<code>`, addresses that say what and where): [reviews/20261208-p1111-sess12_15.md § Task 2](reviews/20261208-p1111-sess12_15.md#task-2-modes-and-addresses)
+2. Review 2026-12-08, task 3: feel (the duel's end table, the 5K moment): [reviews/20261208-p1111-sess12_15.md § Task 3](reviews/20261208-p1111-sess12_15.md#task-3-feel)
 
 ## Log
 
+- 2026-12-08 15:58: review 1208 task 1 (small fixes) finished, committed on `cld20261208_fixes` and pushed (all three repos); report in Waiting; State: ready.
+- 2026-12-08 15:25: run 4a4bad8e (Opus) started review 1208 task 1 (small fixes), branch `cld20261208_fixes`.
 - 2026-12-08: the knowledge base put in folders (product/, work/, plans/, reviews/); three tasks from review 2026-12-08 queued in Next, not scheduled.
 - 2026-12-08: the owner reviewed sessions 12–15 (feedback: reviews/20261208-p1111-sess12_15.md); their "push" merged `cld20261208_finish` (photo, duel, strangers with it) into `main`; the four `cld2026120…` branches deleted.
 - 2026-12-08 04:39: session 15 (finished) done, committed on `cld20261208_finish` and pushed (all three repos); report in Waiting; P1111 complete; State: ready.

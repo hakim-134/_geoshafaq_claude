@@ -48,6 +48,23 @@ line's colour, Chinor–Qipchoq was an open question, and the card's ‹ › alr
 10. **The quiz order** (the ladder's first 5, 10, 20): the stations most people know first, the
    first three lines taking turns at the start, the Circle line last.
 
+Session 2 (P1209 1.3, 2026-12-09):
+
+11. **Steps 3, 4 and 5 are quizzes of their own**, like steps 1, 2 and 6: `metro-meetings` (10:
+    each meeting as "two lines, where do they meet?" and "X joins which station?"),
+    `metro-neighbours` (50, a station each), `metro-order` (16: stretches of five per line, then
+    each whole line).
+12. **One judge on the server for every metro step** (`learn.Right`): a question's target says
+    how it is judged: `a|b` either, `+` the same set, `>` in order from either end. A question of
+    several taps is right only when every tap is. The server forces each step's kind and clock
+    (10, 15, 15, 20, 60, 10 s for steps 1–6), so every step can be raced from a link.
+13. **Tartib gives the first dot**, named, and asks for the rest in order from it ("Olmazordan
+    keyingilarini tartib bilan bosing"): with five empty dots and five names nothing said where to
+    start. While learning, a wrong name only shakes and the line still fills (the question counts
+    as missed and comes again); in a test or a race a wrong name ends the question.
+14. **Kesishmalar's "X joins which station?" doesn't light X** while asking: its pair is the dot
+    beside it, so a lit X gave the answer away.
+
 ## Consequences
 
 - A station that opens is a new entry in `names.py` and `order`, a re-run of the scripts in

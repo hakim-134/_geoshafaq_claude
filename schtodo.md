@@ -29,7 +29,7 @@ State: ready
 
 ## Now
 
-(empty)
+Nothing in progress. Next: P1209 session 3 (the wide map), set to run Mon 2026-12-14 00:10, after the week's reset.
 
 ## Waiting
 
@@ -41,16 +41,23 @@ Finished tasks the owner hasn't reviewed yet, oldest first. Each next task's bra
    - **The data:** OSM's four lines, 50 stations, every one within ~30 m of Yandex's, the same ends and order. Names: **Sergeli** (the 2023 naming decision, Yandex, the newest scheme; not Sirg‘ali), **Mingo‘rik** in one word, each word capitalised as on the signs (Mustaqillik Maydoni), Russian as on Yandex's map (Пушкинская, Дружба народов). **The Circle line is purple** (Yandex and OSM; the one other scheme found has amber, which is our gold for "known"; no scheme of the metro's own was found). **Chinor–Qipchoq is a meeting**, the fifth (a passage since 2024, direct since Chinor's rebuild; the change is paid). The street round's "nearest metro" now uses the same 50 stations (it missed Sergeli and spelled names differently).
    - Try: http://10.42.0.1:8130 on the phone: O‘rganish → Toshkent viloyati → Toshkent → Metro; tap Paxtakor; play each step's first level, miss one on purpose; then in dark.
    - Assumed: no "Do‘stlar bilan" on the metro until session 2 (races); step 1 names the station. Taste review: "Not yet", 4 musts (district names, a wrong tap looked right, keys painted green/red, steps 2 and 6 hidden behind the level arrows), all fixed and checked on the shots; not taken: lower-case names (the signs settled capitals). Left: labels crowd in the very centre at some reveals; in one reveal the top pill hides the line's end station. Codex built it and ran out of credits at the end ([decision 0044](decisions/0044-the-metro.md)).
+2. **P1209 session 2: the metro's steps 3, 4, 5 and races**, branch `cld20261209_races` (all three repos, from `cld20261209_metro`), begun in the owner's live session, finished by schtodo run e78c63f9 after the live one was cut off.
+   - **Three more steps** on the Metro card's arrows: **Kesishmalar** ("Chilonzor va O‘zbekiston qayerda tutashadi?", tap, Tasdiqlash; or "Paxtakor bilan qaysi bekat tutashgan?", Paxtakor not lit, since its pair is the dot beside it). **Qo‘shnilar**: one station lit, tap its neighbours, each fills green. **Tartib**: the line's dots empty but the first, named ("Olmazordan keyingilarini tartib bilan bosing"); tap the other names in order, each fills the next dot; while learning a wrong name only shakes and the line still fills (the question counts as missed); in a test or race a wrong name ends it.
+   - **Races on every metro step**: "Do‘stlar bilan" on the card; the server judges every tap (a multi-tap question is right only when every tap is) and times each step (10, 15, 15, 20, 60, 10 s).
+   - Try: http://10.42.0.1:8130 on the phone: O‘rganish → Toshkent viloyati → Toshkent → Metro; the arrows to Tartib, learn a stretch, tap one name out of order; then Qo‘shnilar → Do‘stlar bilan, send the link to a second browser and race; then in dark.
+   - Assumed: the taste review was cut off half-way (draft `tmp/P1209/metro/steve-jobs-s2.md`); its two biggest points fixed (Tartib had no start and one wrong name ended it; Kesishmalar lit the answer's neighbour), no re-check. Left: a level may ask the same meeting both ways in a row; a race's answer shows no station names; Qo‘shnilar's "0/2" is small; at some reveals a name sits beside the wrong dot; a far station can sit under the top bar (it made one playtest run fail; two reruns passed). Played: `metro` and `metro-race` journeys, phone and laptop, light and dark. Codex still out of credits; Claude built it.
 
 ## Next
 
 The owner sets when they run (`schtodo HH:MM`); Claude only fills this list (2026-12-08).
 
-1. P1209 session 2: the metro's own steps, races: [P1209-prompts.md §2](plans/P1209-prompts.md#2-the-metros-own-steps-races)
-2. P1209 session 3: the wide map, a try: [P1209-prompts.md §3](plans/P1209-prompts.md#3-the-wide-map-a-try)
+1. P1209 session 3: the wide map, a try: [P1209-prompts.md §3](plans/P1209-prompts.md#3-the-wide-map-a-try)
 
 ## Log
 
+- 2026-12-09 22:15: P1209 session 2 finished by run e78c63f9, committed on `cld20261209_races` and pushed (all three repos); report in Waiting. Not starting session 3 now: the week is 96 % used, and the last few % are left for the owner's own work; session 3 runs Mon 2026-12-14 00:10 (set by hand, the script takes no date).
+- 2026-12-09 21:41: run e78c63f9 (Opus) took over P1209 session 2 (no file touched since 20:55: the live session was cut off); week 95 %: the next run set for 2026-12-14 00:10.
+- 2026-12-09 19:52: P1209 session 2 (steps 3, 4, 5, races) started in the owner's live session, branch `cld20261209_races` from `cld20261209_metro`; Codex out of credits, Claude agents build.
 - 2026-12-09 19:51: P1209 session 1 (the metro's data, card, steps 1, 2, 6) finished in the owner's live session, committed on `cld20261209_metro` and pushed (all three repos); report in Waiting; session 2 next, from this branch.
 - 2026-12-09 18:59: P1209 session 1 (the metro's data, card, steps 1, 2, 6) started in the owner's live session, branch `cld20261209_metro` from `main`.
 - 2026-12-09 18:56: the owner said "LGTM, push" on P1209; its three sessions queued in Next; a run set for 21:41 (the session's reset is 21:30; the week was 83 % used, resetting 2026-12-14 00:00); runs go on and set the next run themselves ("For every run").

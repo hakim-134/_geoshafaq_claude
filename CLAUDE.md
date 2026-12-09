@@ -10,7 +10,9 @@ GeoShafaq.
 P1111 (November–December 2026) finishes it as **four tabs round the map of Uzbekistan**: O‘yin
 (play, alone or a duel with a stranger), Do‘stlar (rooms and duels with friends), O‘rganish
 (learn the regions, districts, mahallas, the world, Tashkent's buses) and Profil. What
-"finished" is, and the order: [P1111.md](plans/P1111.md).
+"finished" is: [P1111.md](plans/P1111.md). **P1111 is done** (the owner's "LGTM", 2026-12-09).
+**The last plan before release is [P1209.md](plans/P1209.md)**: the metro on O‘rganish, and a try
+of the wide map ([decision 0043](decisions/0043-p1209-the-last-plan.md)).
 
 > The owner's general rules are in `~/131/git.sriss.uz/abdullayevsh/_claude/`. Where they
 > differ from this brief (git, keys, Docker), **this brief wins in this project**.
@@ -53,11 +55,11 @@ the owner's other projects on this laptop ([access.md §6](work/access.md#6-stil
 
 | The owner says | Claude does |
 |---|---|
-| **"push"** (also `p2r`, "git push") | commit the uncommitted work in the repos here and push `main`; on a queued task's branch, merge it into `main` ([access.md §2](work/access.md#2-git)) |
+| **"push"** (also `p2r`, "git push") | commit the uncommitted work in the repos here and push `main`; on a queued task's branch, merge it into `main` ([access.md §2](work/access.md#2-git)); P1209's wide-map try is pushed on its branch, never merged until the owner says it stays ([decision 0043](decisions/0043-p1209-the-last-plan.md)) |
 | **"docker up"** (also "update docker") | rebuild and restart the two local containers from the current code, play it once, give the links ([local.md §3](work/local.md#3-docker-up)) |
 | **"steve jobs"** | the taste review of what runs now, in a fresh agent ([skills/steve-jobs](skills/steve-jobs/SKILL.md)) |
 | **`+w/b&as`** (added to a task; only then) | with before & after screenshots: photograph the game before the first edit; the task ends with one page of what was asked and every change, before next to after ([skills/before-after](skills/before-after/SKILL.md)) |
-| **"do P1111 3.2"** (or "do P1028 2.1", "do 3.2") | that task from [P1111.md](plans/P1111.md) (or [P1028.md](plans/P1028.md), or `PLAN.md`); tick it there and update [roadmap.md](roadmap.md). A P1111 task is done the way [P1111 §4](plans/P1111.md#4-how-each-session-works) says |
+| **"do P1209 1.2"** (or "do P1111 3.2", "do P1028 2.1", "do 3.2") | that task from [P1209.md](plans/P1209.md) (or [P1111.md](plans/P1111.md), [P1028.md](plans/P1028.md), or `PLAN.md`); tick it there and update [roadmap.md](roadmap.md). A P1111 or P1209 task is done the way [P1111 §4](plans/P1111.md#4-how-each-session-works) says |
 | **`schtodo 01:00`** (also `now`, `weekend`, `off`, `status`, `log`; or "add X to schtodo") | the scheduled to-do: queued tasks run while the owner is away, one per run, each on its own branch made from the last one's, pushed; the owner reviews them later ([decision 0037](decisions/0037-queued-tasks-on-branches.md)). The queue and its settings: [schtodo.md](schtodo.md); the rules: `_claude/skills/schtodo/SKILL.md` |
 
 ## Who plays
@@ -86,9 +88,9 @@ But life is more than that. You should be curious about your country."*
 - **Rivalry between people who know each other.** Friends first, strangers for rating second.
 
 The owner's own words, whole: [P1111-owner-words.md](plans/P1111-owner-words.md). New ideas should
-serve these. **Until P1111 is done, nothing new is added:** the finish line is fixed in
-[P1111.md](plans/P1111.md) ([decision 0022](decisions/0022-four-tabs.md)); a new idea goes to its
-[§11](plans/P1111.md#11-what-waits).
+serve these. **Until P1209 is done, nothing new is added:** it is the last finish line before
+release ([decision 0043](decisions/0043-p1209-the-last-plan.md)); a new idea goes to its
+[§5](plans/P1209.md#5-what-waits). Small things found by playing are done as they come.
 
 ## What the owner cares about
 
@@ -193,12 +195,13 @@ change would make a later rename harder.
 | Who plays | [players.md](product/players.md) |
 | Look and feel | [design.md](product/design.md) |
 | What's next | [roadmap.md](roadmap.md) |
-| **The order now (2026-11-11): the finished game, in 15 sessions** | [P1111.md](plans/P1111.md); one prompt per session: [P1111-prompts.md](plans/P1111-prompts.md) |
+| **The order now (2026-12-09): the metro, and a try of the wide map, in 3 sessions; then release** | [P1209.md](plans/P1209.md); one prompt per session: [P1209-prompts.md](plans/P1209-prompts.md) |
+| The order before it (2026-11-11, done 2026-12-09): the finished game, four tabs, in 15 sessions | [P1111.md](plans/P1111.md); its prompts: [P1111-prompts.md](plans/P1111-prompts.md) |
 | Tasks queued to run while the owner is away (`schtodo`): the queue, what's in progress | [schtodo.md](schtodo.md) |
 | The owner's review rounds: what they said after playing, and the tasks made from it (`YYYYMMDD-<topic>.md`, e.g. `20261208-p1111-sess12_15.md`) | [reviews/](reviews/) |
 | What the owner wants, in their own words (2026-11-10/11) | [P1111-owner-words.md](plans/P1111-owner-words.md) |
-| What was checked before building: the three model games, the data for mahallas, buses and the world | [research/](research/) |
-| The order before it (2026-10-28); its open stages wait for P1111 | [P1028.md](plans/P1028.md) |
+| What was checked before building: the three model games, the data for mahallas, buses, the world and the metro | [research/](research/) |
+| The order before those (2026-10-28); its open stages (launch among them) wait for P1209 | [P1028.md](plans/P1028.md) |
 | The full plan (from prototype to product) | [PLAN.md](product/PLAN.md) |
 | What the owner buys before launch | [before-launch.md](product/before-launch.md) |
 | Putting it on the server | [deploy.md](work/deploy.md) |

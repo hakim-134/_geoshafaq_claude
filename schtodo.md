@@ -11,7 +11,17 @@ Runs rewrite State, Now and Log; the owner edits Next.
 - Model: opus (P1111 asks for Fable, but on this account Fable needs paid usage credits, and spending money is the owner's call)
 - Permissions: auto
 - After a task: continue (the owner, 2026-12-07, [decision 0037](decisions/0037-queued-tasks-on-branches.md)): each task on its own branch `cldYYYYMMDD_<word>` in all three repos, made from the branch of the last task in Waiting (from `main` if Waiting is empty), checked out before the first edit. A finished task is committed there and the branch pushed (`git push -u origin <branch>`), never `main`; its report goes to Waiting and the next run goes on.
+- Runs go on (the owner, 2026-12-09, for P1209; this overrides the skill's "one task per run" and "only the owner schedules" for this queue): see "For every run" below.
 - Done means: P1111 §4 steps 2–8 done (built, docker up, played, steve-jobs reviewed, written down), then committed on the task's branch and the branch pushed in all three repos; the report in Waiting with the branch's name. The game on :8130 is the newest branch's.
+
+## For every run (the owner, 2026-12-09)
+
+The owner: *"In case he can't finish all tasks, tell him to put new schtodo for next 5-hour-reset."*
+
+1. **First, the safety net.** Check the meter: `claude -p "/usage"` (run it in the scratch folder; it reads "Current session: N% used · resets <time>" and "Current week … resets <time>"). If anything is left in Now or Next, make sure a run is set 10 minutes after the session's reset: `schtodo status`, and if none is set then, `schtodo HH:MM`. If the week is the limit (95 % or more), set it 10 minutes after the week's reset instead. A session can be cut off without warning, so this comes before any work.
+2. **Don't stop after one task.** With a task finished, committed on its branch, pushed and its report in Waiting, start the next item of Next in the same run, from that branch. Check the meter again before each new task and set the next run again if the reset has passed (step 1).
+3. **Don't take over the owner's live session.** If Now says a task is being done in the owner's live session and files in the repos changed in the last 30 minutes, it is still going: a Log line, step 1, stop.
+4. **The wide-map try (P1209 2.1)** is pushed on its branch like any task, but the owner's "push" never merges it until the owner says it stays (decision 0043).
 
 ## State
 
@@ -31,10 +41,13 @@ Finished tasks the owner hasn't reviewed yet, oldest first. Each next task's bra
 
 The owner sets when they run (`schtodo HH:MM`); Claude only fills this list (2026-12-08).
 
-(empty: the three tasks of review 2026-12-08 are in Waiting or in Now)
+1. P1209 session 1: the metro's data, its card, steps 1, 2 and 6: [P1209-prompts.md §1](plans/P1209-prompts.md#1-the-metro-its-data-its-card-three-steps)
+2. P1209 session 2: the metro's own steps, races: [P1209-prompts.md §2](plans/P1209-prompts.md#2-the-metros-own-steps-races)
+3. P1209 session 3: the wide map, a try: [P1209-prompts.md §3](plans/P1209-prompts.md#3-the-wide-map-a-try)
 
 ## Log
 
+- 2026-12-09 18:56: the owner said "LGTM, push" on P1209; its three sessions queued in Next; a run set for 21:41 (the session's reset is 21:30; the week was 83 % used, resetting 2026-12-14 00:00); runs go on and set the next run themselves ("For every run").
 - 2026-12-09: the owner picked Shafaq for the 5K moment (Zarba, Medal and `/lab/5k` removed) and said "push": `cld20261208_feel` (task 3, with task 2's `cld20261208_modes` under it) merged into `main`, both branches deleted.
 - 2026-12-08 18:58: review 1208 task 3 (feel) finished in the owner's live session, committed on `cld20261208_feel` and pushed (all three repos); report in Waiting; the queue is empty; State: ready.
 - 2026-12-08 18:02: review 1208 task 3 (feel) started in the owner's live session, branch `cld20261208_feel` from `cld20261208_modes`.

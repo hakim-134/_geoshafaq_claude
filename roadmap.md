@@ -1,10 +1,10 @@
 # What's next
 
 Only what the owner has said. Remove a line when it's done. **The order now is
-[P1111.md](plans/P1111.md)** (its ticks show what is done); the full plan behind it is
-[PLAN.md](product/PLAN.md).
+[P1209.md](plans/P1209.md)** (its ticks show what is done), the last plan before release; P1111
+before it is closed. The full plan behind them is [PLAN.md](product/PLAN.md).
 
-_Last checked: 2026-12-09 (review 1208 tasks 2 and 3 in `main`; task 3, feel: the duel's end table reads like GeoGuessr's, the 5K moment is Shafaq, the owner's pick of three; review 1208 task 2, modes and addresses: O‘yin Yakka | Duel, the room's Birga | Duel, "Shunchaki" gone, `/duel/<code>` and addresses that say what and where, decision 0042; review 1208 task 1, small fixes: faces flat, Poygalarim, how close, hover draws the border, decision 0041; review 2026-12-08 queued, the knowledge base in folders; P1111 session 15: finished, the whole game reviewed and cleaned; P1111 session 14: strangers, the rating, fair play, decision 0040; P1111 session 13: the duel, two friends until one's health is gone, decision 0038; queued tasks on branches, decision 0037; P1111 session 12: your own photo as your face everywhere, Profil checked as the one place, decision 0036; P1111 session 11: any quiz with friends, a race in the room, judged and timed by the server, decision 0035; O‘rganish's link carries the card; P1111 session 10: Tashkent's 23 buses on O‘rganish, each line checked against Yandex's map, decision 0034; every map zooms, names where they fit, map pages don't scroll, decision 0033; P1111 session 9: the world on O‘rganish, up from Uzbekistan, countries, flags and capitals, decision 0032; every mavze of Tashkent and Qibray, a researched list; mavzes as a bridge to the mahallas, decision 0031; P1111 session 8: Tashkent's and Qibray's mahallas on O‘rganish, Salar's nine, decision 0030; P1111 session 7: O‘rganish, the quiz engine, Uzbekistan's regions and districts, the Mirzo Ulug‘bek / Yashnobod line; P1111 session 6: the compass to north, guests rename any time, the 5 000 moment, back to start at the top right; P1111 session 5: the four tabs, the Do‘stlar tab as the room's lobby round the map; P1111 session 4: the map picker, several places in one game, `/places` gone, decision 0027; P1111 session 3: the look on every screen, every place's face, banners and road signs gone; Tashkent's and Qibray's mahalla borders settled and cleaned for session 8, decision 0023; P1111 session 2: the owner's pick from the look lab built on three screens, GeoShafaq; P1111 session 1: the model games played, the data for mahallas, buses and the world checked, this knowledge base brought up to date; PLAN 9.2–9.4, Barg and the shop; PLAN 8.5, streets I miss; P1028 4.3, my map; PLAN 8.3 and 3.5, challenge links; P1028 3.3, the crowd circle; sessions 7 and 8, the place map checked against its prompt; P1028 3.1–3.2, the badge and its panorama; P1028 2.4, the small fixes: Stage 2 done; the place map of Uzbekistan, P1028 4.1–4.2, and guests named "Ukki 42", ahead of their sessions; P1028 sessions 1–4 finished as asked, the taste review's last word "Ship it": the hint's cost over the score, the lobby's one line, new streets on "Yana o‘ynash"; rooms go on by themselves, a hint's cost shown; the home with one Play button; the taste review and the playtest; Phase 5 built: live rooms that survive a deploy; Phase 4 built: places, settings, compasses; Phase 3 built: accounts, profiles, the new home; Phase 2 done; Phase 1 built: the server stack waits only for a server, see [deploy.md](work/deploy.md#a-v1-the-server-stack))._
+_Last checked: 2026-12-09 (P1111 closed on the owner's "LGTM" after a check of the code; P1209 written: the metro and a try of the wide map, decision 0043; review 1208 tasks 2 and 3 in `main`; task 3, feel: the duel's end table reads like GeoGuessr's, the 5K moment is Shafaq, the owner's pick of three; review 1208 task 2, modes and addresses: O‘yin Yakka | Duel, the room's Birga | Duel, "Shunchaki" gone, `/duel/<code>` and addresses that say what and where, decision 0042; review 1208 task 1, small fixes: faces flat, Poygalarim, how close, hover draws the border, decision 0041; review 2026-12-08 queued, the knowledge base in folders; P1111 session 15: finished, the whole game reviewed and cleaned; P1111 session 14: strangers, the rating, fair play, decision 0040; P1111 session 13: the duel, two friends until one's health is gone, decision 0038; queued tasks on branches, decision 0037; P1111 session 12: your own photo as your face everywhere, Profil checked as the one place, decision 0036; P1111 session 11: any quiz with friends, a race in the room, judged and timed by the server, decision 0035; O‘rganish's link carries the card; P1111 session 10: Tashkent's 23 buses on O‘rganish, each line checked against Yandex's map, decision 0034; every map zooms, names where they fit, map pages don't scroll, decision 0033; P1111 session 9: the world on O‘rganish, up from Uzbekistan, countries, flags and capitals, decision 0032; every mavze of Tashkent and Qibray, a researched list; mavzes as a bridge to the mahallas, decision 0031; P1111 session 8: Tashkent's and Qibray's mahallas on O‘rganish, Salar's nine, decision 0030; P1111 session 7: O‘rganish, the quiz engine, Uzbekistan's regions and districts, the Mirzo Ulug‘bek / Yashnobod line; P1111 session 6: the compass to north, guests rename any time, the 5 000 moment, back to start at the top right; P1111 session 5: the four tabs, the Do‘stlar tab as the room's lobby round the map; P1111 session 4: the map picker, several places in one game, `/places` gone, decision 0027; P1111 session 3: the look on every screen, every place's face, banners and road signs gone; Tashkent's and Qibray's mahalla borders settled and cleaned for session 8, decision 0023; P1111 session 2: the owner's pick from the look lab built on three screens, GeoShafaq; P1111 session 1: the model games played, the data for mahallas, buses and the world checked, this knowledge base brought up to date; PLAN 9.2–9.4, Barg and the shop; PLAN 8.5, streets I miss; P1028 4.3, my map; PLAN 8.3 and 3.5, challenge links; P1028 3.3, the crowd circle; sessions 7 and 8, the place map checked against its prompt; P1028 3.1–3.2, the badge and its panorama; P1028 2.4, the small fixes: Stage 2 done; the place map of Uzbekistan, P1028 4.1–4.2, and guests named "Ukki 42", ahead of their sessions; P1028 sessions 1–4 finished as asked, the taste review's last word "Ship it": the hint's cost over the score, the lobby's one line, new streets on "Yana o‘ynash"; rooms go on by themselves, a hint's cost shown; the home with one Play button; the taste review and the playtest; Phase 5 built: live rooms that survive a deploy; Phase 4 built: places, settings, compasses; Phase 3 built: accounts, profiles, the new home; Phase 2 done; Phase 1 built: the server stack waits only for a server, see [deploy.md](work/deploy.md#a-v1-the-server-stack))._
 
 ## Now
 
@@ -18,7 +18,15 @@ _Last checked: 2026-12-09 (review 1208 tasks 2 and 3 in `main`; task 3, feel: th
   [decision 0042](decisions/0042-modes-and-addresses.md)). **Task 3 (feel) is done** and in `main`:
   the duel's end table (each player's score, the hit under the one who took it) and the 5K moment,
   Shafaq, the owner's pick of three.
-- **P1111 is the order** (2026-11-11, [decision 0022](decisions/0022-four-tabs.md)): the game
+- **P1209 is the order** (2026-12-09, [decision 0043](decisions/0043-p1209-the-last-plan.md)), the
+  last plan before release, in three sessions ([P1209-prompts.md](plans/P1209-prompts.md)):
+  1. the metro's data, "Metro" on Tashkent's card, steps 1, 2, 6; 2. the metro's own steps and
+  races; 3. the wide map, tried on its own branch with a switch, merged only on the owner's word.
+  Tashkent's metro has **four** lines (the Circle line too), 50 stations, 4 meetings
+  ([research/P1209-metro.md](research/P1209-metro.md)). None started yet.
+- **P1111 is closed** (2026-12-09, the owner's "Basically, LGTM", after a check of the code: every
+  task ticked, all in `main`, type check and tests clean).
+- **P1111 was the order** (2026-11-11, [decision 0022](decisions/0022-four-tabs.md)): the game
   finished in November as four tabs round the map of Uzbekistan (O‘yin, Do‘stlar, O‘rganish,
   Profil), in 15 sessions, one prompt each ([P1111-prompts.md](plans/P1111-prompts.md)). All 15
   sessions are built and in `main` (2026-12-08). The rest of this list is what was built, P1111 first.
@@ -267,23 +275,27 @@ _Last checked: 2026-12-09 (review 1208 tasks 2 and 3 in `main`; task 3, feel: th
   `cld20261103_maps` in all three repos, with the owner's plan for the next version (`maps-next.txt`).
   Make the playtest cheaper before the next round of them: it loads Yandex's script on every page of
   every player, and that spends the key's daily limit ([local.md §1](work/local.md#1-what-runs)).
-- **Waits until P1111 is done** ([P1111 §11](plans/P1111.md#11-what-waits)): P1028's session 10, the soft launch (5.1), when the server, DNS and the bot exist: it also opens the
+- **Waits until P1209 is done** ([P1209 §0](plans/P1209.md#0-what-this-is), [P1111 §11](plans/P1111.md#11-what-waits)): P1028's session 10, the soft launch (5.1), when the server, DNS and the bot exist: it also opens the
   real Telegram group test of Phase 8. **Session 12, the daily challenge (8.4), wasn't sent: sessions
   13–15, 20 and 21 were done without it, so it earns no Barg yet.**
-- After P1111: what is still open in [P1028.md](plans/P1028.md) (the friend test, the soft launch, the
+- After P1209: release, then what is still open in [P1028.md](plans/P1028.md) (the friend test, the soft launch, the
   daily challenge, the map maker, launch), then PLAN's Phases 6 and 9.
 - **The local game** runs in Docker for the owner to try, at <http://localhost:8130>, rebuilt
   by every `docker up` ([local.md](work/local.md)).
 
 ## The owner's to-dos
 
-For P1111 ([§12](plans/P1111.md#12-for-the-owner)):
+From P1111 ([§12](plans/P1111.md#12-for-the-owner)), when the owner gets to it:
 
 - **31 Uzbek names** of countries and capitals to look over
   ([research/P1111-world.md](research/P1111-world.md#uzbek-names)); the world is built with the
   draft.
-- **After session 15:** the last word: play the picture in [P1111 §0](plans/P1111.md#0-why-now-and-what-finished-means)
-  and say whether it is the thing.
+- The taste review's open points from P1111 6.1 (two big, four small), on the owner's page
+  (https://claude.ai/artifact/TmCHReH9eH8AqsiUtWfwD5).
+
+For P1209 ([§6](plans/P1209.md#6-for-the-owner)): say if an assumption there is wrong (four lines;
+step 1 asks a station's line; "Bekatni top" added; Tartib by taps; the wide map merged only on
+your word).
 
 Older, still open:
 

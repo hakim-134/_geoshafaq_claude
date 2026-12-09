@@ -35,18 +35,24 @@ State: ready
 
 Finished tasks the owner hasn't reviewed yet, oldest first. Each next task's branch is made from the last one here.
 
-(empty: review 1208 tasks 2 and 3 merged into `main` on 2026-12-09)
+1. **P1209 session 1: the metro's data, its card, steps 1, 2 and 6**, branch `cld20261209_metro` (all three repos, from `main`), the owner's live session.
+   - **Metro on Tashkent's card:** O‘rganish → Toshkent viloyati → Toshkent: **Tumanlar | Avtobuslar | Metro**. The map frames the network: four lines in their colours, a dot per station, a meeting two joined dots, station names as you zoom in, no district names (they read as stations). A tap on a station (or its name): the bubble at the top says "Paxtakor · Chilonzor yo‘li ↔ Alisher Navoiy", its neighbours light up and are named; "−" clears it. Known stations gold.
+   - **Three steps** on the card's title row, "‹ Qaysi liniya? ›" with a dot each (the levels 5 · 10 · 20 · 50 on the row below, as on every card); it opens on the first step you haven't finished. **Qaysi liniya?**: "Bodomzor qaysi liniyada?", four keys in the lines' colours. **Bekatni top**: tap the named station (the crowded centre zooms first); a wrong tap stays red with its name. **Bu qaysi bekat?**: one dot lit, pick its name. After every answer the map shows the station with two neighbours each side, named, and waits for "Davom etish". Each step keeps its own progress.
+   - **The data:** OSM's four lines, 50 stations, every one within ~30 m of Yandex's, the same ends and order. Names: **Sergeli** (the 2023 naming decision, Yandex, the newest scheme; not Sirg‘ali), **Mingo‘rik** in one word, each word capitalised as on the signs (Mustaqillik Maydoni), Russian as on Yandex's map (Пушкинская, Дружба народов). **The Circle line is purple** (Yandex and OSM; the one other scheme found has amber, which is our gold for "known"; no scheme of the metro's own was found). **Chinor–Qipchoq is a meeting**, the fifth (a passage since 2024, direct since Chinor's rebuild; the change is paid). The street round's "nearest metro" now uses the same 50 stations (it missed Sergeli and spelled names differently).
+   - Try: http://10.42.0.1:8130 on the phone: O‘rganish → Toshkent viloyati → Toshkent → Metro; tap Paxtakor; play each step's first level, miss one on purpose; then in dark.
+   - Assumed: no "Do‘stlar bilan" on the metro until session 2 (races); step 1 names the station. Taste review: "Not yet", 4 musts (district names, a wrong tap looked right, keys painted green/red, steps 2 and 6 hidden behind the level arrows), all fixed and checked on the shots; not taken: lower-case names (the signs settled capitals). Left: labels crowd in the very centre at some reveals; in one reveal the top pill hides the line's end station. Codex built it and ran out of credits at the end ([decision 0044](decisions/0044-the-metro.md)).
 
 ## Next
 
 The owner sets when they run (`schtodo HH:MM`); Claude only fills this list (2026-12-08).
 
-1. P1209 session 1: the metro's data, its card, steps 1, 2 and 6: [P1209-prompts.md §1](plans/P1209-prompts.md#1-the-metro-its-data-its-card-three-steps)
-2. P1209 session 2: the metro's own steps, races: [P1209-prompts.md §2](plans/P1209-prompts.md#2-the-metros-own-steps-races)
-3. P1209 session 3: the wide map, a try: [P1209-prompts.md §3](plans/P1209-prompts.md#3-the-wide-map-a-try)
+1. P1209 session 2: the metro's own steps, races: [P1209-prompts.md §2](plans/P1209-prompts.md#2-the-metros-own-steps-races)
+2. P1209 session 3: the wide map, a try: [P1209-prompts.md §3](plans/P1209-prompts.md#3-the-wide-map-a-try)
 
 ## Log
 
+- 2026-12-09 19:51: P1209 session 1 (the metro's data, card, steps 1, 2, 6) finished in the owner's live session, committed on `cld20261209_metro` and pushed (all three repos); report in Waiting; session 2 next, from this branch.
+- 2026-12-09 18:59: P1209 session 1 (the metro's data, card, steps 1, 2, 6) started in the owner's live session, branch `cld20261209_metro` from `main`.
 - 2026-12-09 18:56: the owner said "LGTM, push" on P1209; its three sessions queued in Next; a run set for 21:41 (the session's reset is 21:30; the week was 83 % used, resetting 2026-12-14 00:00); runs go on and set the next run themselves ("For every run").
 - 2026-12-09: the owner picked Shafaq for the 5K moment (Zarba, Medal and `/lab/5k` removed) and said "push": `cld20261208_feel` (task 3, with task 2's `cld20261208_modes` under it) merged into `main`, both branches deleted.
 - 2026-12-08 18:58: review 1208 task 3 (feel) finished in the owner's live session, committed on `cld20261208_feel` and pushed (all three repos); report in Waiting; the queue is empty; State: ready.

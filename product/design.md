@@ -144,6 +144,26 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   without a name), the pill says only "131-avtobus", and "Davom etish" waits. Stop names are 15 px
   on a laptop (16 px for the ends). A bus's face is the city's districts, plain, with its one gold
   line; the end card's picture is the city with the known routes gold.
+  **Tashkent's metro** (P1209 1.2, [decision 0044](../decisions/0044-the-metro.md)): the city card's
+  switch is "Tumanlar" | "Avtobuslar" | "Metro". With "Metro" the map frames the network, not the
+  whole city: the four lines thick in their colours (Chilonzor red, O‘zbekiston blue, Yunusobod
+  green, the Circle line purple; tuned for dark), a dot per station (a white fill, a ring in the
+  line's colour; the dark ground's colour in dark), a meeting two dots joined by a short bar; the
+  districts quiet borders with **no names** (every word on the map is a station's), station names
+  where they fit as one zooms in. A tap on a dot or its name: the bubble at the top of the map reads
+  "Paxtakor · Chilonzor yo‘li ↔ Alisher Navoiy", its neighbours light and are named; "−" clears it.
+  Known stations gold. One card for the metro's steps: the title row "‹ Qaysi liniya? ›" with a
+  dot per step under it (gold when passed), the level row's ‹ › only 5 · 10 · 20 · 50; no "Xaritada
+  top | Nomini top", no "Do‘stlar bilan" (until P1209 1.3). Step 1: the lines grey, one dot lit,
+  "Bodomzor qaysi liniyada?", four keys in the lines' colours, 2×2 on a phone; after the answer the
+  keys keep their colours (the colours are the answer): the right one full with a white ✓ badge,
+  the rest faded, the tapped wrong one with ✗. Step 2 "Bekatni top": the station named, a tap on
+  its dot (crowds zoom first); a wrong tap stays red and named ("Bu — Turkiston"), the right dot
+  blinks green, the view fits both. Step 6 "Bu qaysi bekat?": one dot lit, its name among 2, 4, 6
+  of the nearest; after it the other keys fade. After every answer the verdict is a round ✓ or ✗
+  badge at the pill's left, the map frames the station with two each side on its line, named,
+  and "Davom etish" waits. A station's face: the city, the four lines thin and grey, its own line
+  in colour, its dot lit.
 - **A quiz** (`/learn/<quiz>`, the tabs hidden): StudyGe's screen. The map is the whole screen;
   the question is one line in a pill at the top (the name; "Bu qayer?" for name it; a second
   line for the two steps); × top left, "4 / 10" bottom left, "✓ 7" top right in Sinov. A tap

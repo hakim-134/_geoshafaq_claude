@@ -1,0 +1,55 @@
+# 0044 — Tashkent's metro: its names, its colours, one card with one ladder, each step its own progress
+
+- **Date:** 2026-12-09
+- **Status:** accepted
+- **Deciders:** the owner (P1209: the metro on its real map, the quizzes in their words, "don't
+  overcomplicate it"; [decision 0043](0043-p1209-the-last-plan.md)); Claude for how
+
+## Context
+
+P1209 1.1 and 1.2 put Tashkent's metro on O‘rganish, built as the buses were
+([decision 0034](0034-buses-on-tashkents-map.md)). Sources disagreed on names and on the Circle
+line's colour, Chinor–Qipchoq was an open question, and the card's ‹ › already meant something.
+
+## Decisions
+
+1. **The data is a file in the server, as the buses'**: `api-geo-shafaq/data/metro/metro.json`
+   (OSM's four route relations, chained whole; the names ours), drawn by
+   `GET /v1/places/toshkent/metro` in the city map's frame. Its README says where each part came
+   from, every choice below, and how it was checked over Yandex's map.
+2. **Names as the signs and Yandex's map spell them**, Russian as Yandex's map gives it (the names
+   Russian speakers use: Пушкинская, Дружба народов, Национальный парк …). Where sources
+   disagreed: **Sergeli**, not Sirg‘ali (the 2023 naming decision, Yandex's label, the newest
+   scheme); **Mingo‘rik** in one word (Yandex's label on its line, Uzbek spelling), not Ming O‘rik;
+   each word capitalised as on the signs (Mustaqillik Maydoni, Xalqlar Do‘stligi).
+3. **The Circle line is purple**, as Yandex's map draws it and OSM tags it. The one other scheme
+   found (an information portal's, January 2026) draws it amber, which is also the game's gold for
+   "known"; no operator's scheme was found. Changed in the data if the operator's says otherwise.
+4. **Chinor–Qipchoq is a fifth meeting.** A passage joins them since 2024, direct since Chinor's
+   2026 rebuild; the change is paid, unlike the other four, but it is where a rider goes from the
+   Chilonzor line to the Circle line, and that is what the step teaches.
+5. **Each metro step is a quiz of its own, with its own item ids** (`metroline-<x>`, `metro-<x>`,
+   `metroname-<x>`), so each keeps its own progress: knowing which line Bodomzor is on is not
+   knowing where its dot is. A step is passed when all 50 are known in it.
+6. **One card; the steps have their own arrows.** The title row reads "‹ Qaysi liniya? ›", a dot
+   per step under it (gold when passed); the level row's ‹ › steps only that step's 5, 10, 20, 50,
+   as on every other card. Built first as one ladder (each step's levels, then the next step's):
+   the taste review found "Bekatni top" four taps away and "Bu qaysi bekat?" eight, so the steps
+   got their own arrows the same day. The card opens on the first step not yet passed, at its
+   first unpassed level; the link carries the step and the level
+   (`?quiz=metro-names-toshkent&size=10`). Session 2 adds steps 3, 4, 5 to the same arrows.
+7. **Step 1 names the station** ("Bodomzor qaysi liniyada?"), with its dot lit on grey lines: the
+   rider's own question, and it ties the name to the line.
+8. **Not raced until 1.3.** The metro card has no "Do‘stlar bilan" and the server refuses metro
+   quizzes for a room, until session 2 makes every step raceable with the server judging.
+9. **No district names on the metro's map**, browsing or in a quiz: every word on it belongs to a
+   station (the review: "Shayxontohur" under Paxtakor read as a station). Unlike the buses, whose
+   district names say where a line goes.
+10. **The quiz order** (the ladder's first 5, 10, 20): the stations most people know first, the
+   first three lines taking turns at the start, the Circle line last.
+
+## Consequences
+
+- A station that opens is a new entry in `names.py` and `order`, a re-run of the scripts in
+  `tmp/P1209/metro/build/`, and a check over Yandex's map.
+- If players ask for Sirg‘ali or Ming O‘rik, it is one line in the data.

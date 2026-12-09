@@ -55,7 +55,7 @@ The owner sets when they run (`schtodo HH:MM`); Claude only fills this list (202
 
 ## Log
 
-- 2026-12-09 22:15: P1209 session 2 finished by run e78c63f9, committed on `cld20261209_races` and pushed (all three repos); report in Waiting. Not starting session 3 now: the week is 96 % used, and the last few % are left for the owner's own work; session 3 runs Mon 2026-12-14 00:10 (set by hand, the script takes no date).
+- 2026-12-09 21:53: P1209 session 2 finished by run e78c63f9, committed on `cld20261209_races` and pushed (all three repos); report in Waiting. Not starting session 3 now: the week is 96 % used, and the last few % are left for the owner's own work; session 3 runs Mon 2026-12-14 00:10 (set by hand, the script takes no date).
 - 2026-12-09 21:41: run e78c63f9 (Opus) took over P1209 session 2 (no file touched since 20:55: the live session was cut off); week 95 %: the next run set for 2026-12-14 00:10.
 - 2026-12-09 19:52: P1209 session 2 (steps 3, 4, 5, races) started in the owner's live session, branch `cld20261209_races` from `cld20261209_metro`; Codex out of credits, Claude agents build.
 - 2026-12-09 19:51: P1209 session 1 (the metro's data, card, steps 1, 2, 6) finished in the owner's live session, committed on `cld20261209_metro` and pushed (all three repos); report in Waiting; session 2 next, from this branch.

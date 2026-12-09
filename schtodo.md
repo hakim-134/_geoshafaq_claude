@@ -25,17 +25,7 @@ State: ready
 
 Finished tasks the owner hasn't reviewed yet, oldest first. Each next task's branch is made from the last one here.
 
-1. **Review 1208, task 2: modes and addresses**, branch `cld20261208_modes` (all three repos, from `main`), the owner's live session 4a4bad8e.
-   - **O‘yin:** above the green key, **Yakka | Duel** (remembered). Yakka plays the place on the map, as before. Duel: the map shows all of Uzbekistan and can't be tapped, your rating stands where the rules were, O‘YNASH starts the rated search, "Halol o‘yin" under it; a guest's key opens the sign-in. Switching moves nothing on the screen. "Notanish bilan duel" and "Shunchaki" are gone, front and server (one rated queue; an old "Shunchaki" link opens O‘yin). The search's "Yolg‘iz o‘ynash" is now "Yakka o‘ynash".
-   - **Room:** the host chooses **Birga | Duel** with one line under it, instead of a Duel on/off toggle. The chosen half is a milk tile on a glass track (easy to see in light and dark).
-   - **Addresses:** `/game/<id>`, `/room/<code>` (friends), `/duel/<code>` (a stranger), `?mode=game|duel|race&place=<map>` or `&quiz=…&kind=…`, `#lobby` / `#round-3` / `#result`, kept up to date as you play; an old `/room/<code>` of a stranger duel moves to `/duel/<code>` ([decision 0042](decisions/0042-modes-and-addresses.md)).
-   - Try: http://10.42.0.1:8130 on the phone: switch Yakka ↔ Duel; in Do‘stlar switch Birga ↔ Duel; play a round and copy the address.
-   - Assumed: `place=` is the map's slug (a mix is `mix-…`); a race's `#round-N` is your own question. Taste review: "Not yet" for one must (the switch jumped), fixed and measured; not taken: keeping the invite row in a duel lobby (your session-13 choice: the empty seat is the invite) and rewriting "Halol o‘yin" (decision 0040). Codex built most of it; a second Codex run at the same time fails on its login refresh, so the server part was a Claude agent's.
-2. **Review 1208, task 3: feel**, branch `cld20261208_feel` (all three repos, made from `cld20261208_modes`), the owner's live session 4a4bad8e.
-   - **The duel's end table** reads like GeoGuessr's: a header with the two players, then each round gives each player their own cell, the score (the round's winner in gold) and, under the one who took it, the hit in red with the winner's multiplier ("−4 217 · ×1.5"). On a laptop the last round is no longer hidden by the fade.
-   - **The 5K moment:** three versions to pick on **http://10.42.0.1:8130/lab/5k**: Shafaq (a gold dawn), Zarba (a flash, a crash, stars), Medal (a star medal drops, spins, lands with a flash and a ring of stars, "5 000" stamped on it). Tap a tile, then "Yana bir bor"; "O‘zim | Do‘stim" shows a friend's. The game plays **Medal** until you pick (both the builder and the taste review chose it: earned, not luck; the place's face on it). Say which one, and the other two and the page go.
-   - Try: the lab page with sound on your phone; a duel to its end.
-   - Assumed: the moment lasts ~3 s (was ~2.5). Taste review: one must ("−2 118· ×1.5" lost its space) fixed; its shoulds done. Codex built most of it; its 5-hour window was at 84 % (resets 21:54).
+(empty: review 1208 tasks 2 and 3 merged into `main` on 2026-12-09)
 
 ## Next
 
@@ -45,6 +35,7 @@ The owner sets when they run (`schtodo HH:MM`); Claude only fills this list (202
 
 ## Log
 
+- 2026-12-09: the owner picked Shafaq for the 5K moment (Zarba, Medal and `/lab/5k` removed) and said "push": `cld20261208_feel` (task 3, with task 2's `cld20261208_modes` under it) merged into `main`, both branches deleted.
 - 2026-12-08 18:58: review 1208 task 3 (feel) finished in the owner's live session, committed on `cld20261208_feel` and pushed (all three repos); report in Waiting; the queue is empty; State: ready.
 - 2026-12-08 18:02: review 1208 task 3 (feel) started in the owner's live session, branch `cld20261208_feel` from `cld20261208_modes`.
 - 2026-12-08 18:00: review 1208 task 2 (modes and addresses) finished in the owner's live session, committed on `cld20261208_modes` and pushed (all three repos); report in Waiting; task 3 next, from this branch.

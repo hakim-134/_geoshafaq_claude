@@ -195,17 +195,13 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   counts up big in the leaning numbers, and the place's plaque swings in: deep teal with a gold
   seam, the district in gold capitals over the street, its face at the left. A round of
   4 900 or more gets confetti.
-- **The 5 000 moment** (P1111 2.4; made big in review 1208): exactly 5 000 (after any hint's
-  cost) is an event, **on the map's 🏁 badge and inside the map, never over the card**, gone in
-  about 3 s, every tap passing through it, with its own short sound and a buzz on phones. Three
-  versions wait for the owner's pick on a hidden page, **`/lab/5k`** (tiles "Shafaq", "Zarba",
-  "Medal", "O‘zim | Do‘stim", "Yana bir bor"); the game plays **Medal** until then
-  (`FIVE_K_WAY` in `five-k.svelte.ts`): the gold eight-point star medal with the place's face
-  drops in spinning, lands with a thump, a flash and a ring of eight small gold stars flying out
-  (your own 5K only), a deep-teal band stamps "5 000" across it, two rings pulse out, a shine
-  crosses it. Shafaq: a gold dawn rises from the map's foot, rays fan out
-  behind the place's face, "5 000" rises into the light. Zarba: a white flash, "5 000" crashes
-  in, one shake, gold stars burst. After the pick the other two and the lab page go. **Someone
+- **The 5 000 moment** (P1111 2.4; made big in review 1208, **Shafaq**, the owner's pick of three
+  on 2026-12-09): exactly 5 000 (after any hint's cost) is an event, **on the map's 🏁 badge and
+  inside the map, never over the card**, gone in about 3 s, every tap passing through it, with its
+  own short sound (a warm chord, a bell as the number settles) and a buzz on phones: a gold dawn
+  rises from the map's foot, rays fan out behind the place's face, "5 000" rises into the light
+  and settles with a bloom ("Oltin tong otadi, nurlar taraladi"; GeoShafaq's own name is that
+  glow). Still for reduced motion. **Someone
   else's 5 000 is theirs, not yours:** the others in the room see the same family smaller and
   calmer, with the scorer's face, name and a small 5 000, their own score still the biggest
   number. It replaces the confetti for that round, plays once (a reload

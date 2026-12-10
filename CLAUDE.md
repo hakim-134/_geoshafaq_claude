@@ -91,7 +91,7 @@ But life is more than that. You should be curious about your country."*
 
 The owner's own words, whole: [P1111-owner-words.md](plans/P1111-owner-words.md). New ideas should
 serve these. **Until release, nothing new is added** (decisions [0043](decisions/0043-p1209-the-last-plan.md),
-[0046](decisions/0046-v1-0.md)); a new idea goes to [P1209 §5](plans/P1209.md#5-what-waits). Small things found by playing are done as they come.
+[0046](decisions/0046-v1-0.md)); a new idea goes to [ideas.md](product/ideas.md), as a note, until the owner truly wants it. Small things found by playing are done as they come.
 
 ## What the owner cares about
 
@@ -204,6 +204,7 @@ change would make a later rename harder.
 | What was checked before building: the three model games, the data for mahallas, buses, the world and the metro | [research/](research/) |
 | The order before those (2026-10-28); its open stages (launch among them) wait for P1209 | [P1028.md](plans/P1028.md) |
 | The full plan (from prototype to product) | [PLAN.md](product/PLAN.md) |
+| Ideas for later, in the owner's words (notes, not plans): teaching, not only quizzes; metro stations in pictures; play from the keyboard | [ideas.md](product/ideas.md) |
 | What the owner buys before launch | [before-launch.md](product/before-launch.md) |
 | Putting it on the server | [deploy.md](work/deploy.md) |
 | The taste review ("steve jobs"): play it like a stranger, hand exact fixes | [skills/steve-jobs](skills/steve-jobs/SKILL.md), [decision 0014](decisions/0014-taste-review.md) |

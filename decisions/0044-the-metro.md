@@ -53,7 +53,10 @@ Session 2 (P1209 1.3, 2026-12-09):
 11. **Steps 3, 4 and 5 are quizzes of their own**, like steps 1, 2 and 6: `metro-meetings` (10:
     each meeting as "two lines, where do they meet?" and "X joins which station?"),
     `metro-neighbours` (50, a station each), `metro-order` (16: stretches of five per line, then
-    each whole line).
+    each whole line). Kesishmalar's ladder asks each meeting once, the two ways taking turns, then
+    each the other way, so a level of 5 is five meetings; **a meeting's two questions never come
+    one after the other**, in learning (the client's queue) or a race (the server's order, by the
+    item's hidden group).
 12. **One judge on the server for every metro step** (`learn.Right`): a question's target says
     how it is judged: `a|b` either, `+` the same set, `>` in order from either end. A question of
     several taps is right only when every tap is. The server forces each step's kind and clock
@@ -64,6 +67,19 @@ Session 2 (P1209 1.3, 2026-12-09):
     as missed and comes again); in a test or a race a wrong name ends the question.
 14. **Kesishmalar's "X joins which station?" doesn't light X** while asking: its pair is the dot
     beside it, so a lit X gave the answer away.
+15. **A station's name sits at its own dot** (`placeStationNames`): never as near another named
+    dot, beside it on its row, or over it; a long name goes on two lines; one that can't be placed
+    safely is left out rather than misplaced. Every frame keeps its dots out from under the pill,
+    the racers' faces and the keys. A race's reveal names its stations as soon as the map stops
+    and lasts 2.2 s (1.5 s left no time to read them). Qo‘shnilar shows a ring per neighbour,
+    filled with a ✓ as each is found.
+16. **After the taste review** (the full round, 2026-12-10): one rule for gold on every step's
+    card and result (`metroKnown`): a known item turns its stations gold (a station, a meeting's
+    two, a stretch's or a whole line's), and a meeting with both ends gold is a gold capsule. Tartib
+    after a wrong name answers ✗, the wrong station red. Tartib draws only its own line's dots (the
+    other lines grey tracks), and a whole line is framed as wide as the screen allows, so all its
+    names fit (Chilonzor 17 of 17). Qo‘shnilar's question is framed as its answer (the station and
+    two each side), so the asked name has room at its dot.
 
 ## Consequences
 

@@ -154,7 +154,7 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   "Paxtakor · Chilonzor yo‘li ↔ Alisher Navoiy", its neighbours light and are named; "−" clears it.
   Known stations gold. One card for the metro's steps: the title row "‹ Qaysi liniya? ›" with a
   dot per step under it (gold when passed), the level row's ‹ › only 5 · 10 · 20 · 50; no "Xaritada
-  top | Nomini top", no "Do‘stlar bilan" (until P1209 1.3). Step 1: the lines grey, one dot lit,
+  top | Nomini top"; "Do‘stlar bilan" races any step (P1209 1.3). Step 1: the lines grey, one dot lit,
   "Bodomzor qaysi liniyada?", four keys in the lines' colours, 2×2 on a phone; after the answer the
   keys keep their colours (the colours are the answer): the right one full with a white ✓ badge,
   the rest faded, the tapped wrong one with ✗. Step 2 "Bekatni top": the station named, a tap on
@@ -162,7 +162,20 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   blinks green, the view fits both. Step 6 "Bu qaysi bekat?": one dot lit, its name among 2, 4, 6
   of the nearest; after it the other keys fade. After every answer the verdict is a round ✓ or ✗
   badge at the pill's left, the map frames the station with two each side on its line, named,
-  and "Davom etish" waits. A station's face: the city, the four lines thin and grey, its own line
+  and "Davom etish" waits. Step 3 "Kesishmalar": "where do two lines meet?" (the two lines in
+  colour, the rest grey; a tap, then Tasdiqlash) or "Paxtakor bilan qaysi bekat tutashgan?" (the
+  named station not lit: its pair is the dot beside it); a meeting's two questions never back to
+  back; a learned meeting (both its dots gold) is a gold capsule. Step 4 "Qo‘shnilar": one station lit and
+  named, framed close (the station and two each side), tap its neighbours; under the question a ring per neighbour fills green with a ✓ as each
+  is found; a wrong tap ends it. Step 5 "Tartib": the line (a stretch of five, or a whole line)
+  drawn with empty dots (the other lines grey tracks without dots), the first one filled and named ("Olmazordan keyingilarini tartib bilan
+  bosing"); the other names shuffled as chips under the map; each right chip fills the next dot,
+  named; while learning a wrong chip shakes red and the line still fills, and the answer is a ✗
+  with that station red; in a test or a race a wrong chip ends it; a learned stretch's stations
+  gold; a whole line framed as wide as the screen allows, every station named. Every step's card:
+  a known item's stations gold. Names sit at their own dot, never nearer another named one; every frame keeps its dots
+  clear of the pill and the keys. A race's answer names its stations as soon as the map stops and
+  holds 2.2 s. A station's face: the city, the four lines thin and grey, its own line
   in colour, its dot lit.
 - **A quiz** (`/learn/<quiz>`, the tabs hidden): StudyGe's screen. The map is the whole screen;
   the question is one line in a pill at the top (the name; "Bu qayer?" for name it; a second

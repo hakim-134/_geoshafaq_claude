@@ -37,7 +37,7 @@ Finished tasks the owner hasn't reviewed yet, oldest first. Each next task's bra
 
 **The wide map (Keng) waits for the owner's word that it stays** (decision 0043): the owner
 reviewed it with the metro on 2026-12-10 and said "push" without it, so it is not in v1.0.
-`cld20261209_wide` holds `main` (v1.0) plus the try; :8130 runs it.
+`cld20261209_wide` (now only in `geo-shafaq`: the server's and this knowledge base's had nothing left for `main` and are gone) holds v1.0 plus the try; :8130 runs it.
 
 1. **P1209 session 3: the wide map, a try**, branch `cld20261209_wide` (all three repos, from `cld20261209_races`), schtodo run e78c63f9. **Never merged into `main` until you say it stays** (decision 0043); on "push" the metro's branches below it merge as usual.
    - **The switch:** Sozlamalar → Xarita: **Odatiy | Keng** (Keng is on by default on this branch).

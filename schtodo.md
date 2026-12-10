@@ -63,7 +63,7 @@ The owner sets when they run (`schtodo HH:MM`); Claude only fills this list (202
 
 ## Log
 
-- 2026-12-10 11:25: P1209 session 3 (the wide map, a try) finished by run e78c63f9, committed on `cld20261209_wide` and pushed (all three repos); report in Waiting 3; never merged until the owner says it stays. The queue is empty; State: ready.
+- 2026-12-10 10:57: P1209 session 3 (the wide map, a try) finished by run e78c63f9, committed on `cld20261209_wide` and pushed (all three repos); report in Waiting 3; never merged until the owner says it stays. The queue is empty; State: ready.
 - 2026-12-10 09:30: P1209 session 2's full taste review and fix round done, committed on `cld20261209_races` and pushed; report in Waiting 2 rewritten. Session 3 on `cld20261209_wide`.
 - 2026-12-09 21:58: the owner: "It's okay if you will use 100% weekly usage … do all the tasks"; run e78c63f9 went on: session 2's polish, a full taste review, then session 3. Cut off by the 5-hour limit ~03:00 and ~10:10, resumed each time.
 - 2026-12-09 21:53: P1209 session 2 finished by run e78c63f9, committed on `cld20261209_races` and pushed (all three repos); report in Waiting. Not starting session 3 now: the week is 96 % used, and the last few % are left for the owner's own work; session 3 runs Mon 2026-12-14 00:10 (set by hand, the script takes no date).

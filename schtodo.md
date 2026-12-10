@@ -25,15 +25,11 @@ The owner: *"In case he can't finish all tasks, tell him to put new schtodo for 
 
 ## State
 
-State: working
+State: ready
 
 ## Now
 
-Session 2's polish, then P1209 session 3, **in run e78c63f9**, on the owner's word (21:58): *"Do everything you can … It's okay if you will use 100% weekly usage."* Safety net: runs set for Thu 2026-12-10 02:50 (the session's reset) and Mon 2026-12-14 00:10.
-
-Plan: (A) on `cld20261209_races`: the taste review's other points (same meeting twice in a row, race answers without station names, the small "0/2", a name beside the wrong dot, a far station under the top bar), then one full steve-jobs review of the metro steps 3–5 and races, one fix round, commit, push, Waiting item 2 updated. (B) session 3 from that branch, as P1209-prompts §3 says.
-
-Done: (A) polish built (Opus agent), checked (`npm run check` 0, 158 tests, `make test`, metro + metro-race pass phone/dark/laptop), committed and pushed on `cld20261209_races` (web 0897361, api 50484ab); decision 0044 11, 15 and P1209 1.3 updated. The full taste review of session 2 is playing on :8130 (Opus agent, writes `tmp/P1209/metro/steve-jobs-s2-full.md`); its musts get one fix round on `cld20261209_races`, then the races branch is merged into the wide one. (B) branch `cld20261209_wide` made from it in a worktree `tmp/wt/geo-shafaq-wide` (web only; the api and KB branches are made at commit time); the builder (Opus agent, brief `tmp/P1209/briefs-s3-wide.md`) plays its own copy on :5183, never `npm run lcl` until the lead merges. Session 2 finished 2026-12-10 ~09:30: the review's fix round committed (web c479504) and written down (decision 0044 16, design.md, P1209 1.3); report in Waiting 2. (B) wide map: built by an Opus agent in the worktree (Keng, the switch in Sozlamalar, pan speed Keng 52 fps vs Odatiy 39 under 4× CPU; rest pixel-identical; milk backing tried and dropped); committed on `cld20261209_wide` (a5db432) with races merged in (11acb06), not pushed yet. Its finding: on the phone Keng shows no more names, because O‘rganish's card is a solid panel over the lower half; so the same agent now builds the closest thing: in Keng on a phone, the panel folds to its title row while the map is zoomed (tap the peek or "−" brings it back; never in a quiz). Then: lead's check, docker up (merge into the main checkout), steve-jobs once, fix round, write down (P1209 2.1, decision, roadmap), push the branch in all three repos (never merged into `main`: decision 0043). Assumed: the wide branch chains from the races branch (the queue's rule and P1209 §4), not from `main` as the prompt says; the switch defaults to Keng on that branch.
+Nothing in progress: P1209's three sessions are done and wait for the owner (Waiting 1–3).
 
 ## Waiting
 
@@ -51,15 +47,25 @@ Finished tasks the owner hasn't reviewed yet, oldest first. Each next task's bra
    - **Races on every metro step**: "Do‘stlar bilan" on the card; the server judges every tap and times each step (10–60 s); the answer names its stations at once and holds 2.2 s.
    - Try: http://10.42.0.1:8130 on the phone: O‘rganish → Toshkent viloyati → Toshkent → Metro; the arrows to Tartib, learn a stretch, tap one name out of order; then Qo‘shnilar → Do‘stlar bilan, send the link to a second browser and race; then in dark.
    - Taste review: a full round (Not yet, 2 musts: Tartib's ✓ after a wrong name, learned stations never gold), both fixed with 3 shoulds; no re-check (lean). Playtests `metro` and `metro-race` pass phone/dark/laptop. Kept for you: on every O‘rganish card, the big button after a finished level replays it (the next level is the small "›" or the result's KEYINGI). Changed on the builder's own call: Tartib shows only its own line's dots; Qo‘shnilar's question is a close view. Codex was out of credits; Claude agents built it.
+3. **P1209 session 3: the wide map, a try**, branch `cld20261209_wide` (all three repos, from `cld20261209_races`), schtodo run e78c63f9. **Never merged into `main` until you say it stays** (decision 0043); on "push" the metro's branches below it merge as usual.
+   - **The switch:** Sozlamalar → Xarita: **Odatiy | Keng** (Keng is on by default on this branch).
+   - **Keng:** at rest every page looks exactly as today. Pinch in, and the land runs to the screen's edges round everything; the page lies on the map like objects on a table (cards and keys with their shadows, bare text on a solid tile). On the laptop the land runs into the empty space on the left (names on Mirzo Ulug‘bek zoomed: 19 → 25).
+   - **On the phone** the land alone gave no more names (O‘rganish's card covers the lower half), so while you zoom by hand the panel under the map keeps only its main button (O‘RGANISH | SINOV, O‘YNASH, BOSHLASH, O‘yinlarim), still one tap; "−" brings the whole panel back. Names on Mirzo Ulug‘bek's mahallas at 6×: 5 → 11. A tap on a station or a place never folds it.
+   - **Speed** (a slowed phone in headless Chrome, no GPU, so Keng against Odatiy, not a real phone): Keng pans at ~55 frames a second, Odatiy ~39. Honestly: it should feel at least as smooth; on your phone is the real test.
+   - Try: http://10.42.0.1:8130 on the phone: O‘rganish → Toshkent viloyati → Toshkent → Mirzo Ulug‘bek, pinch in, read the names, press O‘RGANISH while zoomed, "−"; then Sozlamalar → Odatiy and the same; then the laptop, zoomed.
+   - Assumed: built from the races branch (the queue's chain), not `main` as the prompt said; the fold on the phone is my addition to reach your aim there (remove it and Keng still works). Taste review: Not yet (halos and glows, the fold hid the main button, the credit loose), all fixed by Codex; no re-check (lean). Checks: `npm run check` 0, 178 tests, journeys `wide` (phone/laptop, light/dark), `learn`, `metro` with both settings.
 
 ## Next
 
 The owner sets when they run (`schtodo HH:MM`); Claude only fills this list (2026-12-08).
 
-1. P1209 session 3: the wide map, a try: [P1209-prompts.md §3](plans/P1209-prompts.md#3-the-wide-map-a-try)
+(empty)
 
 ## Log
 
+- 2026-12-10 11:25: P1209 session 3 (the wide map, a try) finished by run e78c63f9, committed on `cld20261209_wide` and pushed (all three repos); report in Waiting 3; never merged until the owner says it stays. The queue is empty; State: ready.
+- 2026-12-10 09:30: P1209 session 2's full taste review and fix round done, committed on `cld20261209_races` and pushed; report in Waiting 2 rewritten. Session 3 on `cld20261209_wide`.
+- 2026-12-09 21:58: the owner: "It's okay if you will use 100% weekly usage … do all the tasks"; run e78c63f9 went on: session 2's polish, a full taste review, then session 3. Cut off by the 5-hour limit ~03:00 and ~10:10, resumed each time.
 - 2026-12-09 21:53: P1209 session 2 finished by run e78c63f9, committed on `cld20261209_races` and pushed (all three repos); report in Waiting. Not starting session 3 now: the week is 96 % used, and the last few % are left for the owner's own work; session 3 runs Mon 2026-12-14 00:10 (set by hand, the script takes no date).
 - 2026-12-09 21:41: run e78c63f9 (Opus) took over P1209 session 2 (no file touched since 20:55: the live session was cut off); week 95 %: the next run set for 2026-12-14 00:10.
 - 2026-12-09 19:52: P1209 session 2 (steps 3, 4, 5, races) started in the owner's live session, branch `cld20261209_races` from `cld20261209_metro`; Codex out of credits, Claude agents build.

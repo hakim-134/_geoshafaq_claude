@@ -145,8 +145,9 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   on a laptop (16 px for the ends). A bus's face is the city's districts, plain, with its one gold
   line; the end card's picture is the city with the known routes gold.
   **Tashkent's metro** (P1209 1.2, [decision 0044](../decisions/0044-the-metro.md)): the city card's
-  switch is "Tumanlar" | "Avtobuslar" | "Metro". With "Metro" the map frames the network, not the
-  whole city: the four lines thick in their colours (Chilonzor red, O‘zbekiston blue, Yunusobod
+  switch is "Tumanlar" | "Avtobuslar" | "Metro". With "Metro" the map frames the whole city, as
+  Tumanlar and Avtobuslar do (the owner, 2026-12-10: "show Tashkent the way everyone is used to"),
+  in every step and race too: the four lines thick in their colours (Chilonzor red, O‘zbekiston blue, Yunusobod
   green, the Circle line purple; tuned for dark), a dot per station (a white fill, a ring in the
   line's colour; the dark ground's colour in dark), a meeting two dots joined by a short bar; the
   districts quiet borders with **no names** (every word on the map is a station's), station names
@@ -155,9 +156,10 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   Known stations gold. One card for the metro's steps: the title row "‹ Qaysi liniya? ›" with a
   dot per step under it (gold when passed), the level row's ‹ › only 5 · 10 · 20 · 50; no "Xaritada
   top | Nomini top"; "Do‘stlar bilan" races any step (P1209 1.3). Step 1: the lines grey, one dot lit,
-  "Bodomzor qaysi liniyada?", four keys in the lines' colours, 2×2 on a phone; after the answer the
-  keys keep their colours (the colours are the answer): the right one full with a white ✓ badge,
-  the rest faded, the tapped wrong one with ✗. Step 2 "Bekatni top": the station named, a tap on
+  "Bodomzor qaysi liniyada?", four plain keys, 2×2 on a phone, each with a short bar of its
+  line's colour in front of the name (16 × 5 px, round ends; painted keys looked "dance-colour",
+  the owner, 2026-12-10); after the answer they read as every name key's: the right one green, a
+  wrong pick red, the rest faded, the bars kept. Step 2 "Bekatni top": the station named, a tap on
   its dot (crowds zoom first); a wrong tap stays red and named ("Bu — Turkiston"), the right dot
   blinks green, the view fits both. Step 6 "Bu qaysi bekat?": one dot lit, its name among 2, 4, 6
   of the nearest; after it the other keys fade. After every answer the verdict is a round ✓ or ✗
@@ -166,8 +168,11 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   colour, the rest grey; a tap, then Tasdiqlash) or "Paxtakor bilan qaysi bekat tutashgan?" (the
   named station not lit: its pair is the dot beside it); a meeting's two questions never back to
   back; a learned meeting (both its dots gold) is a gold capsule. Step 4 "Qo‘shnilar": one station lit and
-  named, framed close (the station and two each side), tap its neighbours; under the question a ring per neighbour fills green with a ✓ as each
-  is found; a wrong tap ends it. Step 5 "Tartib": the line (a stretch of five, or a whole line)
+  named on the whole city, no other dot drawn while asking; its neighbours are picked **by name**
+  among six keys (the true one or two and lookalikes: two stops along, its meeting twin's own
+  neighbours (never the twin: the same dot), three stops along, then the nearest on other lines); under the question a ring per neighbour fills
+  green with a ✓ as each is found, and its dot appears, green and named; a wrong name ends it.
+  (Tapping the dots beside a lit one gave the answer away: "so obvious", the owner, 2026-12-10.) Step 5 "Tartib": the line (a stretch of five, or a whole line)
   drawn with empty dots (the other lines grey tracks without dots), the first one filled and named ("Olmazordan keyingilarini tartib bilan
   bosing"); the other names shuffled as chips under the map; each right chip fills the next dot,
   named; while learning a wrong chip shakes red and the line still fills, and the answer is a ✗
@@ -177,6 +182,9 @@ part, you can recognise it easily."* A place is never a word alone and never a s
   clear of the pill and the keys. A race's answer names its stations as soon as the map stops and
   holds 2.2 s. A station's face: the city, the four lines thin and grey, its own line
   in colour, its dot lit.
+  **Switching quizzes keeps the map** (the owner, 2026-12-10): on a place's card, a switch
+  (Mahallalar | Mavzelar, Tumanlar | Avtobuslar | Metro, the world's topics, a step's ‹ ›, a level)
+  keeps the camera's scale and centre; only what is drawn changes. A new place flies to its home.
 - **A quiz** (`/learn/<quiz>`, the tabs hidden): StudyGe's screen. The map is the whole screen;
   the question is one line in a pill at the top (the name; "Bu qayer?" for name it; a second
   line for the two steps); × top left, "4 / 10" bottom left, "✓ 7" top right in Sinov. A tap

@@ -79,7 +79,17 @@ Session 2 (P1209 1.3, 2026-12-09):
     after a wrong name answers ✗, the wrong station red. Tartib draws only its own line's dots (the
     other lines grey tracks), and a whole line is framed as wide as the screen allows, so all its
     names fit (Chilonzor 17 of 17). Qo‘shnilar's question is framed as its answer (the station and
-    two each side), so the asked name has room at its dot.
+    two each side), so the asked name has room at its dot (until 17: now the whole city).
+17. **After the owner's review** (2026-12-10, [reviews/20261210-p1209.md](../reviews/20261210-p1209.md)):
+    the metro's map at rest is **the whole city**, as Tumanlar and Avtobuslar frame it, on the card,
+    in every step and in a race (it framed the network, ~90% of the city, and would not zoom out);
+    a question or an answer still frames its stations closer. **Qaysi liniya?'s keys are plain**,
+    a short bar of the line's colour before each name (painted keys read as decoration, not a
+    quiz). **Qo‘shnilar is asked by name**: the station lit and named, no other dot while asking,
+    six name keys (the neighbours and lookalikes, the same six for both racers, shuffled); a race
+    asks it as `name`, and the judge is unchanged (`+`, the set). Point 15's rings stay.
+    **A meeting's twin is never a key** (Bu qaysi bekat?, Qo‘shnilar): at the city's scale the
+    two are one dot; Qo‘shnilar offers the twin's own neighbours instead.
 
 ## Consequences
 

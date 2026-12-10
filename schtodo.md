@@ -35,6 +35,8 @@ Nothing in progress: P1209's three sessions are done and wait for the owner (Wai
 
 Finished tasks the owner hasn't reviewed yet, oldest first. Each next task's branch is made from the last one here.
 
+**1–3 reviewed by the owner on 2026-12-10**; the fixes: [reviews/20261210-p1209.md](reviews/20261210-p1209.md) (on `cld20261209_races`, merged into `cld20261209_wide`). They wait for "push"; the wide map also for the owner's word that it stays.
+
 1. **P1209 session 1: the metro's data, its card, steps 1, 2 and 6**, branch `cld20261209_metro` (all three repos, from `main`), the owner's live session.
    - **Metro on Tashkent's card:** O‘rganish → Toshkent viloyati → Toshkent: **Tumanlar | Avtobuslar | Metro**. The map frames the network: four lines in their colours, a dot per station, a meeting two joined dots, station names as you zoom in, no district names (they read as stations). A tap on a station (or its name): the bubble at the top says "Paxtakor · Chilonzor yo‘li ↔ Alisher Navoiy", its neighbours light up and are named; "−" clears it. Known stations gold.
    - **Three steps** on the card's title row, "‹ Qaysi liniya? ›" with a dot each (the levels 5 · 10 · 20 · 50 on the row below, as on every card); it opens on the first step you haven't finished. **Qaysi liniya?**: "Bodomzor qaysi liniyada?", four keys in the lines' colours. **Bekatni top**: tap the named station (the crowded centre zooms first); a wrong tap stays red with its name. **Bu qaysi bekat?**: one dot lit, pick its name. After every answer the map shows the station with two neighbours each side, named, and waits for "Davom etish". Each step keeps its own progress.

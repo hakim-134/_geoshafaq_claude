@@ -35,6 +35,10 @@ _Last checked: 2026-12-10 (P1209 session 3: the wide map, a try, decision 0045; 
   page as objects on a table, and on a phone the panel keeps only its main row while zoomed (names
   at 6×: 5 → 11). Waits for the owner:
   keep it (merged, the switch goes) or not (the branch deleted).
+  **The owner's review** (2026-12-10, [reviews/20261210-p1209.md](reviews/20261210-p1209.md)):
+  four fixes on `cld20261209_races` (the metro on the whole city, plain line keys with a colour
+  bar, Qo‘shnilar by name, a card keeping the camera when its quiz changes), merged into the wide
+  branch; all wait for "push".
 - **P1111 is closed** (2026-12-09, the owner's "Basically, LGTM", after a check of the code: every
   task ticked, all in `main`, type check and tests clean).
 - **P1111 was the order** (2026-11-11, [decision 0022](decisions/0022-four-tabs.md)): the game

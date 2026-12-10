@@ -11,8 +11,10 @@ P1111 (November–December 2026) finishes it as **four tabs round the map of Uzb
 (play, alone or a duel with a stranger), Do‘stlar (rooms and duels with friends), O‘rganish
 (learn the regions, districts, mahallas, the world, Tashkent's buses) and Profil. What
 "finished" is: [P1111.md](plans/P1111.md). **P1111 is done** (the owner's "LGTM", 2026-12-09).
-**The last plan before release is [P1209.md](plans/P1209.md)**: the metro on O‘rganish, and a try
-of the wide map ([decision 0043](decisions/0043-p1209-the-last-plan.md)).
+**This is v1.0** (the owner, 2026-12-10, [decision 0046](decisions/0046-v1-0.md)):
+[P1209](plans/P1209.md)'s metro on O‘rganish and the owner's review fixes are in `main`, tagged
+`v1.0`. Its wide-map try is not; it waits on its branch for the owner's word. **Next is release**
+([before-launch.md](product/before-launch.md)).
 
 > The owner's general rules are in `~/131/git.sriss.uz/abdullayevsh/_claude/`. Where they
 > differ from this brief (git, keys, Docker), **this brief wins in this project**.
@@ -88,9 +90,8 @@ But life is more than that. You should be curious about your country."*
 - **Rivalry between people who know each other.** Friends first, strangers for rating second.
 
 The owner's own words, whole: [P1111-owner-words.md](plans/P1111-owner-words.md). New ideas should
-serve these. **Until P1209 is done, nothing new is added:** it is the last finish line before
-release ([decision 0043](decisions/0043-p1209-the-last-plan.md)); a new idea goes to its
-[§5](plans/P1209.md#5-what-waits). Small things found by playing are done as they come.
+serve these. **Until release, nothing new is added** (decisions [0043](decisions/0043-p1209-the-last-plan.md),
+[0046](decisions/0046-v1-0.md)); a new idea goes to [P1209 §5](plans/P1209.md#5-what-waits). Small things found by playing are done as they come.
 
 ## What the owner cares about
 
@@ -195,7 +196,7 @@ change would make a later rename harder.
 | Who plays | [players.md](product/players.md) |
 | Look and feel | [design.md](product/design.md) |
 | What's next | [roadmap.md](roadmap.md) |
-| **The order now (2026-12-09): the metro, and a try of the wide map, in 3 sessions; then release** | [P1209.md](plans/P1209.md); one prompt per session: [P1209-prompts.md](plans/P1209-prompts.md) |
+| **The last order (2026-12-09), done as v1.0 on 2026-12-10: the metro, and a try of the wide map (not in v1.0); next, release** | [P1209.md](plans/P1209.md); one prompt per session: [P1209-prompts.md](plans/P1209-prompts.md) |
 | The order before it (2026-11-11, done 2026-12-09): the finished game, four tabs, in 15 sessions | [P1111.md](plans/P1111.md); its prompts: [P1111-prompts.md](plans/P1111-prompts.md) |
 | Tasks queued to run while the owner is away (`schtodo`): the queue, what's in progress | [schtodo.md](schtodo.md) |
 | The owner's review rounds: what they said after playing, and the tasks made from it (`YYYYMMDD-<topic>.md`, e.g. `20261208-p1111-sess12_15.md`) | [reviews/](reviews/) |

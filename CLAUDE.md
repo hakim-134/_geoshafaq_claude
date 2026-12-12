@@ -204,7 +204,7 @@ change would make a later rename harder.
 | What was checked before building: the three model games, the data for mahallas, buses, the world and the metro | [research/](research/) |
 | The order before those (2026-10-28); its open stages (launch among them) wait for P1209 | [P1028.md](plans/P1028.md) |
 | The full plan (from prototype to product) | [PLAN.md](product/PLAN.md) |
-| Ideas for later, in the owner's words (notes, not plans): teaching, not only quizzes; metro stations in pictures; play from the keyboard | [ideas.md](product/ideas.md) |
+| Ideas for later, in the owner's words (notes, not plans): teaching, not only quizzes; metro stations in pictures; play from the keyboard; more languages for foreigners (verdict: English is enough for now) | [ideas.md](product/ideas.md) |
 | What the owner buys before launch | [before-launch.md](product/before-launch.md) |
 | Putting it on the server | [deploy.md](work/deploy.md) |
 | The taste review ("steve jobs"): play it like a stranger, hand exact fixes | [skills/steve-jobs](skills/steve-jobs/SKILL.md), [decision 0014](decisions/0014-taste-review.md) |

@@ -73,6 +73,43 @@ to the start, M the map, Esc closes it). The quizzes, the cards and the races ta
   confirm and go on. Tartib's names and Qo‘shnilar's six keys take numbers too.
 - The same keys everywhere the game asks a question: learning, Sinov, races, the street round.
 
+## 4. More languages for foreigners living in Tashkent (the owner, 2026-12-12)
+
+*"I see a lot of Indian people, some Pakistan people … maybe some Chinese people even … they are
+students, they are working here, they are people who want to learn about our places since they
+are currently living here … should we add those languages as an option? … On the other hand I
+think all of them know English … if they have knowledge of English, we already have English, so
+we might not need that."*
+
+**The point:** foreigners who live in Uzbekistan are real players for the game: they need to
+learn the city, the metro and the buses. The question is whether they need the game's words
+(not the place names) in their own language, or whether English is enough.
+
+**What the research found (2026-12-12, state statistics committee, 2025):**
+- About **250 000 foreigners live in Uzbekistan** long-term: some 36 000 with work permits and
+  24 000 students.
+- **Students who came in 2025: 39 700.** India 17 241 (43%), Turkmenistan 9 349, Tajikistan
+  2 904, Pakistan 1 779, China 1 428. The Indians and Pakistanis are mostly medical students
+  taught in English; English is an official language in both countries.
+- **Visitors in 2025: 11.7 million**, most from the neighbours (Kyrgyzstan 3.3 m, Tajikistan
+  2.7 m, Kazakhstan 2.7 m, Russia 1 m, Afghanistan 0.5 m), then Turkmenistan, China (0.28 m),
+  Turkey (0.17 m), India (0.08 m). Uzbek or Russian already reaches the neighbours.
+- **The only group English doesn't reach well is the Chinese**, and they are few, mostly on
+  short work or business stays.
+- The game has 506 strings in each language today; English has all but 2.
+
+**Verdict for now: English is enough.** A new language costs little to translate but adds to
+every later change, and every screen must be played in it.
+
+**To think about when it's planned:**
+- **Measure first** (the owner liked this, 2026-12-12: *"I like this idea"*): from the release
+  on, count visitors by browser language (zh, hi, ur, tr, fa). Add a language only when one
+  shows up in real numbers. Chinese is the likely first. It's built with the launch, not before
+  ([deploy.md](../work/deploy.md#7-yandex-key)).
+- What reaches these players more than a language: English that reads naturally on every
+  screen, and the game shared where they gather (student groups at the medical universities in
+  Tashkent, Samarkand, Bukhara).
+
 ## Smaller ideas waiting since P1209
 
 | What | Why it waits |

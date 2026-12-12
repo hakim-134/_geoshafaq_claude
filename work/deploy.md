@@ -175,6 +175,10 @@ v0 does not count its Yandex views; Yandex does. Watch the cabinet's statistics 
 key, or run v1's worker anywhere with `YANDEX_CABINET_KEY` set: it reads Yandex's count and
 warns at 80% of the free limit ([before-launch.md](../product/before-launch.md)).
 
+Also count visitors by **browser language** from the first day (the owner, 2026-12-12): it
+tells whether foreigners living here need a language of their own beyond English
+([ideas.md §4](../product/ideas.md#4-more-languages-for-foreigners-living-in-tashkent-the-owner-2026-12-12)).
+
 ### 8. Check
 
 - `https://geo.shafaq.uz` opens, a solo round loads a panorama.

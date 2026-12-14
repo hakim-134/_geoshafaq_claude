@@ -54,7 +54,7 @@ the LAN.
 
 ## 2. The shared Postgres and Redis
 
-The machine's shared containers: `~/131/git.sriss.uz/abdullayevsh/_claude/me/tools.md`
+The machine's shared containers: `~/131/github.com/abdullayevsherlock/_abdullayevsh_claude/me/tools.md`
 (Docker). Shafaq's part:
 
 | Container | Ours | Notes |
@@ -112,7 +112,7 @@ so a reload shows the new version.
 - After changing `geo-shafaq/nginx.lcl.conf`: `docker restart shafaq-web`. The file is mounted
   on its own, and an edit that replaces the file isn't seen until a restart.
 - `shafaq-api` doesn't start: `PGPASSWORD` is missing (compose says so), or the `postgres`
-  container was recreated without PostGIS (`_claude/me/tools.md` has the install line).
+  container was recreated without PostGIS (`_abdullayevsh_claude/me/tools.md` has the install line).
 - Yandex panoramas fail on the phone but work on the laptop: the key's allowed sites need
   `10.42.0.1` (developer.tech.yandex.ru, the owner's account). Demo panoramas work anywhere.
 - On the phone over plain http, a few things wait for https: the share sheet and "install as

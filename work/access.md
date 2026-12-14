@@ -36,7 +36,7 @@ access, no permission questions. This page is the detail behind
      move the approved tasks from Waiting (or Now, on `State: review`) into Log as done.
 - Never force-push, rewrite pushed history or delete tags.
 - A push deploys nothing: no server pulls `main` by itself ([deploy.md](deploy.md)).
-- `~/131/git.sriss.uz/abdullayevsh/_claude` (the owner's general rules) changes only when a
+- `~/131/github.com/abdullayevsherlock/_abdullayevsh_claude` (the owner's general rules) changes only when a
   rule there is wrong for this project, and is pushed on the same "push".
 
 ## 3. Secrets and keys

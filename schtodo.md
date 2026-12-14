@@ -2,7 +2,7 @@
 
 The tasks Claude runs while the owner is away, one per run, each run picking up where the last
 one stopped. How it works:
-[_claude/skills/schtodo](../../../git.sriss.uz/abdullayevsh/_claude/skills/schtodo/SKILL.md).
+[_abdullayevsh_claude/skills/schtodo](../../abdullayevsherlock/_abdullayevsh_claude/skills/schtodo/SKILL.md).
 Runs rewrite State, Now and Log; the owner edits Next.
 
 ## Settings

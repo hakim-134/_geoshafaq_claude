@@ -16,7 +16,7 @@ P1111 (November–December 2026) finishes it as **four tabs round the map of Uzb
 `v1.0`. Its wide-map try is not; it waits on its branch for the owner's word. **Next is release**
 ([before-launch.md](product/before-launch.md)).
 
-> The owner's general rules are in `~/131/git.sriss.uz/abdullayevsh/_claude/`. Where they
+> The owner's general rules are in `~/131/github.com/abdullayevsherlock/_abdullayevsh_claude/`. Where they
 > differ from this brief (git, keys, Docker), **this brief wins in this project**.
 
 ## The owner here: a CEO who tests the product
@@ -62,7 +62,7 @@ the owner's other projects on this laptop ([access.md §6](work/access.md#6-stil
 | **"steve jobs"** | the taste review of what runs now, in a fresh agent ([skills/steve-jobs](skills/steve-jobs/SKILL.md)) |
 | **`+w/b&as`** (added to a task; only then) | with before & after screenshots: photograph the game before the first edit; the task ends with one page of what was asked and every change, before next to after ([skills/before-after](skills/before-after/SKILL.md)) |
 | **"do P1209 1.2"** (or "do P1111 3.2", "do P1028 2.1", "do 3.2") | that task from [P1209.md](plans/P1209.md) (or [P1111.md](plans/P1111.md), [P1028.md](plans/P1028.md), or `PLAN.md`); tick it there and update [roadmap.md](roadmap.md). A P1111 or P1209 task is done the way [P1111 §4](plans/P1111.md#4-how-each-session-works) says |
-| **`schtodo 01:00`** (also `now`, `weekend`, `off`, `status`, `log`; or "add X to schtodo") | the scheduled to-do: queued tasks run while the owner is away, one per run, each on its own branch made from the last one's, pushed; the owner reviews them later ([decision 0037](decisions/0037-queued-tasks-on-branches.md)). The queue and its settings: [schtodo.md](schtodo.md); the rules: `_claude/skills/schtodo/SKILL.md` |
+| **`schtodo 01:00`** (also `now`, `weekend`, `off`, `status`, `log`; or "add X to schtodo") | the scheduled to-do: queued tasks run while the owner is away, one per run, each on its own branch made from the last one's, pushed; the owner reviews them later ([decision 0037](decisions/0037-queued-tasks-on-branches.md)). The queue and its settings: [schtodo.md](schtodo.md); the rules: `_abdullayevsh_claude/skills/schtodo/SKILL.md` |
 
 ## Who plays
 

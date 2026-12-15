@@ -110,6 +110,59 @@ every later change, and every screen must be played in it.
   screen, and the game shared where they gather (student groups at the medical universities in
   Tashkent, Samarkand, Bukhara).
 
+## 5. Famous places, the *orientir*s of Tashkent (the owner, 2026-12-15)
+
+*"I want famous places next to metro stations. Just like metro stations, it will have pinned
+locations. … It's like quizzes, and I want it to also include pictures: more than one, 3, 4 or
+maybe even more. … The people who come from abroad or from the regions need to know this too. We
+need to make our product useful for them. … They go by taxi, they communicate with people; of
+course they will need to name places. I would like very famous places, very high buildings, close
+to main roads, crossing roads. We have something in Uzbek called 'orientir': a place well known,
+maybe historical, old enough that many people know it; they say that place, it's close to where
+they want to go, and the conversation goes on. … I'm truly seeing value in it."*
+
+*"In the GeoGuessr part of our game, in Tashkent, I also want to add famous places."*
+
+*"Make it possible to learn them by district. Let's say I live in Yunusobod: I start learning my
+own place first, then my workplace maybe, and the places I want to go. There are a lot of famous
+places."*
+
+*"Give each one a score of how famous it is. No need to show it to the users, just keep it in the
+database."*
+
+**The point:** in Tashkent a place is found by its **orientir** (Russian *ориентир*; in Uzbek
+*mo‘ljal*): the well-known thing next to it. Addresses are given that way ("mo‘ljal: Alay
+bozori"), and a taxi driver asks for one before the street. Someone new to Tashkent, from abroad
+or from a region, doesn't know them yet, so they can't say where they're going or follow where
+they're told. The game can teach them: a new section on O‘rganish **next to the metro, built
+like it**, with places pinned on the map, quizzes, and **3–4 or more pictures** of each, so the
+place is known by sight. What counts as one: famous and seen by everyone (tall buildings,
+bazaars, big squares and crossings, places on the main roads, old and historical ones).
+
+Three more parts of it:
+- **By district** (*tuman*): a player starts with their own district (where they live), then
+  where they work, then where they want to go.
+- **A fame score** for each place, kept in the database, never shown: the most famous are
+  learned first, and the score can set a quiz's level.
+- **In the street round** (Tashkent): rounds that land near famous places.
+
+**To think about when it's planned:**
+- Where the list comes from: OpenStreetMap (landmarks, bazaars, malls, squares), Wikipedia and
+  Wikidata, the *mo‘ljal*s that Tashkent's adverts and delivery addresses use most, and the
+  owner's own eye as the final check. Start with the best-known ~100, then go deeper district by
+  district.
+- How the fame score is set: e.g. how often a place is used as a *mo‘ljal*, its Wikipedia pages
+  and their views, and the owner's word; one simple scale.
+- The pictures are the same question as the metro's (idea 2): where they come from and under
+  what licence. One answer for both.
+- It meets idea 1 (teaching): a place's card with its pictures and a line about it is a lesson
+  before the quiz.
+- The districts and their borders are already in the game; a place sits in its district, as a
+  metro station sits on its line.
+- In the street round: rounds placed at panoramas near a famous place, and maybe the reveal
+  naming the nearest famous place (*"you were by Chorsu"*). Each round still spends the
+  Yandex key.
+
 ## Smaller ideas waiting since P1209
 
 | What | Why it waits |

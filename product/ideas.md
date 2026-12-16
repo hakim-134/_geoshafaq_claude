@@ -163,6 +163,69 @@ Three more parts of it:
   naming the nearest famous place (*"you were by Chorsu"*). Each round still spends the
   Yandex key.
 
+**Which places, added (the owner, 2026-12-15, by voice):** *"Some universities, not ones that
+just came out, because not all people may know them. Try to get the older and well-known ones.
+This is important. For famous places take bazaars too: we always go to the market, pretty much
+all of us go to a big market, it's a very common thing here. And popular places people like to
+go: some parks and stuff. Things that are typical for the ages between 15 and 40."*
+
+So the list also holds: **the old, well-known universities** (not the new ones), **the big
+bazaars** (everyone goes to one), and **the popular parks and places people go out to**. The
+measure is what a person of **15 to 40** in Tashkent knows and goes to.
+
+## 6. From A to B by bus, between famous places (the owner, 2026-12-15)
+
+Said by voice and typed by Gboard, so a few words below are best guesses, marked [ ].
+
+*"I want to add something to the buses [part]. There will be given two points, point A and
+point B, from famous places, so they know those places. They will be given options of buses,
+maybe, I'm not sure. Basically they need to find buses that connect those two points."*
+
+*"In this I want you to be a little bit nice. Don't be like a strict, bad math teacher; be like
+a nice, understandable English teacher. Sometimes people walk: walking one or two bus stops is
+okay, sometimes they do. So we shouldn't [mark those as wrong]. We need to keep it 'fair
+enough'."*
+
+*"Keep them, and if a player chooses them, it's not as green as the main answers, but it's not
+red, wrong."*
+
+*"Keep it in comments too, so CC will understand when we add new buses and famous places."*
+
+**The point:** today the buses quiz shows a route and asks "which bus is it?". This one is the
+question a person really has: *I'm at Chorsu and need to get to Alay bozori: which bus?* The
+two ends are famous places from idea 5, so the player knows where they are; the answer is a
+bus that links them.
+
+**Marked like a kind teacher, not a strict one.** Three kinds of answer:
+- **Green, right:** the bus stops at (or next to) both places.
+- **"Fair enough", a soft colour, not green and not red:** the bus gets you there if you
+  walk **one or two stops** at either end. People do that; it isn't wrong.
+- **Red, wrong:** the bus doesn't go there, or the walk is longer than that.
+
+**Written down in the code, for later:** the rule (what is green, what is "fair enough", how
+far a walk counts) is kept as a plain comment next to where it is worked out, so whoever adds a
+new bus or a new famous place later knows how the answers come out.
+
+**To think about when it's planned:**
+- **The answers are worked out from the data, never typed in by hand:** each bus's stops and
+  line, each place's point. Then a new bus or a new place gives new right answers by itself,
+  and the comment says how.
+- **How far is "one or two stops":** Tashkent's stops are a few hundred metres apart, so about
+  up to a kilometre on foot, or simply counted in stops. One number, set by playing.
+- **How the player answers:** pick one of 3–4 bus numbers, or tick every bus that fits (there
+  can be more than one right). The owner wasn't sure (*"maybe options"*); try both on a page
+  and let the owner pick.
+- **A bus with a change** (two buses): green, "fair enough", or left out at first. The owner
+  didn't say; start with one bus, no change.
+- **The 23 buses we have** link only some pairs of places, so the quiz asks only pairs that at
+  least one of our buses links. More buses make more questions (already waiting:
+  "More buses" in [P1111](../plans/P1111.md)'s later list).
+- **The stops:** the walk is counted in stops, so every bus needs all its stops, not only the
+  main ones; check the four lines we drew ourselves (131, 116, 67, 115).
+- **Needs idea 5 first:** the famous places with their points on the map.
+- **The metro's "from A to B: where do I change?"** (below) is the same kind of question; one
+  design for both.
+
 ## Smaller ideas waiting since P1209
 
 | What | Why it waits |

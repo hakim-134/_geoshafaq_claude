@@ -216,9 +216,9 @@ new bus or a new famous place later knows how the answers come out.
   bus**, sees right or wrong, and then is shown **the other buses that would also be right**.
   Settled when it's built, in a lab page where the owner tries the ways and picks (the owner:
   *"lab also looks good"*).
-- **A trip with a change** (ride one bus, get off, take a second): does such a pair of places
-  become a question, and is it green or "fair enough"? Not answered yet (asked again
-  2026-12-16); until then, only pairs one bus links.
+- **One bus only, for now** (the owner, 2026-12-16: *"for now one bus is enough, later maybe"*):
+  a question is only a pair of places that one bus links. Trips with a change (ride one bus,
+  get off, take a second) come later, if ever, once one bus has been tried.
 - **The 23 buses we have** link only some pairs of places, so the quiz asks only pairs that at
   least one of our buses links. More buses make more questions (already waiting:
   "More buses" in [P1111](../plans/P1111.md)'s later list).

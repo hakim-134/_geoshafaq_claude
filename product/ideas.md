@@ -212,11 +212,13 @@ new bus or a new famous place later knows how the answers come out.
   and the comment says how.
 - **How far is "one or two stops":** Tashkent's stops are a few hundred metres apart, so about
   up to a kilometre on foot, or simply counted in stops. One number, set by playing.
-- **How the player answers:** pick one of 3–4 bus numbers, or tick every bus that fits (there
-  can be more than one right). The owner wasn't sure (*"maybe options"*); try both on a page
-  and let the owner pick.
-- **A bus with a change** (two buses): green, "fair enough", or left out at first. The owner
-  didn't say; start with one bus, no change.
+- **How the player answers.** The owner's lean (2026-12-16), not final: the player **picks one
+  bus**, sees right or wrong, and then is shown **the other buses that would also be right**.
+  Settled when it's built, in a lab page where the owner tries the ways and picks (the owner:
+  *"lab also looks good"*).
+- **A trip with a change** (ride one bus, get off, take a second): does such a pair of places
+  become a question, and is it green or "fair enough"? Not answered yet (asked again
+  2026-12-16); until then, only pairs one bus links.
 - **The 23 buses we have** link only some pairs of places, so the quiz asks only pairs that at
   least one of our buses links. More buses make more questions (already waiting:
   "More buses" in [P1111](../plans/P1111.md)'s later list).

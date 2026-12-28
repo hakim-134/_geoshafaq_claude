@@ -9,6 +9,15 @@ _Last checked: 2026-12-10 (v1.0: P1209's metro and the owner's review fixes push
 
 ## Now
 
+- **First thing when the owner is back on this project: keep or drop the wide map (Keng)** (the
+  owner, 2026-12-28): *"last commit/feature that we tried to make it more futuristic and I think
+  that made it glitchy, I saw it once; when I find time for this project, first thing I want to do
+  is review that and decide should we keep/drop it"*. Read as the wide-map try
+  ([decision 0045](decisions/0045-the-wide-map-try.md)), the last thing built: branch
+  `cld20261209_wide` in `geo-shafaq`, not in `main` or v1.0. The glitch was seen once, and where is
+  not noted: ask, then try to repeat it. To compare: http://10.42.0.1:8130 runs the branch,
+  Sozlamalar → "Xarita: Odatiy | Keng". If the glitch shows in Odatiy too, it isn't the wide map's.
+  Keep: merge, the switch goes. Drop: delete the branch, rebuild :8130 from `main`.
 - **Review 2026-12-08** (2026-12-08): the owner played sessions 12–15 and said "push" (all in `main`);
   their feedback is three tasks, queued in [schtodo.md](schtodo.md) Next, run when the owner
   schedules them: small fixes, modes and addresses, feel ([reviews/20261208-p1111-sess12_15.md](reviews/20261208-p1111-sess12_15.md)).

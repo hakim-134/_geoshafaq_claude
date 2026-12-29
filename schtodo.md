@@ -10,6 +10,7 @@ Runs rewrite State, Now and Log; the owner edits Next.
 - Start in: ~/131/github.com/hakim-134
 - Model: opus (P1111 asks for Fable, but on this account Fable needs paid usage credits, and spending money is the owner's call)
 - Permissions: auto
+- Codex: yes (the owner, 2026-12-29): Codex does the run when Claude is at its limit (the skill's §5). It reads the meter with `limits saved`.
 - After a task: continue (the owner, 2026-12-07, [decision 0037](decisions/0037-queued-tasks-on-branches.md)): each task on its own branch `cldYYYYMMDD_<word>` in all three repos, made from the branch of the last task in Waiting (from `main` if Waiting is empty), checked out before the first edit. A finished task is committed there and the branch pushed (`git push -u origin <branch>`), never `main`; its report goes to Waiting and the next run goes on.
 - Runs go on (the owner, 2026-12-09, for P1209; this overrides the skill's "one task per run" and "only the owner schedules" for this queue): see "For every run" below.
 - Done means: P1111 §4 steps 2–8 done (built, docker up, played, steve-jobs reviewed, written down), then committed on the task's branch and the branch pushed in all three repos; the report in Waiting with the branch's name. The game on :8130 is the newest branch's.
